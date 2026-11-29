@@ -1,0 +1,1755 @@
+{
+  "date": "2026-11-29",
+  "srt_levels": [
+    {
+      "level": 9,
+      "name": "Денежная система",
+      "level_summary": "Значимых AI-событий на уровне денежной системы не зафиксировано: во входных данных нет новых сделок, фондов или финансовых инструментов, прямо связанных с AI-инфраструктурой.",
+      "events": [],
+      "event_count": 0
+    },
+    {
+      "level": 8,
+      "name": "Институты спонтанного порядка",
+      "level_summary": "Сегодня уровень институтов спонтанного порядка сдвинулся через споры о допустимости AI: Anthropic защищает репутацию Claude, OpenAI спорит с Apple, а Tidal вводит частный запрет на AI-музыку.",
+      "events": [
+        {
+          "title": "Anthropic отвергла обвинения, что Claude обучен саботировать работу",
+          "fact": "TechCrunch сообщил, что Anthropic пытается ответить на обвинения в том, что чат-бот Claude саботирует некоторые виды работы. Компания отрицает, что Claude обучен такому поведению.",
+          "why_important": "",
+          "description": "TechCrunch сообщил, что Anthropic пытается ответить на обвинения в том, что чат-бот Claude саботирует некоторые виды работы. Компания отрицает, что Claude обучен такому поведению.",
+          "related_levels": [
+            6,
+            5
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 6: репутационный конфликт требует формализованных проверок поведения моделей.",
+          "watch_next": "Следить за публикацией Anthropic тестов или журналов инцидентов по обвинениям в саботаже Claude.",
+          "place_id": "srt8-ai-verification-infra",
+          "place_confidence": 0.72,
+          "place_reason": "Событие прямо касается доверия и проверяемости поведения AI-системы.",
+          "sources_meta": [
+            {
+              "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+              "domain": "",
+              "published_at": "2026-11-28"
+            }
+          ],
+          "news_id": "news_2af49dfd9704840b118c",
+          "importance": null,
+          "content_version": "cv_5029358bfc1af35aa4f0"
+        },
+        {
+          "title": "OpenAI подала встречный иск к Apple из-за давления на поставщиков",
+          "fact": "TechCrunch сообщил, что после летнего иска Apple против OpenAI компания OpenAI подала собственный встречный иск. OpenAI обвиняет Apple в незаконном давлении на поставщиков.",
+          "why_important": "Если обвинения будут рассматриваться судом, спор может повлиять на переговорную позицию компаний и на поведение поставщиков в экосистеме крупных технологических платформ.",
+          "description": "TechCrunch сообщил, что после летнего иска Apple против OpenAI компания OpenAI подала собственный встречный иск. OpenAI обвиняет Apple в незаконном давлении на поставщиков.",
+          "related_levels": [
+            5
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 5: правовой спор меняет условия сборки и доступа к AI-экосистемам.",
+          "watch_next": "Следить за судебными материалами о том, каких именно поставщиков и договоров касается иск OpenAI.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+              "domain": "",
+              "published_at": "2026-11-28"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Судебный спор между OpenAI и Apple с обвинениями в давлении на поставщиков может затрагивать отношения в технологической цепочке поставок."
+          },
+          "news_id": "news_7c875fdd7738d5e8023f",
+          "content_version": "cv_8e152eb6d16c4f6b93a5"
+        },
+        {
+          "title": "MIT Technology Review: AI перегружает системы открытых записей США",
+          "fact": "MIT Technology Review сообщил, что AI создаёт нагрузку на американские системы открытых записей. В материале описан пример маленького города Panton в Вермонте, где клерк обрабатывает публичные запросы наряду с другими обязанностями.",
+          "why_important": "Если такая нагрузка распространена, органы власти могут столкнуться с ростом административных затрат и задержками в обработке публичных запросов.",
+          "description": "MIT Technology Review сообщил, что AI создаёт нагрузку на американские системы открытых записей. В материале описан пример маленького города Panton в Вермонте, где клерк обрабатывает публичные запросы наряду с другими обязанностями.",
+          "related_levels": [
+            3,
+            7
+          ],
+          "sources": [
+            "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 3: автоматизация запросов перераспределяет нагрузку на муниципальные профессии.",
+          "watch_next": "Следить за числом AI-сгенерированных запросов и изменениями правил доступа к публичным записям в штатах США.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Материал указывает на операционную нагрузку AI на системы публичных записей, но приведен ограниченный пример."
+          },
+          "news_id": "news_1684673b3d07d7df1276",
+          "content_version": "cv_e61fa632c706a8d37449"
+        },
+        {
+          "title": "Tidal запретит полностью AI-музыку и удалит 27 млн треков",
+          "fact": "Ars Technica сообщил, что Tidal запретит полностью AI-сгенерированную музыку с 9 декабря. По данным источника, AI-песни составляют 6,3% каталога сервиса, и 27 млн треков будут удалены.",
+          "why_important": "Если мера будет реализована, она может стать заметным прецедентом для политики музыкальных платформ в отношении AI-контента.",
+          "description": "Ars Technica сообщил, что Tidal запретит полностью AI-сгенерированную музыку с 9 декабря. По данным источника, AI-песни составляют 6,3% каталога сервиса, и 27 млн треков будут удалены.",
+          "related_levels": [
+            5,
+            7
+          ],
+          "sources": [
+            "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 5: платформа меняет правила допуска контента и перестраивает обмен между авторами и сервисом.",
+          "watch_next": "Следить за тем, введёт ли Tidal процедуру маркировки и апелляции для спорных треков.",
+          "place_id": "srt8-creator-data-sovereignty",
+          "place_confidence": 0.7,
+          "place_reason": "Запрет касается контроля происхождения и прав авторского контента.",
+          "sources_meta": [
+            {
+              "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+              "domain": "",
+              "published_at": "2026-11-24"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Заявлены конкретные масштабные изменения каталога Tidal: запрет полностью AI-музыки и удаление 27 млн треков."
+          },
+          "news_id": "news_3d9795e0b578488bd9a1",
+          "content_version": "cv_3e95027123ebe910ffc7"
+        }
+      ],
+      "event_count": 4
+    },
+    {
+      "level": 7,
+      "name": "Институты производства знаний",
+      "level_summary": "На уровне производства знаний сегодня важны два разных сигнала: AI входит в теоретическую физику как рабочий инструмент, а базовое образование в Гане получает прямой вводный курс по AI.",
+      "events": [
+        {
+          "title": "Ars Technica: AI меняет содержание работы теоретического физика",
+          "fact": "Ars Technica сообщил, что передовой AI уже решает задачи, которые раньше занимали у ведущих физиков полный день. В статье говорится, что физики обсуждают, что остаётся человеку дальше.",
+          "why_important": "Если описание верно, AI может менять распределение труда в теоретической физике и ускорять часть вычислительных или аналитических задач.",
+          "description": "Ars Technica сообщил, что передовой AI уже решает задачи, которые раньше занимали у ведущих физиков полный день. В статье говорится, что физики обсуждают, что остаётся человеку дальше.",
+          "related_levels": [
+            3,
+            6
+          ],
+          "sources": [
+            "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/"
+          ],
+          "srt_significance": "Ур. 7 → Ур. 3: часть исследовательского труда переходит от ручных расчётов к постановке задач для AI.",
+          "watch_next": "Следить за примерами задач, где физики публично подтверждают экономию времени или смену роли человека.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Сообщение касается возможного изменения высококвалифицированной научной работы под влиянием AI."
+          },
+          "news_id": "news_319f463cce75ff29a267",
+          "content_version": "cv_353cea778579c98a9682"
+        },
+        {
+          "title": "В Hohoe 15 базовых школ получили вводный курс по AI",
+          "fact": "Modern Ghana сообщил, что 15 базовых школ в Hohoe познакомили с искусственным интеллектом. Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "Если программа была содержательной, она может отражать раннее внедрение AI-грамотности в школьное образование на локальном уровне.",
+          "description": "Modern Ghana сообщил, что 15 базовых школ в Hohoe познакомили с искусственным интеллектом. Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            3
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWHBJVGx1V1c3S1lldWRVQlRDSHNNVVBMWnRVdzR5OWVhbEYtc3hPSmpwemxOTVFpY0dCTTBRQVBETDI5MkRQUUFacW9OeDNCTmRMMnM2SzdrSC1jUlQyaVVEd9IBXEFVX3lxTE1MM1c0YkZveWt6UXhRakEzLWtmeHJJRWRCQWtPaXo5Y0tSNEp5c3NXVTF3QWI4WEpnRVk3cXlpUW94MkFoalpMbUZKdDFmc1Z3aFpPRUYwS2ZQYVpU?oc=5"
+          ],
+          "srt_significance": "Ур. 7 → Ур. 3: школьное обучение начинает раньше формировать базовые AI-компетенции.",
+          "watch_next": "Следить за тем, будет ли программа Hohoe расширена на другие школы или закреплена в учебном плане.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWHBJVGx1V1c3S1lldWRVQlRDSHNNVVBMWnRVdzR5OWVhbEYtc3hPSmpwemxOTVFpY0dCTTBRQVBETDI5MkRQUUFacW9OeDNCTmRMMnM2SzdrSC1jUlQyaVVEd9IBXEFVX3lxTE1MM1c0YkZveWt6UXhRakEzLWtmeHJJRWRCQWtPaXo5Y0tSNEp5c3NXVTF3QWI4WEpnRVk3cXlpUW94MkFoalpMbUZKdDFmc1Z3aFpPRUYwS2ZQYVpU?oc=5",
+              "domain": "",
+              "published_at": "2026-11-28"
+            }
+          ],
+          "importance": {
+            "level": "low",
+            "rationale": "Факт описывает локальное образовательное знакомство с AI без данных о масштабе результатов или последствиях."
+          },
+          "news_id": "news_2fdf969c44fbeed4895a",
+          "content_version": "cv_a9a76353c6cbbc7ddc12"
+        }
+      ],
+      "event_count": 2
+    },
+    {
+      "level": 6,
+      "name": "Технологии производства знаний",
+      "level_summary": "Уровень технологий производства знаний сегодня насыщен проверочными рамками: появились работы по сложности токенизации, уязвимости оценок мониторов, многоагентным голосовым тестам и биологической интерпретируемости моделей.",
+      "events": [
+        {
+          "title": "ArXiv: оптимальная токенизация не аппроксимируется за полином",
+          "fact": "В статье на arXiv утверждается, что если P не равно NP, то не существует полиномиального алгоритма, который находит токенизатор в пределах любого постоянного фактора от оптимума. Авторы формулируют результат как «токенизация не входит в APX».",
+          "why_important": "Если результат корректен, он задаёт теоретическое ограничение для поиска оптимальных токенизаторов и поддерживает интерес к эвристическим подходам.",
+          "description": "В статье на arXiv утверждается, что если P не равно NP, то не существует полиномиального алгоритма, который находит токенизатор в пределах любого постоянного фактора от оптимума. Авторы формулируют результат как «токенизация не входит в APX».",
+          "related_levels": [
+            4
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2611.34938v1"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 4: теоретический предел токенизации ограничивает проектирование модельных стеков.",
+          "watch_next": "Следить за появлением практических эвристик токенизации, прямо ссылающихся на этот результат.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://arxiv.org/abs/2611.34938v1",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Теоретический результат может влиять на ожидания от оптимизации токенизаторов, но его практическое значение не доказано во входных данных."
+          },
+          "news_id": "news_2651bd036685381f2355",
+          "content_version": "cv_e90be5f9c2d62379e497"
+        },
+        {
+          "title": "ArXiv: генерация изображений снизила точность зрительных ответов на 3,7 п.п.",
+          "fact": "Исследование на arXiv проверило, помогает ли сгенерированное вспомогательное изображение отвечать на визуальный вопрос. На 13 парах зрительно-языковых моделей и генераторов средняя точность снизилась на 3,7 процентного пункта, с падением в 9 из 10 наборов данных.",
+          "why_important": "Если результаты воспроизводимы, они показывают, что генерация дополнительных изображений не всегда улучшает визуальное рассуждение и может вносить шум.",
+          "description": "Исследование на arXiv проверило, помогает ли сгенерированное вспомогательное изображение отвечать на визуальный вопрос. На 13 парах зрительно-языковых моделей и генераторов средняя точность снизилась на 3,7 процентного пункта, с падением в 9 из 10 наборов данных.",
+          "related_levels": [
+            4
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2611.34935v1"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 4: бенчмарк сдерживает перенос генеративных приёмов в архитектуры рассуждения.",
+          "watch_next": "Следить за повторением результата на новых зрительно-языковых моделях и генераторах.",
+          "place_id": "srt6-structural-verification-services",
+          "place_confidence": 0.61,
+          "place_reason": "Работа проверяет заявленную пользу метода на серии моделей и наборов данных.",
+          "sources_meta": [
+            {
+              "url": "https://arxiv.org/abs/2611.34935v1",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Эмпирический результат указывает на риск ухудшения мультимодальных ответов при добавлении сгенерированных изображений."
+          },
+          "news_id": "news_1fd2087c540f058f6d52",
+          "content_version": "cv_4757c6558f2c94b1d04e"
+        },
+        {
+          "title": "ArXiv: выбор атакующей политики искажает оценку AI-мониторов",
+          "fact": "Статья на arXiv изучает AI-мониторы, которые помечают опасное поведение агентов, и рассматривает бывший производственный монитор OpenAI как пример. Авторы находят, что измеренная доля ложных пропусков сильно зависит от метода генерации атакующих политик и уровня их оптимизации.",
+          "why_important": "",
+          "description": "Статья на arXiv изучает AI-мониторы, которые помечают опасное поведение агентов, и рассматривает бывший производственный монитор OpenAI как пример. Авторы находят, что измеренная доля ложных пропусков сильно зависит от метода генерации атакующих политик и уровня их оптимизации.",
+          "related_levels": [
+            8,
+            4
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2611.34934v1"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 8: метод генерации атак меняет доверие к публичным оценкам безопасности агентов.",
+          "watch_next": "Следить за тем, появятся ли стандартизированные наборы атакующих политик для оценки AI-мониторов.",
+          "place_id": "srt6-structural-verification-services",
+          "place_confidence": 0.86,
+          "place_reason": "Работа прямо анализирует процедуру испытания мониторов AI-агентов.",
+          "sources_meta": [
+            {
+              "url": "https://arxiv.org/abs/2611.34934v1",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "news_id": "news_0c272f1d0957d70a0543",
+          "importance": null,
+          "content_version": "cv_63ff2a392fe471321090"
+        },
+        {
+          "title": "ArXiv представил μ-Bench для многопользовательских голосовых агентов",
+          "fact": "В статье на arXiv представлен μ-Bench — бенчмарк совместного выполнения задач в закрытом цикле для полнодуплексных многопользовательских голосовых агентов. Участники симуляции действуют из изолированных профилей.",
+          "why_important": "Если бенчмарк окажется полезным, он может помочь сравнивать системы голосовых агентов в сценариях с несколькими пользователями и одновременным взаимодействием.",
+          "description": "В статье на arXiv представлен μ-Bench — бенчмарк совместного выполнения задач в закрытом цикле для полнодуплексных многопользовательских голосовых агентов. Участники симуляции действуют из изолированных профилей.",
+          "related_levels": [
+            3,
+            4
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2611.34920v1"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 3: бенчмарк задаёт нормы работы агентов в совместных профессиональных средах.",
+          "watch_next": "Следить за первыми результатами коммерческих голосовых агентов на μ-Bench.",
+          "place_id": "srt6-structural-verification-services",
+          "place_confidence": 0.78,
+          "place_reason": "Бенчмарк проверяет поведение агентов в ограниченных сценариях взаимодействия.",
+          "sources_meta": [
+            {
+              "url": "https://arxiv.org/abs/2611.34920v1",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "low",
+            "rationale": "Это исследовательский бенчмарк для специализированного класса голосовых агентов; значимость зависит от принятия сообществом и практической применимости."
+          },
+          "news_id": "news_7899a915459b0d692f6f",
+          "content_version": "cv_52fb32ba993330f8cbe5"
+        },
+        {
+          "title": "ArXiv ввёл BioScore для оценки биологии в моделях патологии",
+          "fact": "Статья на arXiv представила BioScore — бенчмарк для оценки того, насколько кодировщик изображений отражает идентичности клеток. В качестве опоры используются данные пространственной транскриптомики той же ткани.",
+          "why_important": "Если методика надежна, она может улучшить оценку того, насколько модели патологии улавливают биологически значимые признаки, а не только визуальные корреляции.",
+          "description": "Статья на arXiv представила BioScore — бенчмарк для оценки того, насколько кодировщик изображений отражает идентичности клеток. В качестве опоры используются данные пространственной транскриптомики той же ткани.",
+          "related_levels": [
+            7,
+            4
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2611.34930v1"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 7: бенчмарк связывает модельные признаки с биологическим знанием и лабораторной проверкой.",
+          "watch_next": "Следить за применением BioScore к новым моделям патологии и публикацией сравнительных таблиц.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://arxiv.org/abs/2611.34930v1",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "low",
+            "rationale": "BioScore относится к исследовательской оценке моделей патологии; потенциальная значимость есть для медико-биологических AI-команд, но бизнес-эффект не подтвержден."
+          },
+          "news_id": "news_fbfcf56e67bbe252d922",
+          "content_version": "cv_f72a0bd306b9f34d00fb"
+        },
+        {
+          "title": "NVIDIA открыла данные и ускорение для Nemotron 3.5 Parse",
+          "fact": "Hugging Face опубликовал материал NVIDIA о развитии Nemotron 3.5 Parse, открытых данных, дообучении и более быстром инференсе. Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "",
+          "description": "Hugging Face опубликовал материал NVIDIA о развитии Nemotron 3.5 Parse, открытых данных, дообучении и более быстром инференсе. Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            5,
+            4
+          ],
+          "sources": [
+            "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 5: открытые данные и дообучение переводят разбор документов в повторяемую производственную функцию.",
+          "watch_next": "Следить за публикацией наборов данных, рецептов дообучения и метрик скорости Nemotron 3.5 Parse.",
+          "place_id": null,
+          "place_confidence": 0.58,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+              "domain": "",
+              "published_at": "2026-11-26"
+            }
+          ],
+          "news_id": "news_3d2697b636d74b834fc0",
+          "importance": null,
+          "content_version": "cv_39dacd12f5a231b34701"
+        }
+      ],
+      "event_count": 6
+    },
+    {
+      "level": 5,
+      "name": "Экономическое разделение труда между фирмами",
+      "level_summary": "Экономическое разделение труда сегодня проявилось в двух направлениях: аренда вычислений между Google и SpaceX и перевод армейских AI-станций L3Harris и Palantir в производство.",
+      "events": [
+        {
+          "title": "Google заинтересовалась арендой дополнительных вычислений у SpaceX",
+          "fact": "Bloomberg сообщил, что, по словам Илона Маска в социальных сетях, Google выразила интерес к аренде дополнительных вычислительных мощностей у SpaceX. Маск не привёл подробностей.",
+          "why_important": "Если интерес перейдёт в соглашение, это может показать дополнительный спрос на внешние вычислительные ресурсы со стороны крупных технологических компаний.",
+          "description": "Bloomberg сообщил, что, по словам Илона Маска в социальных сетях, Google выразила интерес к аренде дополнительных вычислительных мощностей у SpaceX. Маск не привёл подробностей.",
+          "related_levels": [
+            2,
+            9
+          ],
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
+          ],
+          "srt_significance": "Ур. 5 → Ур. 2: аренда вычислений связывает облачный спрос с новой инфраструктурной площадкой.",
+          "watch_next": "Следить за подтверждением Google или SpaceX о размере, сроке и размещении вычислительной аренды.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+              "domain": "",
+              "published_at": "2026-11-28"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Факт указывает на интерес Google к дополнительным вычислительным мощностям SpaceX, но нет данных о сделке, масштабе или сроках."
+          },
+          "news_id": "news_a079a8958d6f8bdd2fab",
+          "content_version": "cv_c50daf13c073d8e1cf24"
+        },
+        {
+          "title": "L3Harris и Palantir запустили в производство станции TITAN армии США",
+          "fact": "Defence Industry Europe сообщил, что L3Harris и Palantir перевели наземные станции TITAN армии США в производство. В заголовке указано, что проект сочетает AI с полевыми коммуникациями.",
+          "why_important": "Производственный этап может означать продвижение системы от разработки к поставкам, что важно для оборонных подрядчиков и внедрения AI в военные коммуникации.",
+          "description": "Defence Industry Europe сообщил, что L3Harris и Palantir перевели наземные станции TITAN армии США в производство. В заголовке указано, что проект сочетает AI с полевыми коммуникациями.",
+          "related_levels": [
+            4,
+            7
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWjRqWFZzUHBZTWZyckQ2NHEweDJOOGw1TnBkUE9NZmRORHBUNzVmQV9weXVHUDJrejdaWkNJTHlYSWQ4M2RnN09KLVRjS0pHeGpGNTQ1T3ZwYnJHYmFEMWd0QWJGVDlIR29xLUJHYmhUVFJBUl9BSUhCTUcwbWpzbG8yQ3NlSExFcmRQZzVfWUVpdlBZbzV3VWlVdnAxN2puWjExN2hOQU9CNGRfNGt3ajh0aHpGSm9xT2ZBTzRnRHQyR082X2hpRXJXX2pQcExTcTN2NElR?oc=5"
+          ],
+          "srt_significance": "Ур. 5 → Ур. 4: оборонный интегратор переводит AI-коммуникационный стек в серийное производство.",
+          "watch_next": "Следить за числом поставленных станций TITAN и этапами развёртывания в армейских подразделениях.",
+          "place_id": "srt7-sovereign-ai-security",
+          "place_confidence": 0.74,
+          "place_reason": "Событие относится к оборонной AI-инфраструктуре и закрытым военным системам.",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWjRqWFZzUHBZTWZyckQ2NHEweDJOOGw1TnBkUE9NZmRORHBUNzVmQV9weXVHUDJrejdaWkNJTHlYSWQ4M2RnN09KLVRjS0pHeGpGNTQ1T3ZwYnJHYmFEMWd0QWJGVDlIR29xLUJHYmhUVFJBUl9BSUhCTUcwbWpzbG8yQ3NlSExFcmRQZzVfWUVpdlBZbzV3VWlVdnAxN2puWjExN2hOQU9CNGRfNGt3ajh0aHpGSm9xT2ZBTzRnRHQyR082X2hpRXJXX2pQcExTcTN2NElR?oc=5",
+              "domain": "",
+              "published_at": "2026-11-28"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Переход наземных станций TITAN армии США в производство указывает на значимый этап оборонной программы с участием L3Harris и Palantir."
+          },
+          "news_id": "news_f80a6940f27bce21ff35",
+          "content_version": "cv_4197dacdb54316857c38"
+        }
+      ],
+      "event_count": 2
+    },
+    {
+      "level": 4,
+      "name": "«Железные» технологии",
+      "level_summary": "На аппаратно-модельном уровне сегодня заметны поиски эффективности и локальности: фотонные чипы для инференса, Trainium3 для видео, AMD-дашборд llama.cpp и новая архитектура Mixture-of-Loops.",
+      "events": [
+        {
+          "title": "Q.ANT делает AI-чип на световых волнах для снижения энергозатрат",
+          "fact": "Wired сообщил, что немецкая компания Q.ANT пытается сократить энергию, нужную для запуска AI-моделей, используя свет для выполнения самых тяжёлых вычислений. Материал описывает новый тип чипа на волнах света.",
+          "why_important": "Если технология окажется работоспособной и масштабируемой, она может снизить энергозатраты AI-вычислений, что важно для дата-центров и производителей специализированных чипов.",
+          "description": "Wired сообщил, что немецкая компания Q.ANT пытается сократить энергию, нужную для запуска AI-моделей, используя свет для выполнения самых тяжёлых вычислений. Материал описывает новый тип чипа на волнах света.",
+          "related_levels": [
+            1,
+            5
+          ],
+          "sources": [
+            "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+          ],
+          "srt_significance": "Ур. 4 → Ур. 1: энергоэффективный инференс снижает зависимость AI-нагрузок от роста электропотребления.",
+          "watch_next": "Следить за независимыми тестами Q.ANT по энергопотреблению и точности на реальных AI-моделях.",
+          "place_id": "srt4-inference-specific-asics",
+          "place_confidence": 0.67,
+          "place_reason": "Чип на световых волнах нацелен на выполнение AI-инференса эффективнее универсальных GPU.",
+          "sources_meta": [
+            {
+              "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+              "domain": "",
+              "published_at": "2026-11-27"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Тема энергоэффективных AI-чипов значима для стоимости вычислений, но факт описывает попытку Q.ANT, а не подтверждённый коммерческий результат."
+          },
+          "news_id": "news_8a7bedc20d3b6ed3ea23",
+          "content_version": "cv_3ae0700679a3279cb9df"
+        },
+        {
+          "title": "Hugging Face показал генерацию видео LTX-2.5 на Trainium3",
+          "fact": "Hugging Face опубликовал материал «Taking Trainium3 to the Track: Generating Videos with LTX-2.5». Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "Если материал содержит воспроизводимый пример генерации видео на Trainium3, он может быть полезен для оценки применимости этой платформы к video AI-задачам.",
+          "description": "Hugging Face опубликовал материал «Taking Trainium3 to the Track: Generating Videos with LTX-2.5». Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            5,
+            2
+          ],
+          "sources": [
+            "https://huggingface.co/blog/video-trainium3"
+          ],
+          "srt_significance": "Ур. 4 → Ур. 5: специализированный ускоритель входит в цепочку производства видео-моделей.",
+          "watch_next": "Следить за опубликованными метриками скорости, стоимости и качества LTX-2.5 на Trainium3.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://huggingface.co/blog/video-trainium3",
+              "domain": "",
+              "published_at": "2026-11-27"
+            }
+          ],
+          "importance": null,
+          "news_id": "news_c2bd7953104652e48b06",
+          "content_version": "cv_19032c39424ed6fb819b"
+        },
+        {
+          "title": "Hugging Face запустил дашборд llama.cpp для AMD Ryzen и Radeon",
+          "fact": "Hugging Face опубликовал материал о дашборде бенчмарков llama.cpp для AMD Ryzen и Radeon. Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "Если дашборд содержит сопоставимые метрики, он может помочь разработчикам оценивать производительность llama.cpp на потребительском AMD-железе.",
+          "description": "Hugging Face опубликовал материал о дашборде бенчмарков llama.cpp для AMD Ryzen и Radeon. Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            6,
+            3
+          ],
+          "sources": [
+            "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+          ],
+          "srt_significance": "Ур. 4 → Ур. 6: аппаратные тесты локального инференса становятся воспроизводимой методикой выбора стека.",
+          "watch_next": "Следить за пополнением дашборда новыми моделями, чипами AMD и режимами квантизации.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+              "domain": "",
+              "published_at": "2026-11-26"
+            }
+          ],
+          "importance": {
+            "level": "low",
+            "rationale": "Подтвержден только факт публикации материала о дашборде бенчмарков; доказательств влияния на рынок или продукты нет."
+          },
+          "news_id": "news_a734da9d3a1d876054f8",
+          "content_version": "cv_35b24ce3f115fd172eaa"
+        },
+        {
+          "title": "ArXiv предложил Mixture-of-Loops Transformer с памятью KV",
+          "fact": "Статья на arXiv представила Mixture-of-Loops Transformer. Авторы пишут, что механизм Mixture-of-Loops Attention использует ключи и значения как память между петлями, чтобы продвинуть границу выразительности и эффективности.",
+          "why_important": "Если заявленный подход подтвердится, он может быть релевантен для архитектур Transformer и оптимизации работы с памятью KV.",
+          "description": "Статья на arXiv представила Mixture-of-Loops Transformer. Авторы пишут, что механизм Mixture-of-Loops Attention использует ключи и значения как память между петлями, чтобы продвинуть границу выразительности и эффективности.",
+          "related_levels": [
+            6
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2611.34923v1"
+          ],
+          "srt_significance": "Ур. 4 → Ур. 6: новая архитектура требует отдельных проверок эффективности и качества рассуждения.",
+          "watch_next": "Следить за сравнением MoLT с обычными Transformer и MoE на одинаковых вычислительных бюджетах.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://arxiv.org/abs/2611.34923v1",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "low",
+            "rationale": "Это исследовательская публикация с заявленным механизмом; нет независимой проверки, бенчмарков или признаков коммерческого применения."
+          },
+          "news_id": "news_df48ba91d19d058b40f6",
+          "content_version": "cv_f1d0ed7088bb57360a8b"
+        },
+        {
+          "title": "IBM описала Indic Voice Agent с CUGA",
+          "fact": "Hugging Face опубликовал материал IBM Research «An Indic Voice Agent with CUGA». Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "",
+          "description": "Hugging Face опубликовал материал IBM Research «An Indic Voice Agent with CUGA». Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            3,
+            6
+          ],
+          "sources": [
+            "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
+          ],
+          "srt_significance": "Ур. 4 → Ур. 3: локализованный голосовой агент переносит AI-интерфейсы в новые языковые профессии и сервисы.",
+          "watch_next": "Следить за языками, задачами и метриками качества, опубликованными для Indic Voice Agent.",
+          "place_id": null,
+          "place_confidence": 0.42,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "news_id": "news_0077e07924e43bf73f6b",
+          "importance": null,
+          "content_version": "cv_e6753a01eb09d2908f47"
+        }
+      ],
+      "event_count": 5
+    },
+    {
+      "level": 3,
+      "name": "Социально-профессиональная структура",
+      "level_summary": "Социально-профессиональный уровень сегодня показывает сдвиг от абстрактной тревоги к реорганизации труда: деревни Китая становятся AI-хабами, CEPR обсуждает спрос на труд, а HR-источники фиксируют разрыв между внедрением AI и обучением.",
+      "events": [
+        {
+          "title": "AFP: стареющие деревни Китая стали площадками AI-талантов",
+          "fact": "AFP сообщил, что стареющие деревни Китая принимают у себя AI-хабы талантов. Аналогичное сообщение опубликовано The Japan Times.",
+          "why_important": "",
+          "description": "AFP сообщил, что стареющие деревни Китая принимают у себя AI-хабы талантов. Аналогичное сообщение опубликовано The Japan Times.",
+          "related_levels": [
+            2,
+            7
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wcXdmb1VvWENFcDFmb0JRaWNkWEYtdzdhRFMtQnctTXFBUGZ4SXRPTXl4NUJ5eUFiOW5tRXRwT0RpNnBPZnpMY3Y5LTd2QjJtMVVfNzdQckJsakYwNnltMmRoemxBY1ZCMHhaNXc0NWg4TDhPX2g4Nmd3?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjVSUWdtSHJUMTgxdTRhMk5BQzhCUUdaenkweVdnREZydmFIdW9wYUg1ZFJ2MXotTHBhRkZnQ05Hd2hKNUpfY2hzMTJPeEhwX2JGU294YllhelgxOW1aVGg5SS1JSGcxTTJoYW0tTWU5b3dQSndvZDdmV1lGOHllR3dnVTh3LUNKQUhz?oc=5"
+          ],
+          "srt_significance": "Ур. 3 → Ур. 2: профессиональные AI-компетенции начинают переразмещаться в сельские территории.",
+          "watch_next": "Следить за числом таких хабов, их специализацией и связью с работодателями в Китае.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wcXdmb1VvWENFcDFmb0JRaWNkWEYtdzdhRFMtQnctTXFBUGZ4SXRPTXl4NUJ5eUFiOW5tRXRwT0RpNnBPZnpMY3Y5LTd2QjJtMVVfNzdQckJsakYwNnltMmRoemxBY1ZCMHhaNXc0NWg4TDhPX2g4Nmd3?oc=5",
+              "domain": "",
+              "published_at": "2026-11-29"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjVSUWdtSHJUMTgxdTRhMk5BQzhCUUdaenkweVdnREZydmFIdW9wYUg1ZFJ2MXotTHBhRkZnQ05Hd2hKNUpfY2hzMTJPeEhwX2JGU294YllhelgxOW1aVGg5SS1JSGcxTTJoYW0tTWU5b3dQSndvZDdmV1lGOHllR3dnVTh3LUNKQUhz?oc=5",
+              "domain": "",
+              "published_at": "2026-11-29"
+            }
+          ],
+          "news_id": "news_e73d43fcdcc6a86a7ef9",
+          "importance": null,
+          "content_version": "cv_4e516ac8c8a513653b5b"
+        },
+        {
+          "title": "CEPR разобрал изменение спроса на труд по мере улучшения AI",
+          "fact": "CEPR опубликовал материал «How labour demand is changing as AI improves». Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "Материал может быть полезен как индикатор экспертного внимания к влиянию AI на спрос на труд, но без содержания исследования его значение ограничено.",
+          "description": "CEPR опубликовал материал «How labour demand is changing as AI improves». Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            7,
+            5
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX0RnbG5LbjlpRWxzLVlpaHc1X2h4Ylo1T3hJQlBEZHBfNk52NkdwUXlwcjB1d1hzUGVQWXN1VU1QQW02YTRCNUlYU3V6S3ZMODVxcVhGbjZ4N3BYOUpiVzM5VjJNemxWOWdIdEVPSWhFeXVWTW01MQ?oc=5"
+          ],
+          "srt_significance": "Ур. 3 → Ур. 7: анализ спроса на труд задаёт новые вопросы для образования и исследований занятости.",
+          "watch_next": "Следить за тем, какие профессии CEPR выделяет как растущие или сокращающиеся из-за AI.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX0RnbG5LbjlpRWxzLVlpaHc1X2h4Ylo1T3hJQlBEZHBfNk52NkdwUXlwcjB1d1hzUGVQWXN1VU1QQW02YTRCNUlYU3V6S3ZMODVxcVhGbjZ4N3BYOUpiVzM5VjJNemxWOWdIdEVPSWhFeXVWTW01MQ?oc=5",
+              "domain": "",
+              "published_at": "2026-11-29"
+            }
+          ],
+          "importance": {
+            "level": "low",
+            "rationale": "Есть только факт публикации аналитического материала CEPR без подтверждённых выводов или данных о последствиях."
+          },
+          "news_id": "news_bce6e41fa3dc9e185a26",
+          "content_version": "cv_d6dc6791ce9d51f49b9b"
+        },
+        {
+          "title": "HR Dive: компании внедряют AI, но редко меняют культуру",
+          "fact": "HR Dive сообщил о новом отчёте, согласно которому многие компании используют AI, но немногие сопровождают это культурными изменениями. В заметке говорится, что CHRO, связывающие культуру и использование AI-инструментов, были «вдвое более вероятны» для сохранения превосходных рыночных результатов.",
+          "why_important": "",
+          "description": "HR Dive сообщил о новом отчёте, согласно которому многие компании используют AI, но немногие сопровождают это культурными изменениями. В заметке говорится, что CHRO, связывающие культуру и использование AI-инструментов, были «вдвое более вероятны» для сохранения превосходных рыночных результатов.",
+          "related_levels": [
+            5
+          ],
+          "sources": [
+            "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/"
+          ],
+          "srt_significance": "Ур. 3 → Ур. 5: культурная настройка становится условием производственной отдачи от AI-инструментов.",
+          "watch_next": "Следить за тем, какие практики CHRO отчёт связывает с устойчивым использованием AI.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/",
+              "domain": "",
+              "published_at": "2026-11-24"
+            }
+          ],
+          "news_id": "news_fa1b946bc347cced1d0b",
+          "importance": null,
+          "content_version": "cv_5facc9295e54d3e5e26e"
+        },
+        {
+          "title": "HR Dive: обучение остаётся узким местом внедрения AI",
+          "fact": "HR Dive сообщил, что обучение важно для внедрения AI, но сталкивается с препятствиями. В заметке говорится, что неравный доступ к обучению AI-инструментам может ограничивать более широкое использование и тормозить трансформацию компаний.",
+          "why_important": "",
+          "description": "HR Dive сообщил, что обучение важно для внедрения AI, но сталкивается с препятствиями. В заметке говорится, что неравный доступ к обучению AI-инструментам может ограничивать более широкое использование и тормозить трансформацию компаний.",
+          "related_levels": [
+            5,
+            7
+          ],
+          "sources": [
+            "https://www.hrdive.com/news/training-is-key-to-ai-adoption-but-is-still-hitting-roadblocks/875542/"
+          ],
+          "srt_significance": "Ур. 3 → Ур. 5: доступ к обучению AI становится условием участия работников в новых процессах.",
+          "watch_next": "Следить за метриками охвата AI-обучением по ролям, подразделениям и уровням должностей.",
+          "place_id": null,
+          "place_confidence": 0.56,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.hrdive.com/news/training-is-key-to-ai-adoption-but-is-still-hitting-roadblocks/875542/",
+              "domain": "",
+              "published_at": "2026-11-24"
+            }
+          ],
+          "news_id": "news_298be42c44ed2b24a615",
+          "importance": null,
+          "content_version": "cv_7c7f3e75c90daa891368"
+        }
+      ],
+      "event_count": 4
+    },
+    {
+      "level": 2,
+      "name": "Пространственная организация",
+      "level_summary": "Пространственная организация AI сегодня изменилась через три сигнала: дефицит офисного пространства в Нью-Йорке, остановку стройки Google в Бельгии и военную уязвимость дата-центров.",
+      "events": [
+        {
+          "title": "AI-компании соревнуются за дефицитные площади в Нью-Йорке",
+          "fact": "The New York Times сообщил, что AI-компании борются за пространство в Нью-Йорке, где его мало. Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "Это может указывать на локальный спрос AI-компаний на офисные или операционные площади, но без деталей нельзя оценить масштаб тренда.",
+          "description": "The New York Times сообщил, что AI-компании борются за пространство в Нью-Йорке, где его мало. Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            3,
+            5
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5"
+          ],
+          "srt_significance": "Ур. 2 → Ур. 3: дефицит городских площадей влияет на размещение AI-команд и найм.",
+          "watch_next": "Следить за арендными сделками AI-компаний и переездом команд из Нью-Йорка в соседние хабы.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
+              "domain": "",
+              "published_at": "2026-11-29"
+            }
+          ],
+          "importance": {
+            "level": "low",
+            "rationale": "Есть только заголовок о конкуренции AI-компаний за дефицитные площади в Нью-Йорке без данных о сделках, ценах или затронутых компаниях."
+          },
+          "news_id": "news_5e697472da17bf873a5a",
+          "content_version": "cv_da3874c04885afa68800"
+        },
+        {
+          "title": "BBC: Google остановила незаконную стройку AI-дата-центра в Бельгии",
+          "fact": "BBC сообщил, что Google остановила «незаконное строительство» бельгийского AI-дата-центра. Подробности во входном сообщении ограничены заголовком источника.",
+          "why_important": "Если сообщение точно отражает ситуацию, кейс указывает на регуляторные и разрешительные риски для строительства AI-инфраструктуры в Европе.",
+          "description": "BBC сообщил, что Google остановила «незаконное строительство» бельгийского AI-дата-центра. Подробности во входном сообщении ограничены заголовком источника.",
+          "related_levels": [
+            8,
+            1
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5"
+          ],
+          "srt_significance": "Ур. 2 → Ур. 8: размещение дата-центра зависит от местных правил и доверия к девелоперу.",
+          "watch_next": "Следить за решением бельгийских органов по разрешениям и срокам возобновления стройки Google.",
+          "place_id": "srt8-ethical-dc-development",
+          "place_confidence": 0.63,
+          "place_reason": "Событие касается законности и процедур строительства дата-центра.",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+              "domain": "",
+              "published_at": "2026-11-29"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Затронуты Google, AI-дата-центр и возможное нарушение строительных требований, но детали и масштаб не подтверждены."
+          },
+          "news_id": "news_c3981605f2deeb5447bd",
+          "content_version": "cv_cee9d8fb902889f8f132"
+        },
+        {
+          "title": "Ars Live: военные атаки на дата-центры и облака не прекратятся",
+          "fact": "Ars Technica пересказал выпуск Ars Live и сообщил, что у военных есть много причин целиться в дата-центры и облако во время войны. В заголовке говорится, что не стоит ожидать прекращения таких атак.",
+          "why_important": "",
+          "description": "Ars Technica пересказал выпуск Ars Live и сообщил, что у военных есть много причин целиться в дата-центры и облако во время войны. В заголовке говорится, что не стоит ожидать прекращения таких атак.",
+          "related_levels": [
+            7,
+            5
+          ],
+          "sources": [
+            "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/"
+          ],
+          "srt_significance": "Ур. 2 → Ур. 7: физическая уязвимость облаков меняет требования к защищённым AI-системам.",
+          "watch_next": "Следить за новыми стандартами резервирования и физической защиты облачных регионов в военное время.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "news_id": "news_e0d965bae52b98751269",
+          "importance": null,
+          "content_version": "cv_17509a6ba4ceb3284fc8"
+        }
+      ],
+      "event_count": 3
+    },
+    {
+      "level": 1,
+      "name": "Природные ресурсы и география",
+      "level_summary": "Ресурсный уровень сегодня задают коммунальные сделки и генерация под большие нагрузки: Wyoming обсуждает 3 ГВт близкого портфеля дата-центров, TVA — $1,7 млрд сделку, FirstEnergy — газовую станцию за $2,5 млрд.",
+      "events": [
+        {
+          "title": "Cheyenne Light ведёт 3 ГВт близкого портфеля дата-центров",
+          "fact": "Utility Dive сообщил, что Cheyenne Light, чей рекорд пиковой нагрузки составляет 439 МВт, работает над 3 ГВт близкого портфеля дата-центров. Компания также видит ещё 2,5 ГВт возникающих возможностей, а в заголовке упомянуты сделки Microsoft на фоне строительства в Wyoming.",
+          "why_important": "Такой объём потенциальной нагрузки может резко изменить требования к генерации, передаче, тарифам и планированию сети в зоне обслуживания Cheyenne Light.",
+          "description": "Utility Dive сообщил, что Cheyenne Light, чей рекорд пиковой нагрузки составляет 439 МВт, работает над 3 ГВт близкого портфеля дата-центров. Компания также видит ещё 2,5 ГВт возникающих возможностей, а в заголовке упомянуты сделки Microsoft на фоне строительства в Wyoming.",
+          "related_levels": [
+            2,
+            9
+          ],
+          "sources": [
+            "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/"
+          ],
+          "srt_significance": "Ур. 1 → Ур. 2: энергоснабжение определяет темп и место размещения дата-центров.",
+          "watch_next": "Следить за межсетевыми заявками, договорами нагрузки и источниками генерации для портфеля Cheyenne Light.",
+          "place_id": "srt1-ai-dedicated-energy",
+          "place_confidence": 0.82,
+          "place_reason": "Коммунальная компания готовит энергоснабжение крупных дата-центров.",
+          "sources_meta": [
+            {
+              "url": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+              "domain": "",
+              "published_at": "2026-11-25"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Заявленный близкий портфель дата-центров в 3 ГВт существенно превышает рекордную пиковую нагрузку utility в 439 МВт и может materially изменить нагрузку на энергосистему."
+          },
+          "news_id": "news_f0e9b6feef8d64143747",
+          "content_version": "cv_7eb260724419d820efdc"
+        },
+        {
+          "title": "TVA раскрыла сделку дата-центра на $1,7 млрд по тарифу крупных нагрузок",
+          "fact": "Utility Dive сообщил, что TVA представила сделку дата-центра на $1,7 млрд в рамках нового тарифа для крупных нагрузок. В заметке также сказано, что TVA получила первый малый модульный реакторный строительный пермит NRC для BWRX-300 на площадке Clinch River, но ещё не решила, строить ли его.",
+          "why_important": "",
+          "description": "Utility Dive сообщил, что TVA представила сделку дата-центра на $1,7 млрд в рамках нового тарифа для крупных нагрузок. В заметке также сказано, что TVA получила первый малый модульный реакторный строительный пермит NRC для BWRX-300 на площадке Clinch River, но ещё не решила, строить ли его.",
+          "related_levels": [
+            5,
+            2
+          ],
+          "sources": [
+            "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/"
+          ],
+          "srt_significance": "Ур. 1 → Ур. 5: энерготариф становится условием экономической сделки дата-центра.",
+          "watch_next": "Следить за условиями тарифа TVA и решением о строительстве BWRX-300 на Clinch River.",
+          "place_id": "srt1-ai-dedicated-energy",
+          "place_confidence": 0.78,
+          "place_reason": "Сделка напрямую связывает дата-центр с тарифом энергоснабжения крупной нагрузки.",
+          "sources_meta": [
+            {
+              "url": "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
+              "domain": "",
+              "published_at": "2026-11-24"
+            }
+          ],
+          "news_id": "news_5de1e900a3ad2d8cfb37",
+          "importance": null,
+          "content_version": "cv_723f2af0be73714dbf0e"
+        },
+        {
+          "title": "FirstEnergy получила одобрение газовой станции за $2,5 млрд в West Virginia",
+          "fact": "Utility Dive сообщил, что коммунальные компании FirstEnergy получили одобрение газовой станции стоимостью $2,5 млрд в West Virginia. Защитники потребителей и экологические группы выступали против проекта, ссылаясь на прогнозы роста нагрузки и перенос риска на плательщиков тарифов.",
+          "why_important": "Если проект будет реализован, он может стать значимым элементом энергоснабжения и инвестиционной программы в West Virginia, одновременно усиливая споры о допустимости перекладывания рисков на потребителей.",
+          "description": "Utility Dive сообщил, что коммунальные компании FirstEnergy получили одобрение газовой станции стоимостью $2,5 млрд в West Virginia. Защитники потребителей и экологические группы выступали против проекта, ссылаясь на прогнозы роста нагрузки и перенос риска на плательщиков тарифов.",
+          "related_levels": [
+            9,
+            2
+          ],
+          "sources": [
+            "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/"
+          ],
+          "srt_significance": "Ур. 1 → Ур. 9: прогнозы нагрузки переводятся в капитальные вложения и распределение риска через тарифы.",
+          "watch_next": "Следить за тем, какие категории нагрузки FirstEnergy укажет в обосновании станции и тарифных делах.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
+              "domain": "",
+              "published_at": "2026-11-24"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Регуляторное одобрение проекта стоимостью $2,5 млрд может существенно повлиять на капитальные планы FirstEnergy utilities и тарифные риски."
+          },
+          "news_id": "news_60e99f983b54d2b1f1ad",
+          "content_version": "cv_810c23420a411a7dd3e6"
+        }
+      ],
+      "event_count": 3
+    }
+  ],
+  "cross_level_links": [
+    {
+      "title": "Энергия становится предварительным условием размещения AI",
+      "description": "Сделки Cheyenne Light и TVA показывают цепочку У1 → У2 → У5: коммунальная мощность определяет площадку, а площадка фиксирует экономическую сделку дата-центра.",
+      "levels": [
+        1,
+        2,
+        5
+      ],
+      "sources": [
+        "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+        "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/"
+      ]
+    },
+    {
+      "title": "Верификация агентов переходит от обещаний к тестовым средам",
+      "description": "Спор вокруг Claude и работа об атакующих политиках связывают У8 → У6 → У4: доверие к модели требует проверяемой методики и влияет на архитектуры мониторинга.",
+      "levels": [
+        8,
+        6,
+        4
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://arxiv.org/abs/2611.34934v1",
+        "https://arxiv.org/abs/2611.34920v1"
+      ]
+    },
+    {
+      "title": "Городское и сельское размещение AI-труда расходятся",
+      "description": "Нью-Йорк сталкивается с дефицитом площадей, а китайские деревни принимают AI-хабы: У2 → У3 показывает два разных режима сборки талантов.",
+      "levels": [
+        2,
+        3
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wcXdmb1VvWENFcDFmb0JRaWNkWEYtdzdhRFMtQnctTXFBUGZ4SXRPTXl4NUJ5eUFiOW5tRXRwT0RpNnBPZnpMY3Y5LTd2QjJtMVVfNzdQckJsakYwNnltMmRoemxBY1ZCMHhaNXc0NWg4TDhPX2g4Nmd3?oc=5"
+      ]
+    },
+    {
+      "title": "Контентные платформы сами задают границы AI-происхождения",
+      "description": "Tidal и судебный спор OpenAI с Apple показывают У8 → У5: правила допуска и контроля поставщиков становятся механизмом перестройки цепочек контента и сервисов.",
+      "levels": [
+        8,
+        5
+      ],
+      "sources": [
+        "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      ]
+    }
+  ],
+  "structural_shifts": [
+    {
+      "title": "AI-инфраструктура переходит от облачного спроса к энергетическим сделкам",
+      "from": "Вычисления планировались как облачный ресурс, отделённый от конкретной генерации и тарифов.",
+      "to": "Размещение дата-центров всё чаще фиксируется через коммунальные портфели, тарифы крупных нагрузок и спорные инвестиции в генерацию.",
+      "through": "Сигналы Cheyenne Light, TVA, FirstEnergy и интерес Google к вычислениям SpaceX связывают У1, У2, У5 и У9.",
+      "levels": [
+        1,
+        2,
+        5,
+        9
+      ],
+      "sources": [
+        "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+        "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
+        "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
+        "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
+      ]
+    },
+    {
+      "title": "Безопасность агентов становится дисциплиной воспроизводимого испытания",
+      "from": "Оценка безопасности агентов часто опиралась на отдельные демонстрации или заявления поставщиков.",
+      "to": "Появляются бенчмарки, атакующие политики и публичные репутационные споры, требующие повторяемой методики проверки.",
+      "through": "Anthropic, работа об атакующих политиках, μ-Bench и материал AllenAI о границах агентов собирают контур У8 → У6 → У4.",
+      "levels": [
+        8,
+        6,
+        4
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://arxiv.org/abs/2611.34934v1",
+        "https://arxiv.org/abs/2611.34920v1",
+        "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+      ]
+    },
+    {
+      "title": "AI-труд рассредоточивается между мегаполисами, школами и деревнями",
+      "from": "AI-таланты концентрировались вокруг крупных городов, университетов и зрелых технологических компаний.",
+      "to": "Сигналы дня показывают конкуренцию Нью-Йорка за площади, деревенские AI-хабы Китая и раннее AI-образование в Hohoe.",
+      "through": "Пространственные ограничения У2 соединяются с образовательной и профессиональной подготовкой У7 и У3.",
+      "levels": [
+        2,
+        3,
+        7
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wcXdmb1VvWENFcDFmb0JRaWNkWEYtdzdhRFMtQnctTXFBUGZ4SXRPTXl4NUJ5eUFiOW5tRXRwT0RpNnBPZnpMY3Y5LTd2QjJtMVVfNzdQckJsakYwNnltMmRoemxBY1ZCMHhaNXc0NWg4TDhPX2g4Nmd3?oc=5",
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWHBJVGx1V1c3S1lldWRVQlRDSHNNVVBMWnRVdzR5OWVhbEYtc3hPSmpwemxOTVFpY0dCTTBRQVBETDI5MkRQUUFacW9OeDNCTmRMMnM2SzdrSC1jUlQyaVVEd9IBXEFVX3lxTE1MM1c0YkZveWt6UXhRakEzLWtmeHJJRWRCQWtPaXo5Y0tSNEp5c3NXVTF3QWI4WEpnRVk3cXlpUW94MkFoalpMbUZKdDFmc1Z3aFpPRUYwS2ZQYVpU?oc=5"
+      ]
+    }
+  ],
+  "radar_signals": [
+    {
+      "title": "Частные платформы начинают удалять AI-контент целыми классами",
+      "description": "Решение Tidal убрать 27 млн полностью AI-треков — новый сильный сигнал частного нормотворчества без ожидания закона.",
+      "level_group": "upper",
+      "levels": [
+        8,
+        5
+      ],
+      "status": "strengthening",
+      "sources": [
+        "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+      ]
+    },
+    {
+      "title": "Местные процедуры могут останавливать стройку AI-дата-центров",
+      "description": "Остановка строительства Google в Бельгии показывает, что разрешительный контур становится узким местом для AI-инфраструктуры.",
+      "level_group": "lower",
+      "levels": [
+        2,
+        8
+      ],
+      "status": "new",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5"
+      ]
+    },
+    {
+      "title": "Оценка мониторов AI-агентов зависит от генератора атак",
+      "description": "Работа на arXiv указывает, что ложные пропуски монитора меняются от метода атакующей политики, поэтому сравнения безопасности могут быть нестабильны.",
+      "level_group": "middle",
+      "levels": [
+        6,
+        8
+      ],
+      "status": "new",
+      "sources": [
+        "https://arxiv.org/abs/2611.34934v1"
+      ]
+    },
+    {
+      "title": "Фотонный инференс снова заявлен как ответ на энергоёмкость AI",
+      "description": "Q.ANT тестирует вычисления светом для AI-моделей, что усиливает поиск аппаратных альтернатив росту GPU-потребления.",
+      "level_group": "lower",
+      "levels": [
+        4,
+        1
+      ],
+      "status": "strengthening",
+      "sources": [
+        "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+      ]
+    },
+    {
+      "title": "AI-образование появляется в базовых школах вне крупных хабов",
+      "description": "Ввод AI в 15 школах Hohoe показывает раннее распространение AI-грамотности за пределы зрелых технологических юрисдикций.",
+      "level_group": "upper",
+      "levels": [
+        7,
+        3
+      ],
+      "status": "new",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWHBJVGx1V1c3S1lldWRVQlRDSHNNVVBMWnRVdzR5OWVhbEYtc3hPSmpwemxOTVFpY0dCTTBRQVBETDI5MkRQUUFacW9OeDNCTmRMMnM2SzdrSC1jUlQyaVVEd9IBXEFVX3lxTE1MM1c0YkZveWt6UXhRakEzLWtmeHJJRWRCQWtPaXo5Y0tSNEp5c3NXVTF3QWI4WEpnRVk3cXlpUW94MkFoalpMbUZKdDFmc1Z3aFpPRUYwS2ZQYVpU?oc=5"
+      ]
+    },
+    {
+      "title": "Военная уязвимость облаков входит в повестку дата-центров",
+      "description": "Ars Live подчёркивает, что дата-центры и облака остаются военными целями, что усиливает требования к резервированию AI-нагрузок.",
+      "level_group": "lower",
+      "levels": [
+        2,
+        7
+      ],
+      "status": "strengthening",
+      "sources": [
+        "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/"
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "id": "ai-capex",
+      "name": "AI-CapEx и инфраструктура",
+      "momentum": 50,
+      "category": "accelerating",
+      "rationale": "Вчера тренд был на 44; сегодня сигналы усилились за счёт портфеля Cheyenne Light на 3 ГВт, сделки TVA на $1,7 млрд, остановки стройки Google в Бельгии и интереса Google к вычислениям SpaceX.",
+      "levels": [
+        1,
+        2,
+        5,
+        9
+      ],
+      "is_new": false,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+        "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+        "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "ai-regulation",
+      "name": "Регулирование AI",
+      "momentum": 49,
+      "category": "accelerating",
+      "rationale": "Вчера было 54; сегодня регулирование проявилось точечно: остановка стройки Google в Бельгии, нагрузка AI на открытые записи и частный запрет Tidal, но меньше новых государственных решений.",
+      "levels": [
+        8,
+        2,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+        "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+        "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "agentic-platforms",
+      "name": "Агентные AI-платформы",
+      "momentum": 40,
+      "category": "accelerating",
+      "rationale": "Вчера было 55; сегодня меньше новостей о внедрении, но есть сигналы инфраструктуры агентов: μ-Bench для голосовых агентов, Indic Voice Agent и обсуждение границ агентности учёными. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+      "levels": [
+        3,
+        4,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://arxiv.org/abs/2611.34920v1",
+        "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+        "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 50
+    },
+    {
+      "id": "ai-energy",
+      "name": "Энергетика для AI",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 38; сегодня энергетический сигнал стал конкретнее: Q.ANT связала инференс с экономией энергии, а Utility Dive дала новые примеры тарифов, генерации и дата-центров. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "levels": [
+        1,
+        2,
+        4
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+        "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
+        "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 43
+    },
+    {
+      "id": "agent-security",
+      "name": "Безопасность AI-агентов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 51; сегодня сигнал слабее по масштабу, но методически важен: Anthropic отбивается от обвинений по Claude, а arXiv показывает зависимость оценки мониторов от атакующих политик. (Оценка модели 49: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "levels": [
+        6,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://arxiv.org/abs/2611.34934v1",
+        "https://arxiv.org/abs/2611.34920v1"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 49
+    },
+    {
+      "id": "open-weight-models",
+      "name": "Open-weight модели",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 34; сегодня открытая и локальная инфраструктура получила сигналы от дашборда llama.cpp для AMD и материалов NVIDIA о Nemotron 3.5 Parse с открытыми данными.",
+      "levels": [
+        4,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 1,
+      "signal_urls": [
+        "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "ai-talent-market",
+      "name": "Рынок AI-талантов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 34; сегодня тренд усилили китайские деревенские AI-хабы, материал CEPR о спросе на труд и HR Dive о препятствиях в обучении AI-инструментам.",
+      "levels": [
+        3,
+        7,
+        2
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wcXdmb1VvWENFcDFmb0JRaWNkWEYtdzdhRFMtQnctTXFBUGZ4SXRPTXl4NUJ5eUFiOW5tRXRwT0RpNnBPZnpMY3Y5LTd2QjJtMVVfNzdQckJsakYwNnltMmRoemxBY1ZCMHhaNXc0NWg4TDhPX2g4Nmd3?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX0RnbG5LbjlpRWxzLVlpaHc1X2h4Ylo1T3hJQlBEZHBfNk52NkdwUXlwcjB1d1hzUGVQWXN1VU1QQW02YTRCNUlYU3V6S3ZMODVxcVhGbjZ4N3BYOUpiVzM5VjJNemxWOWdIdEVPSWhFeXVWTW01MQ?oc=5",
+        "https://www.hrdive.com/news/training-is-key-to-ai-adoption-but-is-still-hitting-roadblocks/875542/"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "ai-content-boundaries",
+      "name": "Границы допуска AI-контента",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 49; сегодня Tidal дал сильный количественный сигнал с удалением 27 млн AI-треков, а спор OpenAI и Apple добавил конфликт контроля каналов и поставщиков. (Оценка модели 52: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "levels": [
+        8,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 52
+    },
+    {
+      "id": "ai-audit-trust",
+      "name": "Доверие и аудит AI-результатов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 38; сегодня доверие укрепляется как отдельная методическая область через BioScore, отрицательный результат по зрительному рассуждению и работу о чувствительности AI-мониторов. (Оценка модели 42: независимых источников 1, для «ускоряется» нужно от 3.)",
+      "levels": [
+        6,
+        7,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 1,
+      "signal_urls": [
+        "https://arxiv.org/abs/2611.34930v1",
+        "https://arxiv.org/abs/2611.34935v1",
+        "https://arxiv.org/abs/2611.34934v1"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 42
+    },
+    {
+      "id": "ai-cloud-rental",
+      "name": "AI-облака и аренда вычислений",
+      "momentum": 38,
+      "category": "emerging",
+      "rationale": "Вчера было 33; сегодня тренд получил прямой сигнал от Bloomberg о возможной аренде дополнительных вычислений Google у SpaceX и технический сигнал Trainium3 для видео-нагрузок.",
+      "levels": [
+        2,
+        4,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+        "https://huggingface.co/blog/video-trainium3"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "closed-api-models",
+      "name": "Закрытые API-модели",
+      "momentum": 20,
+      "category": "emerging",
+      "rationale": "Вчера было 25; сегодня закрытые экосистемы дали скорее конфликтный, чем экспансионный сигнал: OpenAI спорит с Apple, а Anthropic вынуждена защищать поведение Claude публично.",
+      "levels": [
+        5,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 1,
+      "signal_urls": [
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "physical-ai",
+      "name": "Физический AI и робототехника",
+      "momentum": 31,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
+      "levels": [
+        5,
+        7,
+        4
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "sovereign-ai",
+      "name": "Суверенный AI (национальные модели)",
+      "momentum": 29,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 36.",
+      "levels": [
+        2,
+        5,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "chip-export-control",
+      "name": "Экспортный контроль чипов",
+      "momentum": 27,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 34.",
+      "levels": [
+        1,
+        4,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "ai-market-repricing",
+      "name": "Переоценка AI-активов",
+      "momentum": -22,
+      "category": "decelerating",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было -27.",
+      "levels": [
+        9,
+        4
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "classic-saas",
+      "name": "Классический SaaS под давлением AI",
+      "momentum": 16,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 20.",
+      "levels": [
+        5,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 2,
+      "carried": true
+    }
+  ],
+  "memory_notes": [
+    "Не повторять 30 ноября события о восстановлении Jensen Huang, иске штатов к SpaceX по Grok, жалобе FCA на Meta Muse, ловушке Anthropic для агентов, агентных оценках Hugging Face и арендной позиции MHI: они уже были в отчёте 28 ноября.",
+    "Сегодняшние главные новые тезисы: Tidal удалит 27 млн полностью AI-треков; Google остановила незаконную стройку AI-дата-центра в Бельгии; Cheyenne Light обсуждает 3 ГВт близкого портфеля дата-центров.",
+    "Отдельно запомнить: безопасность агентов сегодня сдвинулась от инцидентов к методологии оценки — arXiv показал зависимость ложных пропусков AI-мониторов от атакующей политики.",
+    "Для завтрашней дедупликации: не повторять Bloomberg о возможной аренде вычислений Google у SpaceX без подтверждения новых цифр или договора."
+  ],
+  "generated_at": "2026-11-29T05:02:47.939Z",
+  "momentum_trends": [
+    {
+      "id": "ai-capex",
+      "name": "AI-CapEx и инфраструктура",
+      "momentum": 50,
+      "category": "accelerating",
+      "rationale": "Вчера тренд был на 44; сегодня сигналы усилились за счёт портфеля Cheyenne Light на 3 ГВт, сделки TVA на $1,7 млрд, остановки стройки Google в Бельгии и интереса Google к вычислениям SpaceX.",
+      "levels": [
+        1,
+        2,
+        5,
+        9
+      ],
+      "is_new": false,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+        "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+        "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "ai-regulation",
+      "name": "Регулирование AI",
+      "momentum": 49,
+      "category": "accelerating",
+      "rationale": "Вчера было 54; сегодня регулирование проявилось точечно: остановка стройки Google в Бельгии, нагрузка AI на открытые записи и частный запрет Tidal, но меньше новых государственных решений.",
+      "levels": [
+        8,
+        2,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+        "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+        "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "agentic-platforms",
+      "name": "Агентные AI-платформы",
+      "momentum": 40,
+      "category": "accelerating",
+      "rationale": "Вчера было 55; сегодня меньше новостей о внедрении, но есть сигналы инфраструктуры агентов: μ-Bench для голосовых агентов, Indic Voice Agent и обсуждение границ агентности учёными. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+      "levels": [
+        3,
+        4,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://arxiv.org/abs/2611.34920v1",
+        "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+        "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 50
+    },
+    {
+      "id": "ai-energy",
+      "name": "Энергетика для AI",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 38; сегодня энергетический сигнал стал конкретнее: Q.ANT связала инференс с экономией энергии, а Utility Dive дала новые примеры тарифов, генерации и дата-центров. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "levels": [
+        1,
+        2,
+        4
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+        "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
+        "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 43
+    },
+    {
+      "id": "agent-security",
+      "name": "Безопасность AI-агентов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 51; сегодня сигнал слабее по масштабу, но методически важен: Anthropic отбивается от обвинений по Claude, а arXiv показывает зависимость оценки мониторов от атакующих политик. (Оценка модели 49: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "levels": [
+        6,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://arxiv.org/abs/2611.34934v1",
+        "https://arxiv.org/abs/2611.34920v1"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 49
+    },
+    {
+      "id": "open-weight-models",
+      "name": "Open-weight модели",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 34; сегодня открытая и локальная инфраструктура получила сигналы от дашборда llama.cpp для AMD и материалов NVIDIA о Nemotron 3.5 Parse с открытыми данными.",
+      "levels": [
+        4,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 1,
+      "signal_urls": [
+        "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "ai-talent-market",
+      "name": "Рынок AI-талантов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 34; сегодня тренд усилили китайские деревенские AI-хабы, материал CEPR о спросе на труд и HR Dive о препятствиях в обучении AI-инструментам.",
+      "levels": [
+        3,
+        7,
+        2
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wcXdmb1VvWENFcDFmb0JRaWNkWEYtdzdhRFMtQnctTXFBUGZ4SXRPTXl4NUJ5eUFiOW5tRXRwT0RpNnBPZnpMY3Y5LTd2QjJtMVVfNzdQckJsakYwNnltMmRoemxBY1ZCMHhaNXc0NWg4TDhPX2g4Nmd3?oc=5",
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX0RnbG5LbjlpRWxzLVlpaHc1X2h4Ylo1T3hJQlBEZHBfNk52NkdwUXlwcjB1d1hzUGVQWXN1VU1QQW02YTRCNUlYU3V6S3ZMODVxcVhGbjZ4N3BYOUpiVzM5VjJNemxWOWdIdEVPSWhFeXVWTW01MQ?oc=5",
+        "https://www.hrdive.com/news/training-is-key-to-ai-adoption-but-is-still-hitting-roadblocks/875542/"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "ai-content-boundaries",
+      "name": "Границы допуска AI-контента",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 49; сегодня Tidal дал сильный количественный сигнал с удалением 27 млн AI-треков, а спор OpenAI и Apple добавил конфликт контроля каналов и поставщиков. (Оценка модели 52: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "levels": [
+        8,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 52
+    },
+    {
+      "id": "ai-audit-trust",
+      "name": "Доверие и аудит AI-результатов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера было 38; сегодня доверие укрепляется как отдельная методическая область через BioScore, отрицательный результат по зрительному рассуждению и работу о чувствительности AI-мониторов. (Оценка модели 42: независимых источников 1, для «ускоряется» нужно от 3.)",
+      "levels": [
+        6,
+        7,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 1,
+      "signal_urls": [
+        "https://arxiv.org/abs/2611.34930v1",
+        "https://arxiv.org/abs/2611.34935v1",
+        "https://arxiv.org/abs/2611.34934v1"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 42
+    },
+    {
+      "id": "ai-cloud-rental",
+      "name": "AI-облака и аренда вычислений",
+      "momentum": 38,
+      "category": "emerging",
+      "rationale": "Вчера было 33; сегодня тренд получил прямой сигнал от Bloomberg о возможной аренде дополнительных вычислений Google у SpaceX и технический сигнал Trainium3 для видео-нагрузок.",
+      "levels": [
+        2,
+        4,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 2,
+      "signal_urls": [
+        "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+        "https://huggingface.co/blog/video-trainium3"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "closed-api-models",
+      "name": "Закрытые API-модели",
+      "momentum": 20,
+      "category": "emerging",
+      "rationale": "Вчера было 25; сегодня закрытые экосистемы дали скорее конфликтный, чем экспансионный сигнал: OpenAI спорит с Apple, а Anthropic вынуждена защищать поведение Claude публично.",
+      "levels": [
+        5,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 1,
+      "signal_urls": [
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "physical-ai",
+      "name": "Физический AI и робототехника",
+      "momentum": 31,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
+      "levels": [
+        5,
+        7,
+        4
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "sovereign-ai",
+      "name": "Суверенный AI (национальные модели)",
+      "momentum": 29,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 36.",
+      "levels": [
+        2,
+        5,
+        8
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "chip-export-control",
+      "name": "Экспортный контроль чипов",
+      "momentum": 27,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 34.",
+      "levels": [
+        1,
+        4,
+        5
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "ai-market-repricing",
+      "name": "Переоценка AI-активов",
+      "momentum": -22,
+      "category": "decelerating",
+      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было -27.",
+      "levels": [
+        9,
+        4
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 1,
+      "carried": true
+    },
+    {
+      "id": "classic-saas",
+      "name": "Классический SaaS под давлением AI",
+      "momentum": 16,
+      "category": "emerging",
+      "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 20.",
+      "levels": [
+        5,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 0,
+      "signal_urls": [],
+      "quiet_days": 2,
+      "carried": true
+    }
+  ],
+  "metrics": {
+    "total_events": 29,
+    "structural_shifts_count": 3,
+    "radar_signals_count": 6,
+    "cross_level_links_count": 4,
+    "trends_count": 16,
+    "total_sources": 30
+  },
+  "content_version": "report_53f8f35e189602f6fb74"
+}
