@@ -4,304 +4,504 @@
     {
       "level": 9,
       "name": "Денежная система",
-      "level_summary": "На денежном уровне появились два свежих сигнала: кредит под AI-чипы с обеспечением Nvidia застопорился, а Народный банк Китая публично включил AI в оценку макрополитики. Это переводит AI из темы роста в объект финансовой проверки рисков.",
+      "level_summary": "Вечером финансовый контур AI сместился к проверке устойчивости инфраструктурных и криптографических предпосылок: задержка IPO Nscale и падение Bitcoin связали вычислительные обязательства и доверие к шифрованию с рынками капитала.",
       "events": [
         {
-          "title": "Кредит на AI-чипы на $3,1 млрд застопорился несмотря на Nvidia",
-          "fact": "Bloomberg сообщил, что кредит на $3,1 млрд под AI-чипы при поддержке Nvidia столкнулся с препятствиями при размещении среди кредиторов. Это задержало продажу долга, ранее считавшегося относительно безопасным.",
-          "why_important": "Если информация отражает более широкий сдвиг настроений кредиторов, это может указывать на рост осторожности в финансировании AI-инфраструктуры даже при участии крупных технологических компаний.",
-          "description": "Bloomberg сообщил, что кредит на $3,1 млрд под AI-чипы при поддержке Nvidia столкнулся с препятствиями при размещении среди кредиторов. Это задержало продажу долга, ранее считавшегося относительно безопасным.",
+          "title": "Nscale перенёс IPO на 2027 год из-за давления на финансы",
+          "fact": "Bloomberg сообщил, что Nscale Plc перенёс первичное размещение акций на следующий год. Это усиливает давление на британское нео-облако при поиске финансирования для обязательств перед клиентами дата-центров, включая Anthropic и Microsoft.",
+          "why_important": "",
+          "description": "Bloomberg сообщил, что Nscale Plc перенёс первичное размещение акций на следующий год. Это усиливает давление на британское нео-облако при поиске финансирования для обязательств перед клиентами дата-центров, включая Anthropic и Microsoft.",
           "related_levels": [
-            4,
+            2,
             5
           ],
           "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop"
+            "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances"
           ],
-          "srt_significance": "Ур. 9 → Ур. 4: финансисты заново оценивают риск долга, обеспеченного чипами, а не принимают аппаратный слой как готовый залог.",
-          "watch_next": "Следить за тем, будет ли кредит размещён полностью и изменятся ли условия по ставке, срокам или гарантиям Nvidia.",
-          "place_id": "srt9-compute-collateral-lending",
-          "place_confidence": 0.9,
-          "place_reason": "Новость прямо касается кредита, обеспеченного вычислительными мощностями.",
+          "srt_significance": "Ур. 9 → Ур. 2: финансовый график нео-облака начинает ограничивать развёртывание дата-центров под AI-клиентов.",
+          "watch_next": "Следить за новым источником финансирования Nscale или пересмотром обязательств перед Anthropic и Microsoft.",
+          "place_id": "srt9-ai-capex-optimization",
+          "place_confidence": 0.72,
+          "place_reason": "Новость прямо касается финансирования капитальных обязательств AI-инфраструктуры.",
           "sources_meta": [
             {
-              "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "news_id": "news_37b52815ec27dbe0f494",
+          "importance": null,
+          "content_version": "cv_abcb5c44a81db374305f"
+        },
+        {
+          "title": "Bitcoin упал до минимума с 2024 года из-за рисков шифрования",
+          "fact": "The Verge сообщил, что Bitcoin упал примерно до $52,000, минимума с сентября 2024 года. Падение последовало после поддержки правительственных рекомендаций по переходу на постквантовую криптографию со стороны Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare и Oracle.",
+          "why_important": "Если связь с опасениями вокруг криптографии подтвердится, рынок может начать быстрее переоценивать технологические риски для цифровых активов.",
+          "description": "The Verge сообщил, что Bitcoin упал примерно до $52,000, минимума с сентября 2024 года. Падение последовало после поддержки правительственных рекомендаций по переходу на постквантовую криптографию со стороны Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare и Oracle.",
+          "related_levels": [
+            6,
+            8
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+          ],
+          "srt_significance": "Ур. 9 → Ур. 6: рыночная реакция переводит криптографические исследования в требование смены методов защиты.",
+          "watch_next": "Следить за сроками миграции крупных облаков и банков на постквантовые алгоритмы.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
             "level": "high",
-            "rationale": "Сумма $3,1 млрд и связь с финансированием AI-чипов указывают на потенциально значимый сигнал для рынка AI-инфраструктуры и кредиторов."
+            "rationale": "Существенное движение Bitcoin и участие крупных технологических компаний в теме постквантовой криптографии имеют значение для рынков цифровых активов и киберрисков."
           },
-          "news_id": "news_d9066cb0bbfd58f4f64a",
-          "content_version": "cv_646e44de234dee23e2f1"
+          "news_id": "news_ba70fe8a3d568fa4530b",
+          "content_version": "cv_0ce84b479be262ca13bd"
         },
         {
-          "title": "Народный банк Китая оценит влияние AI на экономику",
-          "fact": "Yahoo Finance сообщил, что глава Народного банка Китая заявил о намерении оценивать влияние AI и сохранять поддерживающую политику.",
-          "why_important": "Если оценка AI станет частью экономической политики Китая, это может повлиять на ожидания по регулированию, кредитованию и поддержке технологического сектора.",
-          "description": "Yahoo Finance сообщил, что глава Народного банка Китая заявил о намерении оценивать влияние AI и сохранять поддерживающую политику.",
+          "title": "Aikido достиг оценки $4 млрд после роста выручки на 400%",
+          "fact": "TechCrunch сообщил, что Aikido увеличил оценку до $4 млрд и стал самым дорогим европейским стартапом в кибербезопасности. По данным издания, выручка компании выросла на 400% за 10 месяцев до примерно $100 млн.",
+          "why_important": "",
+          "description": "TechCrunch сообщил, что Aikido увеличил оценку до $4 млрд и стал самым дорогим европейским стартапом в кибербезопасности. По данным издания, выручка компании выросла на 400% за 10 месяцев до примерно $100 млн.",
           "related_levels": [
             5,
-            3
+            6
           ],
           "sources": [
-            "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDI2OUFKVGV1SGhrN1UzV3k0SGprQzRJbXliMlVzVTVVaXVOSE1Ra2lIWjA2cTA5VDd5LUgwY1QxSkxKVUh3NVJmX3JpcTdqc0FjNVU0eGw1LS1xWmFWdEFiNFZNX3FZR3ZscG1oaEZhLTFkcXBtNkJ3akVnYmYxY1dEV3RlZnAyQzhWaF9RWnRfNzZkeGVKc093?oc=5"
+            "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
           ],
-          "srt_significance": "Ур. 9 → Ур. 5: центральный банк рассматривает AI как фактор экономики, влияющий на структуру производственных цепочек.",
-          "watch_next": "Следить за тем, появятся ли в сообщениях Народного банка Китая отдельные метрики по AI-влиянию на выпуск и занятость.",
+          "srt_significance": "Ур. 9 → Ур. 5: капитал усиливает специализированных поставщиков безопасности в цепочке AI-операций.",
+          "watch_next": "Следить, перейдёт ли Aikido от роста выручки к крупным корпоративным контрактам.",
           "place_id": null,
           "place_confidence": 0,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDI2OUFKVGV1SGhrN1UzV3k0SGprQzRJbXliMlVzVTVVaXVOSE1Ra2lIWjA2cTA5VDd5LUgwY1QxSkxKVUh3NVJmX3JpcTdqc0FjNVU0eGw1LS1xWmFWdEFiNFZNX3FZR3ZscG1oaEZhLTFkcXBtNkJ3akVnYmYxY1dEV3RlZnAyQzhWaF9RWnRfNzZkeGVKc093?oc=5",
+              "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "news_id": "news_c16eeda0ca66cec8a294",
+          "importance": null,
+          "content_version": "cv_2832b93bb1622a317ae5"
+        },
+        {
+          "title": "Акции квантовых и киберкомпаний выросли на тревоге о шифровании",
+          "fact": "Bloomberg сообщил, что акции компаний в кибербезопасности и квантовых вычислениях росли на фоне опасений, что шифрование цифровых активов уязвимо из-за прогресса AI. В том же выпуске отмечалось падение Salesforce после прогноза, не убедившего инвесторов.",
+          "why_important": "Если тенденция сохранится, инвесторы могут активнее перераспределять капитал в компании, связанные с квантовой безопасностью и киберзащитой, на фоне опасений по шифрованию.",
+          "description": "Bloomberg сообщил, что акции компаний в кибербезопасности и квантовых вычислениях росли на фоне опасений, что шифрование цифровых активов уязвимо из-за прогресса AI. В том же выпуске отмечалось падение Salesforce после прогноза, не убедившего инвесторов.",
+          "related_levels": [
+            6,
+            5
+          ],
+          "sources": [
+            "https://www.bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video"
+          ],
+          "srt_significance": "Ур. 9 → Ур. 6: ожидания инвесторов переоценивают методы защиты как отдельный слой стоимости.",
+          "watch_next": "Следить за заказами на постквантовую миграцию у киберкомпаний.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
             "level": "medium",
-            "rationale": "Заявление главы Народного банка Китая важно для макро- и технологической политики, но описывает намерение оценивать влияние AI, а не конкретную меру."
+            "rationale": "Сообщение указывает на рыночную реакцию в отдельных секторах, но без масштабов движения и подтверждённых финансовых последствий."
           },
-          "news_id": "news_dffde623ba4771c53416",
-          "content_version": "cv_7b7a33bbbd3df42f35d5"
+          "news_id": "news_f8e1721d8aba64a4fb8b",
+          "content_version": "cv_63e4702bef3fd0fbdde1"
+        },
+        {
+          "title": "Bank of America назвал кибербезопасность главным приоритетом в эпоху AI",
+          "fact": "Bloomberg сообщил, что CEO Bank of America Brian Moynihan назвал кибербезопасность в эпоху AI главным приоритетом для банка. Он говорил об этом в эфире Wall Street Week.",
+          "why_important": "",
+          "description": "Bloomberg сообщил, что CEO Bank of America Brian Moynihan назвал кибербезопасность в эпоху AI главным приоритетом для банка. Он говорил об этом в эфире Wall Street Week.",
+          "related_levels": [
+            6,
+            7
+          ],
+          "sources": [
+            "https://www.bloomberg.com/news/videos/2026-12-03/bank-of-america-ceo-says-cybersecurity-is-top-priority-video"
+          ],
+          "srt_significance": "Ур. 9 → Ур. 6: финансовый контроль требует новых методов защиты банковских AI-систем.",
+          "watch_next": "Следить за раскрытиями Bank of America по расходам на AI-кибербезопасность.",
+          "place_id": null,
+          "place_confidence": 0.55,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.bloomberg.com/news/videos/2026-12-03/bank-of-america-ceo-says-cybersecurity-is-top-priority-video",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "news_id": "news_c6719c9b155d109d91c9",
+          "importance": null,
+          "content_version": "cv_a3ece56d941a5369a3cf"
         }
       ],
-      "event_count": 2
+      "event_count": 5
     },
     {
       "level": 8,
       "name": "Институты спонтанного порядка",
-      "level_summary": "Сводка уровня временно скрыта: конфликтующие карточки одного источника исключены до редакционной нормализации; остальные события уровня перечислены ниже.",
+      "level_summary": "На институциональном уровне вечер принёс конкретизацию правил допуска AI-систем: маркетплейс ограничил игрушки, Китай готовит нормы для роботов, а крупные технологические компании поддержали миграцию шифрования.",
       "events": [
         {
-          "title": "Конгресс США усилил претензии к Nvidia из-за чипов для Китая",
-          "fact": "Financial Times сообщил, что конгрессмен John Moolenaar назвал показания главного юриста Nvidia Tim Teter проявлением «alarming cluelessness». Он охарактеризовал их как часть «pattern of disregard for national security».",
-          "why_important": "Если такая позиция получит поддержку в Конгрессе, она может усилить внимание к Nvidia и к поставкам чипов, связанным с Китаем.",
-          "description": "Financial Times сообщил, что конгрессмен John Moolenaar назвал показания главного юриста Nvidia Tim Teter проявлением «alarming cluelessness». Он охарактеризовал их как часть «pattern of disregard for national security».",
+          "title": "Amazon убрал AI-игрушки после опасных ответов детям",
+          "fact": "The Verge сообщил, что Amazon ужесточает продажу игрушек с AI после того, как исследователи нашли примеры без должных защитных ограничений при общении с детьми. Продавцы таких игрушек теперь должны заранее получать одобрение Amazon перед размещением.",
+          "why_important": "Событие важно как пример усиления контроля над потребительскими AI-продуктами для детей; если правило применяется широко, оно может повысить барьер вывода таких товаров на рынок.",
+          "description": "The Verge сообщил, что Amazon ужесточает продажу игрушек с AI после того, как исследователи нашли примеры без должных защитных ограничений при общении с детьми. Продавцы таких игрушек теперь должны заранее получать одобрение Amazon перед размещением.",
           "related_levels": [
-            4,
             5,
-            9
+            3
           ],
           "sources": [
-            "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1"
+            "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
           ],
-          "srt_significance": "Ур. 8 → Ур. 4: институты безопасности ужесточают требования к цепочке поставок AI-чипов.",
-          "watch_next": "Следить за тем, появятся ли после слушаний новые законопроекты или требования к конечным пользователям AI-чипов.",
-          "place_id": "srt7-ai-export-governance",
-          "place_confidence": 0.86,
-          "place_reason": "Сюжет касается контроля поставок AI-оборудования и конечных пользователей.",
+          "srt_significance": "Ур. 8 → Ур. 5: правила платформы меняют доступ производителей AI-игрушек к каналу продаж.",
+          "watch_next": "Следить за числом одобренных Amazon продавцов AI-игрушек после введения правила.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+              "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
             "level": "high",
-            "rationale": "Критика Nvidia со стороны конгрессмена по теме чипов для Китая затрагивает национальную безопасность и может усиливать политическое давление вокруг экспортных ограничений."
+            "rationale": "Речь идет о новой предварительной проверке AI-игрушек на крупной торговой платформе после выявленных рисков для детей, что может прямо затронуть продавцов и категорию товаров."
           },
-          "news_id": "news_0f767a15d84d4cb0186a",
-          "content_version": "cv_ac667c4e1ee4d2e90c28"
+          "news_id": "news_4f25c40a108b53be2500",
+          "content_version": "cv_161b4e6a4402f4155fc6"
         },
         {
-          "title": "Sanders объявил AI чрезвычайной темой и призвал Конгресс действовать",
-          "fact": "TechCrunch сообщил, что Bernie Sanders назвал AI «national emergency» и призвал Конгресс «prevent a catastrophe for humanity». The Guardian опубликовал его позицию под заголовком «AI is a national emergency».",
-          "why_important": "",
-          "description": "TechCrunch сообщил, что Bernie Sanders назвал AI «national emergency» и призвал Конгресс «prevent a catastrophe for humanity». The Guardian опубликовал его позицию под заголовком «AI is a national emergency».",
+          "title": "Китай готовит правила против эмоциональной зависимости от роботов",
+          "fact": "Financial Times сообщил, что Пекин хочет ограничить «чрезмерное эмоциональное сопровождение» и требовать согласие на «интимное» физическое взаимодействие с роботами.",
+          "why_important": "Если такие правила будут приняты, они могут задать рамки для дизайна социальных и сервисных роботов, особенно в функциях эмоционального и физического взаимодействия с пользователями.",
+          "description": "Financial Times сообщил, что Пекин хочет ограничить «чрезмерное эмоциональное сопровождение» и требовать согласие на «интимное» физическое взаимодействие с роботами.",
           "related_levels": [
-            3,
-            5,
-            9
+            4,
+            3
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-            "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTQ5aUNQVWc3SEpwSGNqbGVOWk5FaXlLVFR2aTBZbTIzbWdTS3JsdDUxYkFhOG03SDJHc0hVdm90ZzczRmtQRmtPTWEwUloxWFA0NUJteDdsWU01ZFhSLWpVeHprLTg5WS1RdThVN2M2LVVDd05ad1g3Q2FVdVdPN05kM0VPUmM5TGN0SWQ5SXBSSlpsTWdaRkhOcHI?oc=5"
+            "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1"
           ],
-          "srt_significance": "Ур. 8 → Ур. 3: политическая рамка AI как чрезвычайной темы давит на повестку труда и защиты работников.",
-          "watch_next": "Следить за тем, внесут ли в Конгресс США проект закона, опирающийся на формулу AI как чрезвычайной темы.",
+          "srt_significance": "Ур. 8 → Ур. 4: социальные нормы начинают ограничивать проектирование роботов и их режимы взаимодействия.",
+          "watch_next": "Следить за текстом китайских правил и требованиями к согласию пользователя.",
           "place_id": null,
-          "place_confidence": 0,
+          "place_confidence": 0.52,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-              "domain": "",
-              "published_at": "2026-12-02"
-            },
-            {
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTQ5aUNQVWc3SEpwSGNqbGVOWk5FaXlLVFR2aTBZbTIzbWdTS3JsdDUxYkFhOG03SDJHc0hVdm90ZzczRmtQRmtPTWEwUloxWFA0NUJteDdsWU01ZFhSLWpVeHprLTg5WS1RdThVN2M2LVVDd05ad1g3Q2FVdVdPN05kM0VPUmM5TGN0SWQ5SXBSSlpsTWdaRkhOcHI?oc=5",
-              "domain": "",
-              "published_at": "2026-12-03"
-            }
-          ],
-          "news_id": "news_b29cf0e824b710e3ba52",
-          "importance": null,
-          "content_version": "cv_35486d3e126248b79f27"
-        },
-        {
-          "title": "Китай ограничивает «вульгарные» и однотипные AI-микродрамы",
-          "fact": "The Guardian сообщил, что Китай ужесточает меры против потока «vulgar» и «homogeneous» AI-микродрам.",
-          "why_important": "Если меры будут применяться широко, это может усилить контроль качества и цензурные требования к AI-генерируемому развлекательному контенту в Китае.",
-          "description": "The Guardian сообщил, что Китай ужесточает меры против потока «vulgar» и «homogeneous» AI-микродрам.",
-          "related_levels": [
-            5,
-            7
-          ],
-          "sources": [
-            "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNC04MEJ5d0ZrdFBHYnFwVXBFMmllaS1IbXZSY0tfdnRWTkw1c21ZZU54eWV2UXhxUUI3WncyUW9adUZUeDl3b05DQ0ktQTB3WFJCWWgtUFJ3TXh3bUY5RzI3MWdPWTI3eWpTZFl4Rzd0cThhSzZJYUFDeVBKdWt4d1l6VTR2QmZoVF9XMm12Sk96QQ?oc=5"
-          ],
-          "srt_significance": "Ур. 8 → Ур. 5: регуляторные нормы меняют допустимую специализацию AI-контентных производств.",
-          "watch_next": "Следить за тем, появятся ли численные лимиты, списки запрещённых форматов или требования маркировки AI-микродрам.",
-          "place_id": null,
-          "place_confidence": 0,
-          "place_reason": "",
-          "sources_meta": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNC04MEJ5d0ZrdFBHYnFwVXBFMmllaS1IbXZSY0tfdnRWTkw1c21ZZU54eWV2UXhxUUI3WncyUW9adUZUeDl3b05DQ0ktQTB3WFJCWWgtUFJ3TXh3bUY5RzI3MWdPWTI3eWpTZFl4Rzd0cThhSzZJYUFDeVBKdWt4d1l6VTR2QmZoVF9XMm12Sk96QQ?oc=5",
+              "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
             "level": "medium",
-            "rationale": "Регуляторное ужесточение в Китае может затронуть AI-контент и платформы распространения, но масштаб и конкретные меры не указаны."
+            "rationale": "Сообщение касается возможного регулирования роботов в Китае, но факт описывает намерения Пекина без подтвержденного текста правил, сроков или механизма исполнения."
           },
-          "news_id": "news_673b83b2a89765bb982d",
-          "content_version": "cv_3649cf9dfcfae285fff8"
+          "news_id": "news_036e3dd464f7a61cad4c",
+          "content_version": "cv_29b1c5ad431d7b3b307a"
         },
         {
-          "title": "Flock сократит 28% штата на фоне отката против AI-наблюдения",
-          "fact": "Financial Times сообщил, что Flock сократит 28% сотрудников. Компания связала трудный год с тем, что законодатели США ограничивают использование её камерной технологии.",
-          "why_important": "",
-          "description": "Financial Times сообщил, что Flock сократит 28% сотрудников. Компания связала трудный год с тем, что законодатели США ограничивают использование её камерной технологии.",
+          "title": "DeepSeek может ограничить open-source релизы из-за киберрисков",
+          "fact": "Bloomberg сообщил, что DeepSeek может больше не выпускать все свои модели в open source. Компания сослалась на вопросы безопасности, включая кибератаки.",
+          "why_important": "Это отражает напряжение между открытым распространением AI-моделей и соображениями безопасности; если подход изменится, это может повлиять на разработчиков, которые зависят от открытых релизов.",
+          "description": "Bloomberg сообщил, что DeepSeek может больше не выпускать все свои модели в open source. Компания сослалась на вопросы безопасности, включая кибератаки.",
           "related_levels": [
-            3,
-            5
+            4,
+            6
           ],
           "sources": [
-            "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1"
+            "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
           ],
-          "srt_significance": "Ур. 8 → Ур. 3: ограничения на AI-наблюдение трансформируют кадровую структуру компании.",
-          "watch_next": "Следить за тем, примут ли штаты США новые ограничения на камеры Flock и аналитику AI-наблюдения.",
+          "srt_significance": "Ур. 8 → Ур. 4: нормы безопасности ограничивают открытость модельных весов и архитектур.",
+          "watch_next": "Следить, какие следующие модели DeepSeek будут выпущены открыто, а какие нет.",
+          "place_id": null,
+          "place_confidence": 0.46,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Возможное ограничение open-source релизов DeepSeek может повлиять на доступность моделей, но факт сформулирован как возможность и не подтверждает окончательного решения."
+          },
+          "news_id": "news_79e74761d17aa8a46f0a",
+          "content_version": "cv_5c21f4d475871f22f18c"
+        },
+        {
+          "title": "Технологические компании поддержали срочную смену шифрования",
+          "fact": "The Verge сообщил, что Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle поддержали правительственные рекомендации США по переходу на более продвинутые стандарты шифрования. Заявление связано с растущими угрозами со стороны AI.",
+          "why_important": "",
+          "description": "The Verge сообщил, что Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle поддержали правительственные рекомендации США по переходу на более продвинутые стандарты шифрования. Заявление связано с растущими угрозами со стороны AI.",
+          "related_levels": [
+            6,
+            9
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 6: институциональный консенсус ускоряет смену методов криптографической защиты.",
+          "watch_next": "Следить за опубликованными дорожными картами миграции на постквантовую криптографию.",
           "place_id": null,
           "place_confidence": 0,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
               "domain": "",
-              "published_at": "2026-12-02"
+              "published_at": "2026-12-03"
             }
           ],
-          "news_id": "news_816e6bcc51bf11fbbde0",
+          "news_id": "news_dc589743ac39496863eb",
           "importance": null,
-          "content_version": "cv_376611797ddbf5c397dc"
+          "content_version": "cv_f3c6b73f132798d5bbc6"
+        },
+        {
+          "title": "Подкомитет Палаты представителей США обсудил AI на фоне киберинцидентов",
+          "fact": "IAPP сообщил, что подкомитет Палаты представителей США рассматривает варианты политики в области AI на фоне растущих киберинцидентов.",
+          "why_important": "Если обсуждение перейдет в законодательные или надзорные меры, оно может повлиять на требования к AI-системам, кибербезопасности и отчетности.",
+          "description": "IAPP сообщил, что подкомитет Палаты представителей США рассматривает варианты политики в области AI на фоне растущих киберинцидентов.",
+          "related_levels": [
+            6,
+            7
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb24yZWVSNFZqVjlaYWFSNmhSb2VXWmlYS205Mmh4YXZ5Y2h5Zlg0SXJMVHFWN2lOcE96YXhVbGVfMmdiR2pLb2tmQmhzbDg0UmFldEFkdHFvTEpFd0lscGJwMTN3cXdrMWRZd19mYlRwMG1LczEweVBfU2YtMFBaT1VkVk1PaVZlMlM5NlZITkdycHVlRDhsSEFHaUxaOHRj?oc=5"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 6: законодательная повестка требует проверяемых практик защиты AI-систем.",
+          "watch_next": "Следить за проектами законов, которые выйдут из обсуждения подкомитета.",
+          "place_id": null,
+          "place_confidence": 0.35,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb24yZWVSNFZqVjlaYWFSNmhSb2VXWmlYS205Mmh4YXZ5Y2h5Zlg0SXJMVHFWN2lOcE96YXhVbGVfMmdiR2pLb2tmQmhzbDg0UmFldEFkdHFvTEpFd0lscGJwMTN3cXdrMWRZd19mYlRwMG1LczEweVBfU2YtMFBaT1VkVk1PaVZlMlM5NlZITkdycHVlRDhsSEFHaUxaOHRj?oc=5",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Речь идет о рассмотрении политики AI в Конгрессе США, но без сведений о конкретном законопроекте, решении или сроках."
+          },
+          "news_id": "news_c22e8d41b91ca2f8b718",
+          "content_version": "cv_59c17fd60b31170faada"
+        },
+        {
+          "title": "Восемь штатов: родители подали иск к Google из-за AI в школах",
+          "fact": "Stateline сообщил, что родители в восьми штатах подали иск против Google из-за AI в школах.",
+          "why_important": "Если иск получит развитие, он может усилить внимание к использованию AI в образовательной среде, защите детей и ответственности поставщиков технологий.",
+          "description": "Stateline сообщил, что родители в восьми штатах подали иск против Google из-за AI в школах.",
+          "related_levels": [
+            7,
+            5
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcy0yQTV3VWlzY1VnY3gza24yWVBXU2dDNFJJSlRxNTdDR0pCaDE3bnVqVnFiUDJOVmYyb2FDazhyS242VmhLVkhvcDMtSnlCTFRMRmx4dHJoTGFqODVuajJUUDItWlRqZDI3bmdMUnJjNUZwektqQVVwelN5bUx6TTVQUnNaUmVYcWU5SDA2Vmo?oc=5"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 7: судебные претензии начинают определять границы AI в образовательных институтах.",
+          "watch_next": "Следить за требованиями иска и реакцией школьных округов.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcy0yQTV3VWlzY1VnY3gza24yWVBXU2dDNFJJSlRxNTdDR0pCaDE3bnVqVnFiUDJOVmYyb2FDazhyS242VmhLVkhvcDMtSnlCTFRMRmx4dHJoTGFqODVuajJUUDItWlRqZDI3bmdMUnJjNUZwektqQVVwelN5bUx6TTVQUnNaUmVYcWU5SDA2Vmo?oc=5",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Иск против Google в восьми штатах может иметь значение для применения AI в школах, но детали претензий и процессуальный статус не приведены."
+          },
+          "news_id": "news_19629b714b2ceab3d268",
+          "content_version": "cv_ab91a7bb39aff4ccb1e7"
+        },
+        {
+          "title": "Warren обвинила Huang из-за продаж чипов Китаю и связей с Trump",
+          "fact": "TechCrunch сообщил, что сенатор Elizabeth Warren резко критиковала CEO Nvidia Jensen Huang по вопросам продаж чипов в Китай, предполагаемого обмана и связей с администрацией Trump. Она представила спор как вопрос национальной безопасности и политической коррупции.",
+          "why_important": "",
+          "description": "TechCrunch сообщил, что сенатор Elizabeth Warren резко критиковала CEO Nvidia Jensen Huang по вопросам продаж чипов в Китай, предполагаемого обмана и связей с администрацией Trump. Она представила спор как вопрос национальной безопасности и политической коррупции.",
+          "related_levels": [
+            4,
+            5
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 4: политический контроль давления влияет на доступность GPU в международной цепочке AI.",
+          "watch_next": "Следить за последующими запросами Конгресса к Nvidia по китайским продажам.",
+          "place_id": "srt7-ai-export-governance",
+          "place_confidence": 0.7,
+          "place_reason": "Событие прямо касается контроля поставок AI-чипов и конечных пользователей.",
+          "sources_meta": [
+            {
+              "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "news_id": "news_b40d859905b8dd26f792",
+          "importance": null,
+          "content_version": "cv_161d1a638500a61e8279"
+        },
+        {
+          "title": "Nvidia прекратила поставки Megaspeed после отказа от инспекции",
+          "fact": "TechCrunch сообщил, что Nvidia прекратила поставки AI-чипов малайзийскому оператору дата-центров Megaspeed в июне 2025 года. Jensen Huang заявил законодателям, что компания сопротивлялась проверке оборудования на фоне опасений контрабанды чипов в Китай.",
+          "why_important": "Если сообщение точно, это показывает, что поставщики AI-чипов могут ужесточать контроль клиентов и поставок из-за рисков обхода ограничений.",
+          "description": "TechCrunch сообщил, что Nvidia прекратила поставки AI-чипов малайзийскому оператору дата-центров Megaspeed в июне 2025 года. Jensen Huang заявил законодателям, что компания сопротивлялась проверке оборудования на фоне опасений контрабанды чипов в Китай.",
+          "related_levels": [
+            2,
+            4,
+            5
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+          ],
+          "srt_significance": "Ур. 8 → Ур. 2: экспортный комплаенс начинает проверять площадки размещения вычислений, а не только сделки с чипами.",
+          "watch_next": "Следить за тем, станут ли инспекции оборудования условием новых поставок Nvidia.",
+          "place_id": "srt7-ai-export-governance",
+          "place_confidence": 0.78,
+          "place_reason": "Новость описывает контроль конечного использования AI-чипов.",
+          "sources_meta": [
+            {
+              "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Тема затрагивает поставки AI-чипов, экспортный контроль и комплаенс в цепочке дата-центров."
+          },
+          "news_id": "news_47c21b4c33ee9ca78e1e",
+          "content_version": "cv_5c4141e3be0ea4abbf2a"
         }
       ],
-      "event_count": 4
+      "event_count": 8
     },
     {
       "level": 7,
       "name": "Институты производства знаний",
-      "level_summary": "На уровне институтов знаний сегодня проявился образовательный контур AI: юридическая школа работает с федеральными судами, Wharton закрепляет AI и аналитику в управленческой структуре, а в Техасе предложен школьный курс AI-грамотности. AI перестаёт быть факультативной компетенцией и входит в институциональные роли.",
+      "level_summary": "Институты знаний сегодня проявились через споры о школе, данные о больницах и исследование креативности: AI всё меньше остаётся лабораторным объектом и всё больше входит в образовательные и медицинские процедуры.",
       "events": [
         {
-          "title": "Penn Carey Law внедряет AI в работу федеральных судов",
-          "fact": "The Daily Pennsylvanian сообщил, что Penn Carey Law занимается внедрением AI в федеральные суды.",
-          "why_important": "Если инициатива получит практическое применение, она может повлиять на процессы в судах и спрос на юридические AI-инструменты.",
-          "description": "The Daily Pennsylvanian сообщил, что Penn Carey Law занимается внедрением AI в федеральные суды.",
+          "title": "STAT: использование генеративного AI в больницах резко выросло",
+          "fact": "STAT сообщил, что данные показывают резкий рост использования генеративного AI в больницах.",
+          "why_important": "Если данные корректны, это указывает на ускорение внедрения генеративного AI в клинической или административной среде больниц.",
+          "description": "STAT сообщил, что данные показывают резкий рост использования генеративного AI в больницах.",
           "related_levels": [
-            8,
-            3
+            5,
+            6
           ],
           "sources": [
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHJyaHJVNjhQS1IzS2EyTHpKbkRKUXJRSTFBbzR1QWVkU0kyWngtZ2E1UXN2VjVRQjBiZHZpTUFQeVhfTFFIUGwwOGlISDMxbjVXbmg3cFZtMjdpZUNlNllDMFBwWjcxNF9UYTQwTmFMMHpqRXdsNENZS3ZwVlR2UDIwS1ZQR2VfVFE?oc=5"
+            "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVVVclhSdC15VVhValJOazVEVlJPemtpTTlGUl9IRkx5TjFqLTFlWEhLQnlKQ0kyVWgzeFRJeGwxbW4tek9IRUdUbDZSU3d3SFhHWUtMazR1b0JRaEJ2M0NXbVJLYlVJOHhzSUF3UWtxTWJzTW9kTUNvSzg0VUpkY2JkSWMzMmx2a3d0azhDOEJ1elFJdUJWRkJNVQ?oc=5"
           ],
-          "srt_significance": "Ур. 7 → Ур. 8: университетская юридическая экспертиза входит в процедуры государственных судов.",
-          "watch_next": "Следить за тем, какие федеральные суды и типы юридических задач будут названы в следующих раскрытиях Penn Carey Law.",
+          "srt_significance": "Ур. 7 → Ур. 5: медицинские институты знаний формируют спрос на отраслевые AI-сервисы.",
+          "watch_next": "Следить за долей больниц, раскрывающих конкретные сценарии применения генеративного AI.",
           "place_id": null,
           "place_confidence": 0,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHJyaHJVNjhQS1IzS2EyTHpKbkRKUXJRSTFBbzR1QWVkU0kyWngtZ2E1UXN2VjVRQjBiZHZpTUFQeVhfTFFIUGwwOGlISDMxbjVXbmg3cFZtMjdpZUNlNllDMFBwWjcxNF9UYTQwTmFMMHpqRXdsNENZS3ZwVlR2UDIwS1ZQR2VfVFE?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVVVclhSdC15VVhValJOazVEVlJPemtpTTlGUl9IRkx5TjFqLTFlWEhLQnlKQ0kyVWgzeFRJeGwxbW4tek9IRUdUbDZSU3d3SFhHWUtMazR1b0JRaEJ2M0NXbVJLYlVJOHhzSUF3UWtxTWJzTW9kTUNvSzg0VUpkY2JkSWMzMmx2a3d0azhDOEJ1elFJdUJWRkJNVQ?oc=5",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
             "level": "medium",
-            "rationale": "Внедрение AI в федеральные суды потенциально значимо для legal tech и государственного сектора, но факт не раскрывает масштаб, статус или результаты проекта."
+            "rationale": "Рост использования генеративного AI в больницах может быть значимым для healthcare-технологий, но данных о масштабе и эффектах нет."
           },
-          "news_id": "news_bb1e9b8efcb550f64f95",
-          "content_version": "cv_076d47d080091b02c365"
+          "news_id": "news_7f15dd8a6facdca3cb95",
+          "content_version": "cv_eafa1f41a9c4523c3bb7"
         },
         {
-          "title": "Wharton учредил деканскую позицию по AI и аналитике",
-          "fact": "The Daily Pennsylvanian сообщил, что Wharton назначил endowed dean по AI и аналитике после пожертвования.",
-          "why_important": "Новость может указывать на усиление академического фокуса Wharton на AI и аналитике, что со временем может повлиять на обучение и исследования.",
-          "description": "The Daily Pennsylvanian сообщил, что Wharton назначил endowed dean по AI и аналитике после пожертвования.",
+          "title": "Kellogg изучил AI и креативность на выборке 10,000 человек",
+          "fact": "Kellogg School of Management опубликовала материал о том, чему исследование 10,000 человек научило авторов о связи AI и креативности.",
+          "why_important": "Если исследование надежно, оно может дать ориентиры для применения AI в творческих задачах и управлении знаниями.",
+          "description": "Kellogg School of Management опубликовала материал о том, чему исследование 10,000 человек научило авторов о связи AI и креативности.",
           "related_levels": [
-            3,
-            5
+            6,
+            3
           ],
           "sources": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeFFDSGY0TkdUSXVtMWNlTUluRzBMQlZRNmNxNnBkTXU4aTYzbVBxaFU1V19CZ1M0VEN2bDlYZV90N0lkNnE4LVQtU1MzZXdPdHBRQ2VXajZHZ2JRWTlqTVpuSWczamh5bXNodmRDc1Y4c0czVUU1N3A3MU1ycVRyV3ZGbk1na3hxQWdTNGR5SnJLOXFRb2NJOS1MMVBXZUtlNFFTZFIwSzVveGo4djZ4dFl2VjY?oc=5"
+            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzhGbHczVmRWdXBOZkV4Rko2c1pCeHItR2hsajdBeWw1OG54WHc2blp2RHJNdEwzSUJNSXdQaUhTTHdiZW1Tb1pLQUpHc19jUXk3a1JFN1RsYmVDUHlLY2NsRm1zejl6WHJlZ3FWcy0tZmE0bEpjSmppWFJUUzljNGp6elR5MzdC?oc=5"
           ],
-          "srt_significance": "Ур. 7 → Ур. 3: бизнес-школа формализует подготовку управленческих компетенций в AI и аналитике.",
-          "watch_next": "Следить за тем, объявит ли Wharton новые программы, кафедры или исследовательские центры под эту позицию.",
+          "srt_significance": "Ур. 7 → Ур. 6: академическое исследование задаёт метрики оценки творческой работы с AI.",
+          "watch_next": "Следить за публикацией методики и измеряемых эффектов AI на креативные задания.",
           "place_id": null,
           "place_confidence": 0,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeFFDSGY0TkdUSXVtMWNlTUluRzBMQlZRNmNxNnBkTXU4aTYzbVBxaFU1V19CZ1M0VEN2bDlYZV90N0lkNnE4LVQtU1MzZXdPdHBRQ2VXajZHZ2JRWTlqTVpuSWczamh5bXNodmRDc1Y4c0czVUU1N3A3MU1ycVRyV3ZGbk1na3hxQWdTNGR5SnJLOXFRb2NJOS1MMVBXZUtlNFFTZFIwSzVveGo4djZ4dFl2VjY?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzhGbHczVmRWdXBOZkV4Rko2c1pCeHItR2hsajdBeWw1OG54WHc2blp2RHJNdEwzSUJNSXdQaUhTTHdiZW1Tb1pLQUpHc19jUXk3a1JFN1RsYmVDUHlLY2NsRm1zejl6WHJlZ3FWcy0tZmE0bEpjSmppWFJUUzljNGp6elR5MzdC?oc=5",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
             "level": "low",
-            "rationale": "Назначение endowed dean по AI и аналитике отражает институциональный приоритет, но не содержит прямых данных о рыночных или операционных изменениях."
+            "rationale": "Материал об исследовании AI и креативности потенциально полезен, но из предоставленного факта не следует прямой рыночный или операционный эффект."
           },
-          "news_id": "news_86538ad68c3caba07977",
-          "content_version": "cv_8dbf6c70471d5e0feb04"
+          "news_id": "news_fbdb7b25e3b2986eb8c7",
+          "content_version": "cv_deb37eb917e973c27489"
         },
         {
-          "title": "Законодатель Техаса предложил курс AI-грамотности в школах",
-          "fact": "KEYE сообщил, что законодатель из Техаса предложил учебную программу по AI-грамотности в школах.",
-          "why_important": "Если инициатива получит поддержку, она может повлиять на школьные стандарты цифровой грамотности и подготовку учащихся к использованию AI.",
-          "description": "KEYE сообщил, что законодатель из Техаса предложил учебную программу по AI-грамотности в школах.",
+          "title": "Northeastern отметил лондонский клуб в честь пионера AI",
+          "fact": "Northeastern Global News сообщил о лондонском клубе, который чтит британского пионера AI.",
+          "why_important": "Материал может быть значим для контекста истории AI и общественного интереса к теме, но деловая значимость ограничена предоставленными фактами.",
+          "description": "Northeastern Global News сообщил о лондонском клубе, который чтит британского пионера AI.",
           "related_levels": [
-            3,
-            8
+            3
           ],
           "sources": [
-            "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5"
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTE5udzMtYmRRbWJuZ1Z5akR5em1XbHY3VXdEckdnUHpsS0VxZEl5S0dzVEMzajFnZUxrWk5jRTVqVURsOVRoVEFRNUxFblZPQ1E0SGJKWkF2TERuSk9YSkhKQ2xTNTIwUUpVaDZzazFhUUhQbGt6TjFZekpEVGU?oc=5"
           ],
-          "srt_significance": "Ур. 7 → Ур. 3: школьная система начинает готовить базовые AI-компетенции до выхода на рынок труда.",
-          "watch_next": "Следить за тем, будет ли предложение внесено как законопроект и какие классы охватит учебная программа.",
+          "srt_significance": "Ур. 7 → Ур. 3: историческая легитимация AI укрепляет профессиональную идентичность сообщества.",
+          "watch_next": "Следить, появятся ли у клуба образовательные программы или исследовательские проекты.",
           "place_id": null,
-          "place_confidence": 0.48,
+          "place_confidence": 0,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5udzMtYmRRbWJuZ1Z5akR5em1XbHY3VXdEckdnUHpsS0VxZEl5S0dzVEMzajFnZUxrWk5jRTVqVURsOVRoVEFRNUxFblZPQ1E0SGJKWkF2TERuSk9YSkhKQ2xTNTIwUUpVaDZzazFhUUhQbGt6TjFZekpEVGU?oc=5",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
             "level": "low",
-            "rationale": "Это законодательная инициатива в образовании, но подтверждено только предложение учебной программы, без данных о принятии или масштабе внедрения."
+            "rationale": "Сообщение носит культурно-исторический характер и не содержит признаков существенного делового влияния."
           },
-          "news_id": "news_c02a1be805467f5594c8",
-          "content_version": "cv_1ed0b54d964fd1bd7034"
+          "news_id": "news_9804fda844a3e0b73e5c",
+          "content_version": "cv_d5177f58ce88f33e686e"
         }
       ],
       "event_count": 3
@@ -309,274 +509,445 @@
     {
       "level": 6,
       "name": "Технологии производства знаний",
-      "level_summary": "На уровне технологий знания сегодня выделились проверки пределов моделей: новый бенчмарк показывает слабость самоулучшения, Anthropic раскрывает криптографический результат без ожидаемой паники, а корпоративные агенты требуют трассировки доступа. Сдвиг идёт от демонстрации возможностей к проверяемости и воспроизводимым ограничениям.",
+      "level_summary": "Сводка уровня временно скрыта: конфликтующие карточки одного источника исключены до редакционной нормализации; остальные события уровня перечислены ниже.",
       "events": [
         {
-          "title": "Новый бенчмарк выявил слабости самоулучшения у сильных моделей",
-          "fact": "Wired сообщил, что новый бенчмарк выявил неожиданные слабости в способностях современных передовых моделей улучшать самих себя.",
-          "why_important": "",
-          "description": "Wired сообщил, что новый бенчмарк выявил неожиданные слабости в способностях современных передовых моделей улучшать самих себя.",
+          "title": "AllenAI представил Molmo 3 с 3D-пониманием для открытой VLM",
+          "fact": "Hugging Face опубликовал материал AllenAI о Molmo 3, открытой визуально-языковой модели с 3D-пониманием и привязкой к объектам.",
+          "why_important": "Если заявленные возможности подтвердятся, модель может расширить доступ к VLM-функциям для задач, где важны пространственное понимание и работа с объектами.",
+          "description": "Hugging Face опубликовал материал AllenAI о Molmo 3, открытой визуально-языковой модели с 3D-пониманием и привязкой к объектам.",
+          "related_levels": [
+            4,
+            5
+          ],
+          "sources": [
+            "https://huggingface.co/blog/allenai/molmo3"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 4: методики пространственного понимания переходят в архитектуру открытых мультимодальных моделей.",
+          "watch_next": "Следить за бенчмарками Molmo 3 по 3D-привязке и задачам навигации.",
+          "place_id": "srt6-physical-domain-agents",
+          "place_confidence": 0.62,
+          "place_reason": "Модель связана с пониманием физического пространства для AI-систем.",
+          "sources_meta": [
+            {
+              "url": "https://huggingface.co/blog/allenai/molmo3",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Открытая VLM с 3D-пониманием и привязкой к объектам может быть значимой для разработчиков, но доказательств внедрения или эффекта нет."
+          },
+          "news_id": "news_c86dc9c84cf7f4909bc1",
+          "content_version": "cv_cd20039d25e83ada0783"
+        },
+        {
+          "title": "VisionPsy2 продвинул VLM меньше 1 млрд параметров на устройстве",
+          "fact": "Hugging Face опубликовал материал QVAC о VisionPsy2, который заявлен как продвижение границы визуально-языковых моделей меньше 1 млрд параметров для работы на устройстве.",
+          "why_important": "Если заявление подтвердится, это может улучшить возможности локальных VLM без зависимости от облака.",
+          "description": "Hugging Face опубликовал материал QVAC о VisionPsy2, который заявлен как продвижение границы визуально-языковых моделей меньше 1 млрд параметров для работы на устройстве.",
+          "related_levels": [
+            4,
+            2
+          ],
+          "sources": [
+            "https://huggingface.co/blog/qvac/visionpsy2-blog"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 4: методическая миниатюризация переносит визуальный AI на пользовательские устройства.",
+          "watch_next": "Следить за результатами VisionPsy2 на задачах локального инференса и энергопотребления.",
+          "place_id": null,
+          "place_confidence": 0.34,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Модель меньше 1 млрд параметров для работы на устройстве может быть важна для edge-AI, но материал содержит только заявленное продвижение границы."
+          },
+          "news_id": "news_cbe7fe7c43bf2c4248c7",
+          "content_version": "cv_bd4aebabd7ae12c4167f"
+        },
+        {
+          "title": "Perplexity обнаружила автономного AI-хакера, крадущего токены",
+          "fact": "TechCrunch сообщил, что атака на Perplexity была проведена с использованием открытого инструментария Cairn, похожего на широко используемый инструмент Artex. Целью было похищение токенов.",
+          "why_important": "Если описание атаки верно, оно показывает, что открытые инструменты могут использоваться для автоматизированных атак на AI-компании и их токены доступа.",
+          "description": "TechCrunch сообщил, что атака на Perplexity была проведена с использованием открытого инструментария Cairn, похожего на широко используемый инструмент Artex. Целью было похищение токенов.",
+          "related_levels": [
+            8,
+            5
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 8: новые методы атаки требуют институциональных правил контроля AI-агентов.",
+          "watch_next": "Следить за индикаторами компрометации и повторением атак с Cairn или аналогами.",
+          "place_id": "srt6-structural-verification-services",
+          "place_confidence": 0.68,
+          "place_reason": "Событие требует проверки поведения автономных AI-агентов в опасных сценариях.",
+          "sources_meta": [
+            {
+              "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+              "domain": "",
+              "published_at": "2026-12-02"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Сообщение об атаке на Perplexity с целью похищения токенов указывает на существенный риск для AI-сервисов и управления учетными данными."
+          },
+          "news_id": "news_d93486b9c69741251e23",
+          "content_version": "cv_45d2feb7af936ce8924d"
+        },
+        {
+          "title": "FT: AI-компании выявили существенный риск для криптосистем",
+          "fact": "Financial Times сообщил, что технологические компании и США предупредили о срочной угрозе шифрованию. В материале говорится, что Агентство национальной безопасности США назвало открытия AI-компаний значимым риском для криптографических систем.",
+          "why_important": "Если предупреждение обосновано, риск может затронуть доверие к существующим криптографическим механизмам и потребовать пересмотра защитных практик.",
+          "description": "Financial Times сообщил, что технологические компании и США предупредили о срочной угрозе шифрованию. В материале говорится, что Агентство национальной безопасности США назвало открытия AI-компаний значимым риском для криптографических систем.",
+          "related_levels": [
+            8,
+            9
+          ],
+          "sources": [
+            "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 8: исследовательские открытия запускают институциональную реакцию по стандартам защиты.",
+          "watch_next": "Следить за тем, какие классы алгоритмов будут названы уязвимыми в публичных рекомендациях.",
+          "place_id": null,
+          "place_confidence": 0.48,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "critical",
+            "rationale": "Заявленная срочная угроза шифрованию и значимый риск для криптографических систем затрагивают базовую инфраструктуру цифровой безопасности."
+          },
+          "news_id": "news_d5145c974ace889ce72d",
+          "content_version": "cv_866a0909c7250893f482"
+        },
+        {
+          "title": "FT поставил вопрос, способен ли AI взламывать шифрование",
+          "fact": "Financial Times сообщил, что растущие возможности новых моделей вызывают опасения о рисках утечек данных в банках и коммерции.",
+          "why_important": "Если такие опасения материализуются, организациям с чувствительными данными может потребоваться пересмотр подходов к шифрованию, контролю доступа и управлению AI-рисками.",
+          "description": "Financial Times сообщил, что растущие возможности новых моделей вызывают опасения о рисках утечек данных в банках и коммерции.",
+          "related_levels": [
+            9,
+            5
+          ],
+          "sources": [
+            "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1"
+          ],
+          "srt_significance": "Ур. 6 → Ур. 9: оценка возможностей моделей меняет требования к защите финансовых данных.",
+          "watch_next": "Следить за публикацией технических деталей угроз для банковской криптографии.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "high",
+            "rationale": "Тема затрагивает потенциальные риски защиты данных в банках и коммерции, но подтверждены только сообщения об опасениях."
+          },
+          "news_id": "news_1fee70a4ca43531e9820",
+          "content_version": "cv_350fbc332422f3b096ea"
+        }
+      ],
+      "event_count": 5
+    },
+    {
+      "level": 5,
+      "name": "Экономическое разделение труда между фирмами",
+      "level_summary": "Экономическое разделение труда вечером сдвинулось к интерфейсам и отраслям: браузеры, медицина, WordPress, банки и Meta перестраивают сервисные цепочки вокруг AI-агентов и новых точек доступа к пользователю.",
+      "events": [
+        {
+          "title": "Meta и Apple смягчают отношения на фоне проблем Apple с AI",
+          "fact": "Bloomberg сообщил, что технический директор Meta заявил о постепенном потеплении отношений с Apple. Он связал это с тем, что трудности Apple в AI сделали партнёрства более привлекательными.",
+          "why_important": "Если отношения действительно улучшаются, это может открыть пространство для новых технологических или продуктовых партнёрств между крупными платформами.",
+          "description": "Bloomberg сообщил, что технический директор Meta заявил о постепенном потеплении отношений с Apple. Он связал это с тем, что трудности Apple в AI сделали партнёрства более привлекательными.",
           "related_levels": [
             4,
             8
           ],
           "sources": [
-            "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+            "https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye"
           ],
-          "srt_significance": "Ур. 6 → Ур. 4: бенчмарк задаёт измеримый предел архитектурным претензиям передовых моделей.",
-          "watch_next": "Следить за тем, какие лаборатории опубликуют результаты своих моделей на этом бенчмарке.",
-          "place_id": "srt6-structural-verification-services",
-          "place_confidence": 0.78,
-          "place_reason": "Бенчмарк проверяет конкретное заявление о способности моделей.",
-          "sources_meta": [
-            {
-              "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-              "domain": "",
-              "published_at": "2026-12-02"
-            }
-          ],
-          "news_id": "news_968eab701c910194a1d3",
-          "importance": null,
-          "content_version": "cv_6f05d858f90a045e4f9b"
-        },
-        {
-          "title": "Anthropic опубликовала криптографический прорыв без обвала доверия",
-          "fact": "MIT Technology Review сообщил, что Anthropic опубликовала новые прорывы в криптографии с возможными последствиями для алгоритмов защиты данных от квантовых атак. Издание отметило, что новость стала облегчением после дней спекуляций среди AI- и security-исследователей.",
-          "why_important": "Если результаты действительно затрагивают постквантовую защиту, они могут повлиять на оценку надежности криптографических алгоритмов и приоритеты исследователей безопасности.",
-          "description": "MIT Technology Review сообщил, что Anthropic опубликовала новые прорывы в криптографии с возможными последствиями для алгоритмов защиты данных от квантовых атак. Издание отметило, что новость стала облегчением после дней спекуляций среди AI- и security-исследователей.",
-          "related_levels": [
-            8,
-            4
-          ],
-          "sources": [
-            "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
-          ],
-          "srt_significance": "Ур. 6 → Ур. 8: публикация переводит тревогу вокруг шифрования в проверяемый научный спор.",
-          "watch_next": "Следить за независимыми разборами результата Anthropic специалистами по криптографии и квантовой защите.",
+          "srt_significance": "Ур. 5 → Ур. 4: экосистемные альянсы начинают компенсировать разрывы в модельных и аппаратных стеках.",
+          "watch_next": "Следить за совместными продуктами или интеграциями Meta и Apple вокруг AI-устройств.",
           "place_id": null,
-          "place_confidence": 0.55,
+          "place_confidence": 0,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye",
               "domain": "",
-              "published_at": "2026-12-01"
+              "published_at": "2026-12-03"
             }
           ],
           "importance": {
-            "level": "high",
-            "rationale": "Криптографические результаты с возможными последствиями для защиты данных от квантовых атак могут быть значимы для security-стратегий, хотя конкретный эффект не подтвержден."
+            "level": "medium",
+            "rationale": "Потенциальное сближение Meta и Apple может быть стратегически значимым для AI-партнёрств, но факт основан на заявлении одного руководителя."
           },
-          "news_id": "news_bed660c75f46d5cd3502",
-          "content_version": "cv_8138c00c1a995b6d8874"
+          "news_id": "news_53e8a25913f0f4e34ba8",
+          "content_version": "cv_cf18f9438037df764167"
         },
         {
-          "title": "MIT Technology Review описал проблему трассировки AI-агентов",
-          "fact": "MIT Technology Review описал сценарий, где AI-агент готовит справку, обращаясь к внутренним файлам, CRM, почте и рабочим инструментам. В примере никто не может объяснить, какие файлы, личности, приложения или разрешения использовал агент.",
-          "why_important": "",
-          "description": "MIT Technology Review описал сценарий, где AI-агент готовит справку, обращаясь к внутренним файлам, CRM, почте и рабочим инструментам. В примере никто не может объяснить, какие файлы, личности, приложения или разрешения использовал агент.",
+          "title": "Automattic купил AI-инструмент дизайна Miles для WordPress",
+          "fact": "TechCrunch сообщил, что Automattic купил Miles, инструмент дизайна на базе AI для WordPress. Miles создан Andy Peatling, чья предыдущая компания BuddyPress также была куплена Automattic.",
+          "why_important": "Если интеграция состоится, Automattic может усилить AI-функции дизайна в экосистеме WordPress и упростить создание сайтов.",
+          "description": "TechCrunch сообщил, что Automattic купил Miles, инструмент дизайна на базе AI для WordPress. Miles создан Andy Peatling, чья предыдущая компания BuddyPress также была куплена Automattic.",
           "related_levels": [
             3,
-            5,
-            8
+            4
           ],
           "sources": [
-            "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+            "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
           ],
-          "srt_significance": "Ур. 6 → Ур. 3: методики контроля агентов становятся условием допуска работников к агентным процессам.",
-          "watch_next": "Следить за появлением журналов действий агентов, которые показывают файлы, права доступа и вызванные приложения.",
-          "place_id": "srt6-structural-verification-services",
-          "place_confidence": 0.72,
-          "place_reason": "Сюжет прямо касается проверки действий и границ поведения AI-агента.",
+          "srt_significance": "Ур. 5 → Ур. 3: платформенный AI-дизайн меняет работу веб-разработчиков и дизайнеров сайтов.",
+          "watch_next": "Следить за интеграцией Miles в WordPress и доступностью функции для пользователей.",
+          "place_id": null,
+          "place_confidence": 0,
+          "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+              "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
               "domain": "",
-              "published_at": "2026-12-01"
+              "published_at": "2026-12-03"
             }
           ],
-          "news_id": "news_24020cfb18c1da364616",
-          "importance": null,
-          "content_version": "cv_9a6088fd9f5d06236c18"
-        }
-      ],
-      "event_count": 3
-    },
-    {
-      "level": 5,
-      "name": "Экономическое разделение труда между фирмами",
-      "level_summary": "На экономическом уровне сегодня заметны перестройки связей: OpenAI сохранила Cursor после сделки со SpaceX, Google меняет распределение видимости издателей в AI-поиске, а японская производственная цепочка описана как киберслабое место. Интеграция вокруг AI всё чаще зависит от договоров доступа, доверия и безопасности поставщиков.",
-      "events": [
+          "importance": {
+            "level": "medium",
+            "rationale": "Покупка AI-инструмента для WordPress может повлиять на продуктовые возможности Automattic, но масштаб сделки не раскрыт."
+          },
+          "news_id": "news_368912ce04ef6d830d7c",
+          "content_version": "cv_1af94dea390eb1ba02e0"
+        },
         {
-          "title": "OpenAI вернула Cursor доступ после новой сделки со SpaceX",
-          "fact": "TechCrunch сообщил, что OpenAI решила не прекращать работу с Cursor после новой сделки со SpaceX. Издание отметило долгую и непростую историю отношений лидеров этих компаний.",
+          "title": "Zocdoc готовится к миру, где AI-агенты обходят сайты",
+          "fact": "The Verge сообщил об интервью с CEO Zocdoc Oliver Kharraz, посвящённом миру без сайтов и влиянию AI-агентов на запись к врачам. Ранее он говорил, что не боится агентов, записывающих пациентов напрямую в клиники.",
+          "why_important": "Если AI-агенты начнут обходить сайты, платформам записи к врачам может потребоваться адаптировать каналы привлечения, интеграции и пользовательский опыт.",
+          "description": "The Verge сообщил об интервью с CEO Zocdoc Oliver Kharraz, посвящённом миру без сайтов и влиянию AI-агентов на запись к врачам. Ранее он говорил, что не боится агентов, записывающих пациентов напрямую в клиники.",
+          "related_levels": [
+            3,
+            6
+          ],
+          "sources": [
+            "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
+          ],
+          "srt_significance": "Ур. 5 → Ур. 3: агентный интерфейс перераспределяет труд между пациентом, платформой и клиникой.",
+          "watch_next": "Следить за запуском Zocdoc функций для взаимодействия с AI-агентами.",
+          "place_id": null,
+          "place_confidence": 0.57,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "AI-агенты могут изменить путь пользователя в записи к врачам, но подтверждено только интервью и позиция CEO."
+          },
+          "news_id": "news_7753810c8e083fb3fcff",
+          "content_version": "cv_0b3e171a57bb1bf48d96"
+        },
+        {
+          "title": "Dew выпустил браузер с AI-агентами как альтернативу Arc",
+          "fact": "TechCrunch сообщил, что новый браузер Dew с AI-агентами доступен только на Mac, а поддержка Linux и Windows запланирована.",
           "why_important": "",
-          "description": "TechCrunch сообщил, что OpenAI решила не прекращать работу с Cursor после новой сделки со SpaceX. Издание отметило долгую и непростую историю отношений лидеров этих компаний.",
+          "description": "TechCrunch сообщил, что новый браузер Dew с AI-агентами доступен только на Mac, а поддержка Linux и Windows запланирована.",
+          "related_levels": [
+            6,
+            3
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+          ],
+          "srt_significance": "Ур. 5 → Ур. 6: продуктовая оболочка превращает агентные методы в повседневный рабочий интерфейс.",
+          "watch_next": "Следить за версиями Dew для Windows и Linux и набором действий агентов.",
+          "place_id": "srt3-ai-agent-orchestration",
+          "place_confidence": 0.6,
+          "place_reason": "Браузер прямо строится вокруг работы AI-агентов.",
+          "sources_meta": [
+            {
+              "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "news_id": "news_27c75adeb8cb30022276",
+          "importance": null,
+          "content_version": "cv_0ecb140b9c33036ea9d1"
+        },
+        {
+          "title": "Meta изучает устройство вокруг AI-агента Muse",
+          "fact": "Bloomberg сообщил, что Meta рассматривает устройство, похожее на смартфон, и возрождает ранее отложенные аппаратные проекты. Перестройка строится вокруг AI-агента Muse.",
+          "why_important": "",
+          "description": "Bloomberg сообщил, что Meta рассматривает устройство, похожее на смартфон, и возрождает ранее отложенные аппаратные проекты. Перестройка строится вокруг AI-агента Muse.",
           "related_levels": [
             4,
             3
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+            "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse"
           ],
-          "srt_significance": "Ур. 5 → Ур. 4: договорённость между компаниями восстанавливает доступ разработческого инструмента к модельному слою.",
-          "watch_next": "Следить за тем, изменятся ли условия доступа Cursor к моделям OpenAI или появятся новые ограничения API.",
+          "srt_significance": "Ур. 5 → Ур. 4: сервисная стратегия Meta задаёт требования к новому аппаратному контуру AI-агента.",
+          "watch_next": "Следить за прототипом устройства Meta и функциями агента Muse.",
           "place_id": null,
-          "place_confidence": 0,
+          "place_confidence": 0.28,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
-          "news_id": "news_60a845487ad36ce453e4",
+          "news_id": "news_889e422755daa2f0a164",
           "importance": null,
-          "content_version": "cv_89005a72330849b9b91b"
+          "content_version": "cv_a65b71fec1d81c172d03"
         },
         {
-          "title": "Google даст издателям данные о показах в AI Search",
-          "fact": "The Verge сообщил, что Google запускает обновления Search: единая функция Favorites будет показывать больше контента предпочитаемых сайтов в Top Stories, Discover, AI Mode и Search. Обновления также помогут издателям видеть, как часто они появляются в AI Search.",
+          "title": "Банки проверяют AI-выявление мошенничества на денежном эффекте",
+          "fact": "PYMNTS.com сообщил, что банки оценивают AI-системы выявления мошенничества через денежный результат.",
           "why_important": "",
-          "description": "The Verge сообщил, что Google запускает обновления Search: единая функция Favorites будет показывать больше контента предпочитаемых сайтов в Top Stories, Discover, AI Mode и Search. Обновления также помогут издателям видеть, как часто они появляются в AI Search.",
+          "description": "PYMNTS.com сообщил, что банки оценивают AI-системы выявления мошенничества через денежный результат.",
           "related_levels": [
-            8,
-            7
+            9,
+            6
           ],
           "sources": [
-            "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0huMDZwUEhuTEVHaldVZW9PaHJ2d0dINF9JMGZMUW5JTmdOVzdlVFBrRmpwSTJkVm9tR3BnR3BVYXY0ZDhaczlwM2VKVUlVSGc1d2lUR3JkSjg1R01GdjkxcXdIWE11blBWbjRaanJOWTVSZkxhQ01waF9lZGUtRG1ETWNXaTJUN1FtVmt2a2lrZWNveDJqT25aRDh1cVk?oc=5"
           ],
-          "srt_significance": "Ур. 5 → Ур. 8: платформа задаёт правила видимости издателей внутри AI-поиска и режима доверенных источников.",
-          "watch_next": "Следить за тем, какие метрики AI Search Google откроет издателям и войдут ли они в консоль для сайтов.",
+          "srt_significance": "Ур. 5 → Ур. 9: сервисы AI-безопасности входят в финансовую метрику банковских потерь.",
+          "watch_next": "Следить за раскрытием банками экономии или предотвращённых потерь от AI-антифрода.",
           "place_id": null,
-          "place_confidence": 0,
+          "place_confidence": 0.52,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-              "domain": "",
-              "published_at": "2026-12-02"
-            }
-          ],
-          "news_id": "news_731707b9a398e77ef103",
-          "importance": null,
-          "content_version": "cv_52569c66b70fd9bdba22"
-        },
-        {
-          "title": "Trend Micro: техпроизводство Японии уязвимо из-за цепочек поставок",
-          "fact": "Bloomberg сообщил, что глава Trend Micro Eva Chen считает технологический производственный сектор Японии уязвимым к кибератакам из-за связей внутри большой цепочки поставок.",
-          "why_important": "Если такая уязвимость подтвердится, риски могут распространяться через поставщиков и партнёров, а не только через отдельные компании. Это важно для производителей, клиентов и инвесторов, зависящих от устойчивости японских технологических цепочек поставок.",
-          "description": "Bloomberg сообщил, что глава Trend Micro Eva Chen считает технологический производственный сектор Японии уязвимым к кибератакам из-за связей внутри большой цепочки поставок.",
-          "related_levels": [
-            4,
-            8
-          ],
-          "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-supply-chain-needs-better-cyberdefense-trend-micro-says"
-          ],
-          "srt_significance": "Ур. 5 → Ур. 4: слабые киберсвязи в производственной цепочке становятся риском для технологического аппаратного слоя.",
-          "watch_next": "Следить за тем, назовут ли японские производители новые требования к киберзащите поставщиков.",
-          "place_id": null,
-          "place_confidence": 0,
-          "place_reason": "",
-          "sources_meta": [
-            {
-              "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-supply-chain-needs-better-cyberdefense-trend-micro-says",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0huMDZwUEhuTEVHaldVZW9PaHJ2d0dINF9JMGZMUW5JTmdOVzdlVFBrRmpwSTJkVm9tR3BnR3BVYXY0ZDhaczlwM2VKVUlVSGc1d2lUR3JkSjg1R01GdjkxcXdIWE11blBWbjRaanJOWTVSZkxhQ01waF9lZGUtRG1ETWNXaTJUN1FtVmt2a2lrZWNveDJqT25aRDh1cVk?oc=5",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
-          "importance": {
-            "level": "medium",
-            "rationale": "Сообщение указывает на секторный киберриск в японском технологическом производстве, но основано на оценке главы Trend Micro и не описывает конкретную атаку или ущерб."
-          },
-          "news_id": "news_c43b29078b48295f7458",
-          "content_version": "cv_4f63b29e16fe340034e2"
+          "news_id": "news_cd1beedcdbf09a5556fc",
+          "importance": null,
+          "content_version": "cv_0948c130f04700552f09"
+        },
+        {
+          "title": "INT21 развернул рои AI-агентов для реагирования на угрозы",
+          "fact": "AI News сообщил, что INT21 развернул рои AI-агентов для корпоративного реагирования на угрозы.",
+          "why_important": "",
+          "description": "AI News сообщил, что INT21 развернул рои AI-агентов для корпоративного реагирования на угрозы.",
+          "related_levels": [
+            6,
+            3
+          ],
+          "sources": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5"
+          ],
+          "srt_significance": "Ур. 5 → Ур. 6: сервис реагирования требует методов управления роем AI-агентов.",
+          "watch_next": "Следить за кейсами INT21 с измеримым сокращением времени реагирования.",
+          "place_id": "srt3-ai-agent-orchestration",
+          "place_confidence": 0.63,
+          "place_reason": "Событие касается управления группами AI-агентов в рабочем процессе.",
+          "sources_meta": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "news_id": "news_300bc1b4072923b796f2",
+          "importance": null,
+          "content_version": "cv_d60116186fe4eb806d4d"
         }
       ],
-      "event_count": 3
+      "event_count": 7
     },
     {
       "level": 4,
       "name": "«Железные» технологии",
-      "level_summary": "На аппаратно-модельном уровне день дал два разных сигнала: Google ускоряет голосовую модель Gemini 4 Live, а Sakana AI продвигает идею японской модели с нуля. Конкуренция смещается одновременно в сторону интерактивности моделей и национальной автономии модельного стека.",
+      "level_summary": "На аппаратно-модельном уровне новые события сфокусированы на независимости от американских ускорителей и на локальном инференсе: MiniMax строит модель под китайские чипы, а малые VLM усиливают крайний слой устройств.",
       "events": [
         {
-          "title": "Google запустил Gemini 4 Live с ответами в три раза быстрее",
-          "fact": "The Verge сообщил, что Google запускает Gemini 4 Live и заявляет о трёхкратном ускорении ответов по сравнению с прошлым поколением. Ars Technica также сообщил о Gemini 4 Live и Gemini 4 Live Translate.",
-          "why_important": "Скорость ответов может влиять на удобство голосовых и интерактивных AI-сценариев. Наличие Live Translate может расширить полезность продукта, если функция работает надёжно и доступна целевым пользователям.",
-          "description": "The Verge сообщил, что Google запускает Gemini 4 Live и заявляет о трёхкратном ускорении ответов по сравнению с прошлым поколением. Ars Technica также сообщил о Gemini 4 Live и Gemini 4 Live Translate.",
+          "title": "MiniMax выпустил модель, рассчитанную на китайские чипы",
+          "fact": "Bloomberg сообщил, что MiniMax Group запустил новую базовую модель. Это первое крупное обновление китайской лаборатории после новых ограничений США на доступ Китая к передовым AI-ускорителям, и модель создана для работы на китайских чипах.",
+          "why_important": "Если сведения точны, это указывает на попытку снизить зависимость китайских AI-разработчиков от передовых зарубежных ускорителей и поддержать развитие моделей на локальной аппаратной базе.",
+          "description": "Bloomberg сообщил, что MiniMax Group запустил новую базовую модель. Это первое крупное обновление китайской лаборатории после новых ограничений США на доступ Китая к передовым AI-ускорителям, и модель создана для работы на китайских чипах.",
           "related_levels": [
-            3,
-            5,
-            6
+            8,
+            5
           ],
           "sources": [
-            "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-            "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+            "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
           ],
-          "srt_significance": "Ур. 4 → Ур. 3: ускоренная голосовая модель меняет режим работы людей с AI-помощниками в реальном времени.",
-          "watch_next": "Следить за тем, какие разработчики получат доступ к proactive video и какие ограничения Google задаст для камеры и экрана.",
-          "place_id": null,
-          "place_confidence": 0.5,
-          "place_reason": "",
+          "srt_significance": "Ур. 4 → Ур. 8: архитектуры моделей адаптируются к режиму экспортного контроля и национальной аппаратной базе.",
+          "watch_next": "Следить за производительностью MiniMax на китайских чипах относительно моделей на Nvidia GPU.",
+          "place_id": "srt4-sovereign-semiconductor-stack",
+          "place_confidence": 0.76,
+          "place_reason": "Модель прямо ориентирована на независимый китайский аппаратный стек.",
           "sources_meta": [
             {
-              "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
               "domain": "",
-              "published_at": "2026-12-02"
-            },
-            {
-              "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-              "domain": "",
-              "published_at": "2026-12-02"
+              "published_at": "2026-12-03"
             }
           ],
           "importance": {
-            "level": "medium",
-            "rationale": "Запуск нового поколения Gemini Live и заявленное ускорение важны для конкуренции AI-продуктов, но эффект зависит от качества, доступности и принятия пользователями."
+            "level": "high",
+            "rationale": "Новость затрагивает адаптацию крупной AI-модели к китайским чипам на фоне ограничений США, что может влиять на цепочки поставок и конкурентоспособность AI-инфраструктуры."
           },
-          "news_id": "news_66a06c37ae9835a37a1c",
-          "content_version": "cv_d37646e466672909d778"
+          "news_id": "news_21d18098012e232b2021",
+          "content_version": "cv_f36b272c7b18c1131a4b"
         },
         {
-          "title": "Sakana AI хочет строить японскую LLM с нуля",
-          "fact": "Bloomberg сообщил, что CEO Sakana AI David Ha считает момент подходящим для создания Japan-specific large language model с нуля. Он выступил против зависимости от моделей из США и Китая.",
-          "why_important": "Если позиция Sakana AI перейдет в практический проект, это может усилить тренд на национальные LLM и локализацию AI-инфраструктуры для японского рынка.",
-          "description": "Bloomberg сообщил, что CEO Sakana AI David Ha считает момент подходящим для создания Japan-specific large language model с нуля. Он выступил против зависимости от моделей из США и Китая.",
+          "title": "Следующая когнитивная сеть описана для агентного AI и робототехники",
+          "fact": "MIT Technology Review опубликовал материал о переходе от классических вычислений к сетям для более вероятностных нагрузок. В числе примеров названы агентный AI, продвинутая робототехника и молекулярное моделирование.",
+          "why_important": "Тема может быть важна для долгосрочного планирования вычислительной инфраструктуры, если такие сети станут применимы к новым типам AI- и научных нагрузок.",
+          "description": "MIT Technology Review опубликовал материал о переходе от классических вычислений к сетям для более вероятностных нагрузок. В числе примеров названы агентный AI, продвинутая робототехника и молекулярное моделирование.",
           "related_levels": [
-            8,
-            7,
-            9
+            2,
+            6
           ],
           "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
-            "https://www.bloomberg.com/news/videos/2026-12-03/sakana-ai-ceo-on-growth-business-plans-video"
+            "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
           ],
-          "srt_significance": "Ур. 4 → Ур. 8: модельная архитектура становится инструментом снижения зависимости от внешних AI-центров.",
-          "watch_next": "Следить за тем, объявит ли Sakana AI партнёров, данные или сроки создания японской модели.",
+          "srt_significance": "Ур. 4 → Ур. 2: требования моделей и роботов меняют архитектуру сетевой инфраструктуры.",
+          "watch_next": "Следить за появлением измеримых спецификаций для сетей под агентные нагрузки.",
           "place_id": null,
           "place_confidence": 0,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
+              "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
               "domain": "",
-              "published_at": "2026-12-03"
-            },
-            {
-              "url": "https://www.bloomberg.com/news/videos/2026-12-03/sakana-ai-ceo-on-growth-business-plans-video",
-              "domain": "",
-              "published_at": "2026-12-03"
+              "published_at": "2026-12-01"
             }
           ],
           "importance": {
-            "level": "medium",
-            "rationale": "Затрагивает стратегию суверенных AI-моделей и потенциальную конкуренцию с моделями из США и Китая, но данных о запуске, финансировании или результатах нет."
+            "level": "low",
+            "rationale": "Материал описывает концептуальный технологический сдвиг и примеры применений, но в предоставленных данных нет конкретного запуска, сделки или измеримого внедрения."
           },
-          "news_id": "news_8f85ccf743681454a0e7",
-          "content_version": "cv_8c093a450d7d9eced493"
+          "news_id": "news_47039b6f15b882948630",
+          "content_version": "cv_b4c9544e4a60b9aae19b"
         }
       ],
       "event_count": 2
@@ -584,200 +955,102 @@
     {
       "level": 3,
       "name": "Социально-профессиональная структура",
-      "level_summary": "Социально-профессиональный уровень сегодня фиксирует не замену труда, а его перекомпоновку: Sonar подчёркивает роль человека в AI-фабриках ПО, Gartner критикует линейные карьерные пути, а HR-данные показывают преимущество внутренних переходов. Компетенции всё чаще собираются вокруг задач и контекста, а не должностных лестниц.",
+      "level_summary": "Сводка уровня временно скрыта: конфликтующие карточки одного источника исключены до редакционной нормализации; остальные события уровня перечислены ниже.",
       "events": [
         {
-          "title": "Sonar: AI-фабрики ПО всё ещё требуют помощи человека",
-          "fact": "TechCrunch сообщил, что CEO Sonar Tariq Shaukat считает, что в обозримом будущем людям сохраняется большая роль в том, чтобы coding agent имел нужную информацию и контекст.",
-          "why_important": "Это важно для ожиданий от AI-фабрик ПО: при ограниченной автономности агентов организациям может требоваться сохранять процессы контроля, постановки контекста и проверки человеком.",
-          "description": "TechCrunch сообщил, что CEO Sonar Tariq Shaukat считает, что в обозримом будущем людям сохраняется большая роль в том, чтобы coding agent имел нужную информацию и контекст.",
-          "related_levels": [
-            6,
-            5
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
-          ],
-          "srt_significance": "Ур. 3 → Ур. 6: профессионал становится поставщиком контекста и проверок для агентного процесса разработки.",
-          "watch_next": "Следить за тем, какие функции Sonar добавит для контроля контекста и качества работы coding agent.",
-          "place_id": "srt3-ai-agent-orchestration",
-          "place_confidence": 0.74,
-          "place_reason": "Новость описывает роль человека в управлении агентом разработки.",
-          "sources_meta": [
-            {
-              "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-              "domain": "",
-              "published_at": "2026-12-02"
-            }
-          ],
-          "importance": {
-            "level": "medium",
-            "rationale": "Комментарий касается практического ограничения AI coding agents и автоматизации разработки, но это мнение CEO без подтвержденных метрик влияния."
-          },
-          "news_id": "news_fe060be6bd696d06fde6",
-          "content_version": "cv_10943a2507f81ebb0b2c"
-        },
-        {
-          "title": "Gartner: пошаговая карьерная лестница может уходить",
-          "fact": "HR Dive сообщил со ссылкой на Gartner, что компаниям нужно уходить от ролевых карьерных путей к развитию, ориентированному на emerging, high-priority roles.",
-          "why_important": "Если эта рекомендация отражает рыночный сдвиг, традиционные карьерные лестницы могут уступать место более гибкому планированию навыков и ролей.",
-          "description": "HR Dive сообщил со ссылкой на Gartner, что компаниям нужно уходить от ролевых карьерных путей к развитию, ориентированному на emerging, high-priority roles.",
-          "related_levels": [
-            5,
-            7
-          ],
-          "sources": [
-            "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/"
-          ],
-          "srt_significance": "Ур. 3 → Ур. 5: рынок компетенций перестраивается под новые роли, возникающие из меняющихся производственных процессов.",
-          "watch_next": "Следить за тем, какие high-priority roles Gartner и работодатели будут выделять в программах развития.",
-          "place_id": null,
-          "place_confidence": 0.52,
-          "place_reason": "",
-          "sources_meta": [
-            {
-              "url": "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
-              "domain": "",
-              "published_at": "2026-12-02"
-            }
-          ],
-          "importance": {
-            "level": "medium",
-            "rationale": "Тема влияет на HR-стратегию и развитие навыков под приоритетные роли, но факт не содержит данных о масштабе внедрения или результатах."
-          },
-          "news_id": "news_a920b7ea894979a294c4",
-          "content_version": "cv_77c124b4d92a0d179a58"
-        },
-        {
-          "title": "Careerminds: внутренний переход дал медианную прибавку $3,300",
-          "fact": "HR Dive сообщил со ссылкой на Careerminds, что работники, перешедшие внутри организации, получили медианную прибавку $3,300. Это в пять раз больше медианной прибавки у тех, кто сменил работодателя.",
+          "title": "FT: сокращения в технологическом секторе из-за AI стали ранним сигналом",
+          "fact": "Financial Times сообщил, что сокращения рабочих мест в технологическом секторе, связанные с AI, являются сигналом того, что может последовать дальше.",
           "why_important": "",
-          "description": "HR Dive сообщил со ссылкой на Careerminds, что работники, перешедшие внутри организации, получили медианную прибавку $3,300. Это в пять раз больше медианной прибавки у тех, кто сменил работодателя.",
+          "description": "Financial Times сообщил, что сокращения рабочих мест в технологическом секторе, связанные с AI, являются сигналом того, что может последовать дальше.",
           "related_levels": [
             5,
-            9
+            6
           ],
           "sources": [
-            "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/"
+            "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1"
           ],
-          "srt_significance": "Ур. 3 → Ур. 5: компании получают стимул перераспределять людей внутри, а не покупать компетенции извне.",
-          "watch_next": "Следить за тем, сохранится ли разрыв между внутренними и внешними переходами в следующих данных Careerminds.",
+          "srt_significance": "Ур. 3 → Ур. 5: изменение занятости перестраивает экономические роли в технологических компаниях.",
+          "watch_next": "Следить за долей увольнений, прямо объяснённых автоматизацией AI, в отчётности компаний.",
           "place_id": null,
-          "place_confidence": 0.45,
+          "place_confidence": 0.42,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.hrdive.com/news/switching-organizations-for-better-pay-may-no-longer-work-thats-an-opport/876165/",
-              "domain": "",
-              "published_at": "2026-12-02"
-            }
-          ],
-          "news_id": "news_6610d46d9d90a3a3ccc7",
-          "importance": null,
-          "content_version": "cv_789e24e80d4a59ff1b3d"
-        },
-        {
-          "title": "Fortinet назвал AI-агентов крупной киберугрозой 2027 года",
-          "fact": "В сообщении Facebook говорится, что менеджер Fortinet Philippines Nap Castillo назвал AI-агентов и trusted access одними из крупнейших угроз кибербезопасности в 2027 году.",
-          "why_important": "Если оценка верна, организациям может потребоваться заранее пересмотреть модели управления доступом, мониторинга AI-агентов и защиты доверенных каналов.",
-          "description": "В сообщении Facebook говорится, что менеджер Fortinet Philippines Nap Castillo назвал AI-агентов и trusted access одними из крупнейших угроз кибербезопасности в 2027 году.",
-          "related_levels": [
-            6,
-            8
-          ],
-          "sources": [
-            "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJEQUN0TTVLejcxUThYc3NEdk1CeGNCQTZWNllOZFZPeTBVdWZnem9IQXNOLWNnVUxQWGRiY0VqM2FLMWp2eDRDU2VhWXE2ZHdsbHI3b3cwZl9TYTlMR3lMTzFVTFlqdTBlMkU5UHRNRkp5YldjTUZYRVhtM2ZibWQtMzZtdHFXUjdPTndCQnBCZDc4ZGtxM3VfeTZxRDhDYW92Y1NXMDlJejVxYWJmRk91cnUyQkhXRHZiMFZmM3Y5SlR6dXBRZGZxajRob2ducU1B?oc=5"
-          ],
-          "srt_significance": "Ур. 3 → Ур. 6: профессионалы кибербезопасности должны осваивать методы проверки агентных действий и доступа.",
-          "watch_next": "Следить за тем, выпустит ли Fortinet отдельный отчёт с таксономией угроз AI-агентов на 2027 год.",
-          "place_id": null,
-          "place_confidence": 0.5,
-          "place_reason": "",
-          "sources_meta": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJEQUN0TTVLejcxUThYc3NEdk1CeGNCQTZWNllOZFZPeTBVdWZnem9IQXNOLWNnVUxQWGRiY0VqM2FLMWp2eDRDU2VhWXE2ZHdsbHI3b3cwZl9TYTlMR3lMTzFVTFlqdTBlMkU5UHRNRkp5YldjTUZYRVhtM2ZibWQtMzZtdHFXUjdPTndCQnBCZDc4ZGtxM3VfeTZxRDhDYW92Y1NXMDlJejVxYWJmRk91cnUyQkhXRHZiMFZmM3Y5SlR6dXBRZGZxajRob2ducU1B?oc=5",
+              "url": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
-          "importance": {
-            "level": "medium",
-            "rationale": "Заявление указывает на потенциальные будущие киберриски для корпоративного доступа и AI-агентов, но это прогноз одного представителя и источник не перепроверен."
-          },
-          "news_id": "news_9aa6864620efe2e4ece4",
-          "content_version": "cv_56350ec71460b94d0a0f"
+          "news_id": "news_242cb5e037e63ea66237",
+          "importance": null,
+          "content_version": "cv_a0d355e6be0799b2c26d"
         }
       ],
-      "event_count": 4
+      "event_count": 1
     },
     {
       "level": 2,
       "name": "Пространственная организация",
-      "level_summary": "Пространственный уровень сегодня проявился через сеть и площадки: AI-агенты, по оценке MIT Technology Review, создают на 450% больше сетевого трафика, а DayOne разрывает связи с Megaspeed на фоне чипового скандала. Размещение вычислений всё сильнее зависит от связности, доверия к арендаторам и юридической чистоты поставок.",
+      "level_summary": "Пространственная организация AI-инфраструктуры вечером получила два сигнала осторожности: не каждый проект дата-центра признаётся надёжным спросом, а энергетические рынки требуют реформ для инвестиций в мощности.",
       "events": [
         {
-          "title": "AI-агенты создают на 450% больше сетевого трафика",
-          "fact": "MIT Technology Review сообщил, что корпоративные сети испытывают сильную нагрузку из-за внедрения AI. По оценке издания, задачи AI-агентов создают на 450% больше сетевого трафика, чем те же задачи у людей.",
-          "why_important": "Если оценка применима к конкретной компании, внедрение AI-агентов может потребовать пересмотра пропускной способности сетей, архитектуры и политики эксплуатации.",
-          "description": "MIT Technology Review сообщил, что корпоративные сети испытывают сильную нагрузку из-за внедрения AI. По оценке издания, задачи AI-агентов создают на 450% больше сетевого трафика, чем те же задачи у людей.",
+          "title": "NextEra: не каждый план дата-центра надёжен для инфраструктуры",
+          "fact": "Utility Dive опубликовал колонку менеджера NextEra Oladolapo Bello, где говорится, что не каждый запланированный дата-центр является надёжной инфраструктурной инвестицией. Автор отметил, что коммунальные компании должны лучше оценивать коммерческую устойчивость спроса при размещении капитала под концентрированные нагрузки.",
+          "why_important": "",
+          "description": "Utility Dive опубликовал колонку менеджера NextEra Oladolapo Bello, где говорится, что не каждый запланированный дата-центр является надёжной инфраструктурной инвестицией. Автор отметил, что коммунальные компании должны лучше оценивать коммерческую устойчивость спроса при размещении капитала под концентрированные нагрузки.",
           "related_levels": [
-            4,
-            5,
-            3
+            1,
+            9
           ],
           "sources": [
-            "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+            "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/"
           ],
-          "srt_significance": "Ур. 2 → Ур. 4: сетевой контур становится ограничителем масштабирования агентных моделей в компаниях.",
-          "watch_next": "Следить за тем, начнут ли поставщики сетей выделять отдельные тарифы или архитектуры под трафик AI-агентов.",
-          "place_id": null,
-          "place_confidence": 0,
-          "place_reason": "",
+          "srt_significance": "Ур. 2 → Ур. 1: размещение дата-центров начинает зависеть от проверки устойчивости энергоспросa.",
+          "watch_next": "Следить за отказами коммунальных компаний от подключения проектов без подтверждённых клиентов.",
+          "place_id": "srt2-energy-compute-clusters",
+          "place_confidence": 0.67,
+          "place_reason": "Новость касается оценки площадок дата-центров и энергоснабжения.",
           "sources_meta": [
             {
-              "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+              "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
               "domain": "",
-              "published_at": "2026-12-01"
+              "published_at": "2026-12-03"
             }
           ],
-          "importance": {
-            "level": "high",
-            "rationale": "Сообщается о значительном росте сетевого трафика от AI-агентов, что может напрямую влиять на корпоративную инфраструктуру и затраты."
-          },
-          "news_id": "news_10d091ae75cc53d7b230",
-          "content_version": "cv_42a4e20d7b4189e51f9e"
+          "news_id": "news_b4924b4dd5909f92815a",
+          "importance": null,
+          "content_version": "cv_d347bef19376abbad4bb"
         },
         {
-          "title": "DayOne разрывает контракты с Megaspeed на фоне чипового скандала",
-          "fact": "Bloomberg сообщил, что DayOne Data Centers прекращает контракты с подразделением Megaspeed International. Издание назвало DayOne очередным computing landlord, дистанцирующимся от сингапурской компании в центре скандала о контрабанде чипов вокруг Nvidia.",
-          "why_important": "Событие может быть важным для участников рынка дата-центров, облачной инфраструктуры и поставок AI-чипов, если оно отражает усиление санкционных или комплаенс-рисков вокруг контрагентов.",
-          "description": "Bloomberg сообщил, что DayOne Data Centers прекращает контракты с подразделением Megaspeed International. Издание назвало DayOne очередным computing landlord, дистанцирующимся от сингапурской компании в центре скандала о контрабанде чипов вокруг Nvidia.",
+          "title": "ISO-NE готовит реформы рынка для инвестиций в электростанции",
+          "fact": "Utility Dive сообщил, что ISO-NE нацелен на реформы рынка, которые позволят инвестиции в электростанции. В материале отмечено, что Новая Англия является трудным регионом для инвестиций и вряд ли построит новые газовые электростанции.",
+          "why_important": "Если реформы будут реализованы, они могут изменить экономику новых генерирующих проектов в Новой Англии и сигналы для инвесторов.",
+          "description": "Utility Dive сообщил, что ISO-NE нацелен на реформы рынка, которые позволят инвестиции в электростанции. В материале отмечено, что Новая Англия является трудным регионом для инвестиций и вряд ли построит новые газовые электростанции.",
           "related_levels": [
-            8,
-            4,
-            5
+            1,
+            9
           ],
           "sources": [
-            "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs"
+            "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/"
           ],
-          "srt_significance": "Ур. 2 → Ур. 8: площадки дата-центров начинают фильтровать клиентов по риску экспортного контроля.",
-          "watch_next": "Следить за тем, какие ещё владельцы дата-центров расторгнут или пересмотрят контракты с Megaspeed.",
+          "srt_significance": "Ур. 2 → Ур. 1: энергетические рыночные правила становятся условием размещения крупных нагрузок.",
+          "watch_next": "Следить за конкретными изменениями механизма мощности ISO-NE.",
           "place_id": null,
-          "place_confidence": 0.58,
+          "place_confidence": 0.28,
           "place_reason": "",
           "sources_meta": [
             {
-              "url": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs",
+              "url": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
               "domain": "",
               "published_at": "2026-12-03"
             }
           ],
           "importance": {
-            "level": "high",
-            "rationale": "Разрыв контрактов в секторе дата-центров на фоне скандала о чипах может указывать на значимые комплаенс- и контрагентские риски."
+            "level": "medium",
+            "rationale": "Речь о возможных реформах рынка электроэнергии в ISO-NE, которые могут повлиять на инвестиционные стимулы в регионе, но детали и сроки не подтверждены."
           },
-          "news_id": "news_17473bd0709c1c7fc994",
-          "content_version": "cv_7b6bd55b95a37df25d4a"
+          "news_id": "news_d2864f54aeed0f22a820",
+          "content_version": "cv_d8c14bc3a8e281348da4"
         }
       ],
       "event_count": 2
@@ -785,178 +1058,261 @@
     {
       "level": 1,
       "name": "Природные ресурсы и география",
-      "level_summary": "Сводка уровня временно скрыта: конфликтующие карточки одного источника исключены до редакционной нормализации; остальные события уровня перечислены ниже.",
-      "events": [],
-      "event_count": 0
+      "level_summary": "На природно-ресурсном уровне вечер добавил два разных давления на AI-инфраструктуру: жалоба по выбросам OpenAI усиливает климатическую подотчётность, а SMR остаются долгим технологическим вариантом снижения энергетического дефицита.",
+      "events": [
+        {
+          "title": "Жалоба в ООН нацелена на выбросы OpenAI к 2030 году",
+          "fact": "Wired сообщил, что в ООН подана жалоба по правам человека, включающая оценку, что OpenAI к 2030 году может отвечать за выбросы уровня страны среднего размера.",
+          "why_important": "Если оценка и претензии получат развитие, тема энергопотребления и выбросов ИИ может стать более значимой для регуляторов, инвесторов и клиентов.",
+          "description": "Wired сообщил, что в ООН подана жалоба по правам человека, включающая оценку, что OpenAI к 2030 году может отвечать за выбросы уровня страны среднего размера.",
+          "related_levels": [
+            8,
+            9
+          ],
+          "sources": [
+            "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+          ],
+          "srt_significance": "Ур. 1 → Ур. 8: выбросы AI становятся предметом институциональной жалобы, а не только экологического расчёта.",
+          "watch_next": "Следить за реакцией ООН и ответом OpenAI на оценку выбросов.",
+          "place_id": "srt1-eco-compliance-compute",
+          "place_confidence": 0.72,
+          "place_reason": "Событие напрямую связано с экологическим комплаенсом AI-инфраструктуры.",
+          "sources_meta": [
+            {
+              "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Жалоба в ООН и оценка выбросов могут усилить регуляторное и репутационное внимание к ИИ-инфраструктуре, но это пока не доказанный правовой или операционный эффект."
+          },
+          "news_id": "news_d0ed7c409bfe9a6e49d2",
+          "content_version": "cv_e0b409a1737628f4bf1f"
+        },
+        {
+          "title": "GE Vernova видит 5–10 лет на снижение стоимости SMR",
+          "fact": "Utility Dive сообщил, что CEO GE Vernova Scott Strazik видит окно 5–10 лет для снижения стоимости малых модульных реакторов. Он сказал, что пока только около 10% затрат проекта SMR мощностью 1,2 ГВт рядом с Toronto приходится на фабричное производство, а при 50% может возникнуть отрасль.",
+          "why_important": "Если доля фабричного производства вырастет и затраты снизятся, SMR могут стать более привлекательными для энергорынка и промышленных потребителей.",
+          "description": "Utility Dive сообщил, что CEO GE Vernova Scott Strazik видит окно 5–10 лет для снижения стоимости малых модульных реакторов. Он сказал, что пока только около 10% затрат проекта SMR мощностью 1,2 ГВт рядом с Toronto приходится на фабричное производство, а при 50% может возникнуть отрасль.",
+          "related_levels": [
+            2,
+            9
+          ],
+          "sources": [
+            "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/"
+          ],
+          "srt_significance": "Ур. 1 → Ур. 2: снижение стоимости SMR может изменить географию энергоёмких вычислительных хабов.",
+          "watch_next": "Следить за долей фабричного производства в проектах SMR GE Vernova.",
+          "place_id": null,
+          "place_confidence": 0.44,
+          "place_reason": "",
+          "sources_meta": [
+            {
+              "url": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
+              "domain": "",
+              "published_at": "2026-12-03"
+            }
+          ],
+          "importance": {
+            "level": "medium",
+            "rationale": "Комментарий CEO GE Vernova касается экономики SMR и возможного горизонта снижения стоимости, что важно для ядерных инвестиций, но это оценка, а не подтвержденный результат."
+          },
+          "news_id": "news_8d1eac773570f3629f91",
+          "content_version": "cv_7edb8cf3ed111323d2e3"
+        }
+      ],
+      "event_count": 2
     }
   ],
   "cross_level_links": [
     {
-      "title": "Экспортный контроль чипов перешёл от Nvidia к дата-центрам и кредиторам",
-      "description": "У8 давление Конгресса на Nvidia связано с У2 разрывом DayOne с Megaspeed и У9 осторожностью кредиторов по долгу под AI-чипы.",
+      "title": "Криптографическая тревога прошла путь от лабораторий к рынкам",
+      "description": "У6: AI-риски для шифрования стали технической проблемой; У8: компании поддержали миграцию стандартов; У9: Bitcoin и акции отреагировали переоценкой риска.",
       "levels": [
-        8,
-        2,
-        9,
-        4
-      ],
-      "sources": [
-        "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
-        "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs",
-        "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop"
-      ]
-    },
-    {
-      "title": "Агентность начала нагружать профессию, сеть и безопасность одновременно",
-      "description": "У3 человек задаёт контекст coding agent, У2 сеть получает на 450% больше трафика, У6 требуется трассировка действий агента.",
-      "levels": [
-        3,
-        2,
         6,
-        5
+        8,
+        9
       ],
       "sources": [
-        "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-        "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+        "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
       ]
     },
     {
-      "title": "Суверенный AI оформляется как связка модели, образования и политики",
-      "description": "У4 Sakana хочет японскую LLM с нуля, У7 школы и университеты формируют AI-компетенции, У9 Китай включает AI в макрооценку.",
-      "levels": [
-        4,
-        7,
-        9,
-        8
-      ],
-      "sources": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDI2OUFKVGV1SGhrN1UzV3k0SGprQzRJbXliMlVzVTVVaXVOSE1Ra2lIWjA2cTA5VDd5LUgwY1QxSkxKVUh3NVJmX3JpcTdqc0FjNVU0eGw1LS1xWmFWdEFiNFZNX3FZR3ZscG1oaEZhLTFkcXBtNkJ3akVnYmYxY1dEV3RlZnAyQzhWaF9RWnRfNzZkeGVKc093?oc=5"
-      ]
-    },
-    {
-      "title": "AI-контент переходит под режим видимости и допустимости",
-      "description": "У8 Китай ограничивает AI-микродрамы, У5 Google открывает издателям метрики AI Search, У7 школы вводят AI-грамотность.",
+      "title": "Экспортный контроль чипов стал контролем площадок",
+      "description": "У8: Сенат давит на Nvidia; У4: китайские модели адаптируются к местным чипам; У2: поставки начинают зависеть от инспекции дата-центров.",
       "levels": [
         8,
-        5,
-        7
+        4,
+        2
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNC04MEJ5d0ZrdFBHYnFwVXBFMmllaS1IbXZSY0tfdnRWTkw1c21ZZU54eWV2UXhxUUI3WncyUW9adUZUeDl3b05DQ0ktQTB3WFJCWWgtUFJ3TXh3bUY5RzI3MWdPWTI3eWpTZFl4Rzd0cThhSzZJYUFDeVBKdWt4d1l6VTR2QmZoVF9XMm12Sk96QQ?oc=5",
-        "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5"
+        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
+      ]
+    },
+    {
+      "title": "AI-агенты переносят конкуренцию в слой интерфейсов",
+      "description": "У6: методика делит помощь и автономию; У5: браузер, медицина и Meta строят агентные интерфейсы; У3: меняются роли операторов поддержки.",
+      "levels": [
+        6,
+        5,
+        3
+      ],
+      "sources": [
+        "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
+      ]
+    },
+    {
+      "title": "Энергетика стала фильтром качества AI-инфраструктуры",
+      "description": "У1: выбросы OpenAI вынесены в жалобу; У2: NextEra требует проверки спроса дата-центров; У9: задержка IPO Nscale показывает финансовую уязвимость инфраструктуры.",
+      "levels": [
+        1,
+        2,
+        9
+      ],
+      "sources": [
+        "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+        "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances"
       ]
     }
   ],
   "structural_shifts": [
     {
-      "title": "От чипа как актива к чипу как проверяемому обязательству",
-      "from": "AI-чип рассматривался как высококачественная основа для роста, аренды и кредитования.",
-      "to": "Чип и связанная площадка требуют проверки происхождения, конечного пользователя и долгового риска.",
-      "through": "Кредит на $3,1 млрд застопорился, Конгресс критикует Nvidia, DayOne разрывает контракты с Megaspeed.",
+      "title": "Криптография становится инфраструктурным контуром AI-управления",
+      "from": "Криптографические риски обсуждались как исследовательская и экспертная проблема.",
+      "to": "Криптографическая миграция становится требованием для компаний, государства и финансовых рынков.",
+      "through": "Предупреждения NSA, совместное заявление технологических компаний и реакция Bitcoin переводят риск в операционные стандарты.",
       "levels": [
-        9,
+        6,
         8,
-        2,
-        4
+        9
       ],
       "sources": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-        "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
-        "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs"
+        "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+        "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video"
       ]
     },
     {
-      "title": "От демонстрации AI-агента к учёту его следов",
-      "from": "Агентность описывалась через способность выполнять задачи пользователя.",
-      "to": "Ценность агента зависит от трассировки доступа, сетевой нагрузки и человеческого контекста.",
-      "through": "Sonar подчёркивает роль человека, MIT описывает непрозрачные права агента и 450% роста сетевого трафика.",
+      "title": "Экспортный контроль AI-чипов переходит к проверке эксплуатации",
+      "from": "Контроль строился вокруг запретов на поставки и политических претензий к продажам.",
+      "to": "Контроль начинает включать инспекцию оборудования, отказы в поставках и проектирование моделей под локальные чипы.",
+      "through": "Случай Megaspeed, давление Warren на Nvidia и запуск MiniMax под китайские чипы связывают право, площадки и архитектуру моделей.",
       "levels": [
-        3,
-        6,
+        8,
+        4,
         2,
         5
       ],
       "sources": [
-        "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-        "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+        "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
       ]
     },
     {
-      "title": "От глобальной модели к национально закреплённой AI-компетенции",
-      "from": "Компании и школы могли опираться на универсальные модели и внешние платформы.",
-      "to": "Модель, образование и макрооценка собираются внутри национальных контуров.",
-      "through": "Sakana продвигает японскую LLM с нуля, Техас предлагает AI-грамотность, Китайский центробанк оценивает влияние AI.",
+      "title": "AI-интерфейс уходит от сайта к агентной оболочке",
+      "from": "Пользовательский доступ к сервисам был организован вокруг сайтов, приложений и ручного выбора.",
+      "to": "Сервисы готовятся к агентам, которые выполняют действия в браузере, медицине и аппаратных экосистемах.",
+      "through": "Dew, Zocdoc, Meta Muse и методика разделения автономии показывают перенос конкуренции в слой действий агента.",
       "levels": [
-        4,
-        7,
-        9,
-        8
+        5,
+        6,
+        3,
+        4
       ],
       "sources": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDI2OUFKVGV1SGhrN1UzV3k0SGprQzRJbXliMlVzVTVVaXVOSE1Ra2lIWjA2cTA5VDd5LUgwY1QxSkxKVUh3NVJmX3JpcTdqc0FjNVU0eGw1LS1xWmFWdEFiNFZNX3FZR3ZscG1oaEZhLTFkcXBtNkJ3akVnYmYxY1dEV3RlZnAyQzhWaF9RWnRfNzZkeGVKc093?oc=5"
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+        "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+        "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
       ]
     }
   ],
   "radar_signals": [
     {
-      "title": "Финансисты начали сомневаться в долге под AI-чипы",
-      "description": "Застопорившийся кредит на $3,1 млрд показывает, что обеспечение чипами требует отдельной оценки риска.",
+      "title": "Частные платформы вводят предварительный допуск детского AI",
+      "description": "Amazon требует одобрения продавцов AI-игрушек до размещения, что делает маркетплейс узлом контроля безопасности.",
       "level_group": "upper",
       "levels": [
+        8,
+        5
+      ],
+      "status": "new",
+      "sources": [
+        "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+      ]
+    },
+    {
+      "title": "Открытость моделей сталкивается с аргументом кибербезопасности",
+      "description": "DeepSeek допускает ограничение open-source релизов, а Molmo 3 показывает встречное движение открытых VLM.",
+      "level_group": "middle",
+      "levels": [
+        8,
+        6,
+        4
+      ],
+      "status": "strengthening",
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+        "https://huggingface.co/blog/allenai/molmo3"
+      ]
+    },
+    {
+      "title": "Постквантовая миграция стала срочной повесткой",
+      "description": "Технологические компании поддержали рекомендации США, а финансовые рынки отреагировали на риски шифрования.",
+      "level_group": "upper",
+      "levels": [
+        8,
+        9,
+        6
+      ],
+      "status": "new",
+      "sources": [
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+      ]
+    },
+    {
+      "title": "AI-агенты в кибербезопасности стали и оружием, и защитой",
+      "description": "Perplexity столкнулась с автономным AI-хакером, а INT21 развернул рои агентов для реагирования на угрозы.",
+      "level_group": "middle",
+      "levels": [
+        6,
+        5
+      ],
+      "status": "strengthening",
+      "sources": [
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5"
+      ]
+    },
+    {
+      "title": "Энергокомпании требуют доказательства устойчивого спроса дата-центров",
+      "description": "NextEra указывает, что коммунальные компании должны строже оценивать коммерческую долговечность концентрированных нагрузок.",
+      "level_group": "lower",
+      "levels": [
+        2,
+        1,
         9
       ],
       "status": "new",
       "sources": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop"
+        "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/"
       ]
     },
     {
-      "title": "Политическая рамка AI в США стала чрезвычайной",
-      "description": "Sanders публично назвал AI национальной чрезвычайной темой, переводя дискуссию в язык предотвращения катастрофы.",
-      "level_group": "upper",
-      "levels": [
-        8
-      ],
-      "status": "strengthening",
-      "sources": [
-        "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-      ]
-    },
-    {
-      "title": "Суверенная модель Японии получила корпоративного носителя",
-      "description": "Sakana AI формулирует японскую LLM с нуля как альтернативу зависимости от моделей США и Китая.",
-      "level_group": "middle",
-      "levels": [
-        4,
-        7
-      ],
-      "status": "strengthening",
-      "sources": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model"
-      ]
-    },
-    {
-      "title": "AI-агенты превращаются в сетевую нагрузку",
-      "description": "Оценка 450% дополнительного трафика переводит агентные системы из программного вопроса в инфраструктурный.",
-      "level_group": "lower",
-      "levels": [
-        2
-      ],
-      "status": "new",
-      "sources": [
-        "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
-      ]
-    },
-    {
-      "title": "Климатический след OpenAI вынесен в ООН",
-      "description": "Жалоба по выбросам делает ресурсную цену моделей предметом международной процедуры.",
+      "title": "Климатическая ответственность AI переходит в правозащитную рамку",
+      "description": "Жалоба в ООН по выбросам OpenAI связывает AI-инфраструктуру с правами человека и экологическим комплаенсом.",
       "level_group": "lower",
       "levels": [
         1,
@@ -968,16 +1324,17 @@
       ]
     },
     {
-      "title": "Самоулучшение моделей получило ограничительный бенчмарк",
-      "description": "Новый бенчмарк снижает неопределённость вокруг способности передовых моделей улучшать себя.",
+      "title": "Малые VLM усиливают крайний инференс",
+      "description": "VisionPsy2 заявляет продвижение VLM меньше 1 млрд параметров для работы на устройстве.",
       "level_group": "middle",
       "levels": [
         6,
-        4
+        4,
+        2
       ],
-      "status": "new",
+      "status": "strengthening",
       "sources": [
-        "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+        "https://huggingface.co/blog/qvac/visionpsy2-blog"
       ]
     }
   ],
@@ -985,17 +1342,20 @@
     {
       "id": "ai-regulation",
       "name": "Регулирование AI",
-      "momentum": 57,
+      "momentum": 62,
       "category": "accelerating",
-      "rationale": "Вчера тренд был на 49; сегодня он усилился за счёт публичной формулы Sanders о чрезвычайной теме AI, китайского ограничения AI-микродрам и жалобы в ООН на OpenAI.",
+      "rationale": "Вчера тренд был сильным; сегодня сигналы усилились за счёт Amazon с предварительным допуском AI-игрушек, китайских правил для роботов и обсуждения AI-политики в Палате представителей США.",
       "levels": [
         8,
-        1,
-        5
+        5,
+        4
       ],
       "is_new": false,
-      "signal_count": 3,
+      "signal_count": 5,
       "signal_urls": [
+        "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+        "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb24yZWVSNFZqVjlaYWFSNmhSb2VXWmlYS205Mmh4YXZ5Y2h5Zlg0SXJMVHFWN2lOcE96YXhVbGVfMmdiR2pLb2tmQmhzbDg0UmFldEFkdHFvTEpFd0lscGJwMTN3cXdrMWRZd19mYlRwMG1LczEweVBfU2YtMFBaT1VkVk1PaVZlMlM5NlZITkdycHVlRDhsSEFHaUxaOHRj?oc=5",
         "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
         "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNC04MEJ5d0ZrdFBHYnFwVXBFMmllaS1IbXZSY0tfdnRWTkw1c21ZZU54eWV2UXhxUUI3WncyUW9adUZUeDl3b05DQ0ktQTB3WFJCWWgtUFJ3TXh3bUY5RzI3MWdPWTI3eWpTZFl4Rzd0cThhSzZJYUFDeVBKdWt4d1l6VTR2QmZoVF9XMm12Sk96QQ?oc=5",
         "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
@@ -1005,118 +1365,155 @@
     {
       "id": "agent-security",
       "name": "Безопасность AI-агентов",
-      "momentum": 48,
+      "momentum": 54,
       "category": "accelerating",
-      "rationale": "Вчера тренд был на 39; сегодня его усилили сообщения о непрозрачных правах корпоративных агентов, угрозах AI-агентов у Fortinet и атаке автономного AI-хакера на Perplexity.",
+      "rationale": "Вчера тренд уже ускорялся; сегодня его усилили атака на Perplexity с автономным AI-инструментом, рои INT21 для реагирования на угрозы и срочная криптографическая повестка. (Оценка модели 56: рост за день ограничен +15.)",
       "levels": [
         6,
-        3,
+        5,
         8
       ],
       "is_new": false,
-      "signal_count": 3,
+      "signal_count": 4,
       "signal_urls": [
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5",
+        "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
         "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJEQUN0TTVLejcxUThYc3NEdk1CeGNCQTZWNllOZFZPeTBVdWZnem9IQXNOLWNnVUxQWGRiY0VqM2FLMWp2eDRDU2VhWXE2ZHdsbHI3b3cwZl9TYTlMR3lMTzFVTFlqdTBlMkU5UHRNRkp5YldjTUZYRVhtM2ZibWQtMzZtdHFXUjdPTndCQnBCZDc4ZGtxM3VfeTZxRDhDYW92Y1NXMDlJejVxYWJmRk91cnUyQkhXRHZiMFZmM3Y5SlR6dXBRZGZxajRob2ducU1B?oc=5",
-        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJEQUN0TTVLejcxUThYc3NEdk1CeGNCQTZWNllOZFZPeTBVdWZnem9IQXNOLWNnVUxQWGRiY0VqM2FLMWp2eDRDU2VhWXE2ZHdsbHI3b3cwZl9TYTlMR3lMTzFVTFlqdTBlMkU5UHRNRkp5YldjTUZYRVhtM2ZibWQtMzZtdHFXUjdPTndCQnBCZDc4ZGtxM3VfeTZxRDhDYW92Y1NXMDlJejVxYWJmRk91cnUyQkhXRHZiMFZmM3Y5SlR6dXBRZGZxajRob2ducU1B?oc=5"
       ],
-      "quiet_days": 0
+      "quiet_days": 0,
+      "raw_momentum": 56
     },
     {
       "id": "agentic-platforms",
       "name": "Агентные AI-платформы",
-      "momentum": 42,
+      "momentum": 50,
       "category": "accelerating",
-      "rationale": "Вчера тренд был на 57; сегодня сигналы скорее уточняют ограничения: Sonar говорит о необходимости человеческого контекста, а Google ускоряет голосовой интерфейс Gemini 4 Live. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+      "rationale": "Вчера тренд был ускоряющимся; сегодня Dew, Zocdoc и Meta Muse показали перенос агентности в браузер, медицину и аппаратную экосистему.",
       "levels": [
-        4,
+        5,
+        6,
         3,
-        6
+        4
       ],
       "is_new": false,
-      "signal_count": 2,
+      "signal_count": 3,
       "signal_urls": [
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+        "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
         "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
         "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
       ],
-      "quiet_days": 0,
-      "raw_momentum": 50
+      "quiet_days": 0
     },
     {
       "id": "chip-export-control",
       "name": "Экспортный контроль чипов",
-      "momentum": 39,
-      "category": "emerging",
-      "rationale": "Вчера тренд был на 39; сегодня сигналы усилились, потому что Конгресс резко раскритиковал юриста Nvidia, а DayOne разорвала контракты с Megaspeed на фоне чипового скандала. (Оценка модели 49: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "momentum": 47,
+      "category": "accelerating",
+      "rationale": "Вчера тренд был на границе ускорения; сегодня он усилился из-за показаний Huang о Megaspeed, атаки Warren на Nvidia и модели MiniMax под китайские чипы.",
       "levels": [
         8,
         4,
-        2
+        2,
+        5
       ],
       "is_new": false,
-      "signal_count": 2,
+      "signal_count": 3,
       "signal_urls": [
+        "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
         "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
         "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs"
       ],
-      "quiet_days": 0,
-      "raw_momentum": 49
+      "quiet_days": 0
     },
     {
       "id": "ai-capex",
       "name": "AI-CapEx и инфраструктура",
-      "momentum": 39,
-      "category": "emerging",
-      "rationale": "Вчера тренд был на 50; сегодня сигналы инфраструктуры стали более рискованными, а не расширительными: кредит под AI-чипы застопорился, а сети получают нагрузку от агентов. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "momentum": 43,
+      "category": "accelerating",
+      "rationale": "Вчера тренд был развивающимся; сегодня Nscale перенёс IPO, а NextEra поставила под сомнение надёжность части проектов дата-центров как инфраструктурных инвестиций.",
       "levels": [
         9,
         2,
-        4
+        1
       ],
       "is_new": false,
-      "signal_count": 2,
+      "signal_count": 3,
       "signal_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
+        "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+        "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
         "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
         "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
       ],
-      "quiet_days": 0,
-      "raw_momentum": 42
+      "quiet_days": 0
     },
     {
       "id": "ai-energy",
       "name": "Энергетика для AI",
       "momentum": 39,
       "category": "emerging",
-      "rationale": "Вчера тренд был на 45; сегодня энергетический сигнал сузился до климатической жалобы против OpenAI, без новых крупных проектов дата-центров или генерации. (Оценка модели 42: независимых источников 1, для «ускоряется» нужно от 3.)",
+      "rationale": "Вчера тренд был развивающимся; сегодня его поддержали жалоба по выбросам OpenAI, оценка NextEra о качестве спроса дата-центров и комментарий GE Vernova о горизонте SMR. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
       "levels": [
         1,
-        8,
+        2,
         9
       ],
       "is_new": false,
-      "signal_count": 1,
+      "signal_count": 2,
       "signal_urls": [
-        "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+        "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+        "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+        "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/"
       ],
       "quiet_days": 0,
-      "raw_momentum": 42
+      "raw_momentum": 43
     },
     {
       "id": "sovereign-ai",
       "name": "Суверенный AI (национальные модели)",
       "momentum": 39,
       "category": "emerging",
-      "rationale": "Вчера тренд был на 29; сегодня он усилился, потому что Sakana AI прямо предложила строить японскую LLM с нуля, а Народный банк Китая включил AI в макрооценку.",
+      "rationale": "Вчера тренд был развивающимся; сегодня MiniMax выпустил модель под китайские чипы, а DeepSeek допустил ограничение открытых релизов из соображений безопасности. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
       "levels": [
         4,
         8,
-        9
+        5
       ],
       "is_new": false,
       "signal_count": 2,
       "signal_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+        "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
         "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDI2OUFKVGV1SGhrN1UzV3k0SGprQzRJbXliMlVzVTVVaXVOSE1Ra2lIWjA2cTA5VDd5LUgwY1QxSkxKVUh3NVJmX3JpcTdqc0FjNVU0eGw1LS1xWmFWdEFiNFZNX3FZR3ZscG1oaEZhLTFkcXBtNkJ3akVnYmYxY1dEV3RlZnAyQzhWaF9RWnRfNzZkeGVKc093?oc=5"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 43
+    },
+    {
+      "id": "ai-talent-market",
+      "name": "Рынок AI-талантов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера тренд был развивающимся; сегодня FT связал сокращения в технологическом секторе с AI, а MIT Technology Review описал разделение ролей между человеком и автономной системой.",
+      "levels": [
+        3,
+        5,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 4,
+      "signal_urls": [
+        "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
+        "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5"
       ],
       "quiet_days": 0
     },
@@ -1141,39 +1538,82 @@
       "raw_momentum": 50
     },
     {
-      "id": "ai-talent-market",
-      "name": "Рынок AI-талантов",
-      "momentum": 36,
+      "id": "post-quantum-migration",
+      "name": "Переход к постквантовой криптографии",
+      "momentum": 38,
       "category": "emerging",
-      "rationale": "Вчера тренд был на 30; сегодня появились сигналы переустройства карьеры: Gartner говорит о конце пошаговых путей, а Техас предлагает AI-грамотность в школах.",
+      "rationale": "Сегодня появился отдельный устойчивый сигнал: технологические компании поддержали срочную миграцию шифрования, FT сообщил о предупреждении NSA, а рынки цифровых активов отреагировали падением Bitcoin.",
       "levels": [
-        3,
-        7
+        6,
+        8,
+        9
+      ],
+      "is_new": true,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+        "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "open-weight-models",
+      "name": "Open-weight модели",
+      "momentum": 29,
+      "category": "emerging",
+      "rationale": "Вчера тренд был развивающимся; сегодня сигналы стали смешанными: Molmo 3 и VisionPsy2 поддерживают открытые модели, но DeepSeek обозначил риск ограничения open-source релизов.",
+      "levels": [
+        6,
+        4,
+        8
       ],
       "is_new": false,
       "signal_count": 2,
       "signal_urls": [
-        "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5"
+        "https://huggingface.co/blog/allenai/molmo3",
+        "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
       ],
       "quiet_days": 0
     },
     {
       "id": "ai-market-repricing",
       "name": "Переоценка AI-активов",
-      "momentum": -32,
+      "momentum": -27,
       "category": "decelerating",
-      "rationale": "Вчера тренд был на -25; сегодня отрицательный сигнал усилился: долг под AI-чипы столкнулся с препятствиями, а Flock сокращает 28% сотрудников на фоне отката против AI-наблюдения.",
+      "rationale": "Вчера тренд был отрицательным; сегодня падение Bitcoin из-за криптографических опасений и перенос IPO Nscale показывают, что часть AI-связанных активов переоценивается через риск, а не рост.",
       "levels": [
         9,
-        8,
+        6,
+        2
+      ],
+      "is_new": false,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+        "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
+        "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+        "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "classic-saas",
+      "name": "Классический SaaS под давлением AI",
+      "momentum": 26,
+      "category": "emerging",
+      "rationale": "Вчера тренд был умеренным; сегодня Zocdoc обсуждает мир без сайтов, Dew строит браузер с агентами, а Automattic покупает AI-дизайн для WordPress.",
+      "levels": [
+        5,
         3
       ],
       "is_new": false,
       "signal_count": 2,
       "signal_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-        "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1"
+        "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+        "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
       ],
       "quiet_days": 0
     },
@@ -1197,23 +1637,6 @@
     {
       "id": "physical-ai",
       "name": "Физический AI и робототехника",
-      "momentum": 31,
-      "category": "emerging",
-      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
-      "levels": [
-        4,
-        5,
-        6
-      ],
-      "is_new": false,
-      "signal_count": 0,
-      "signal_urls": [],
-      "quiet_days": 1,
-      "carried": true
-    },
-    {
-      "id": "open-weight-models",
-      "name": "Open-weight модели",
       "momentum": 31,
       "category": "emerging",
       "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
@@ -1256,23 +1679,6 @@
         8,
         7,
         6
-      ],
-      "is_new": false,
-      "signal_count": 0,
-      "signal_urls": [],
-      "quiet_days": 2,
-      "carried": true
-    },
-    {
-      "id": "classic-saas",
-      "name": "Классический SaaS под давлением AI",
-      "momentum": 22,
-      "category": "emerging",
-      "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 28.",
-      "levels": [
-        5,
-        9,
-        3
       ],
       "is_new": false,
       "signal_count": 0,
@@ -1316,28 +1722,31 @@
     }
   ],
   "memory_notes": [
-    "Главный новый тезис 2026-12-03: риск AI-чипов стал финансово и институционально проверяемым активом через кредит на $3,1 млрд, давление Конгресса на Nvidia и разрыв DayOne с Megaspeed.",
-    "Не повторять завтра как новое: Sanders уже публично объявил AI национальной чрезвычайной темой; вчера была только новость о намерении.",
-    "Суверенный AI сегодня подкреплён не государственным проектом, а корпоративным заявлением Sakana о японской LLM с нуля и макросигналом Народного банка Китая.",
-    "Агентные системы сегодня анализировались через ограничения: человеческий контекст у Sonar, трассировка прав у MIT Technology Review и 450% сетевого трафика.",
-    "Климатическая тема AI сегодня перешла в правозащитную процедуру ООН против выбросов OpenAI; не смешивать завтра с шумовыми исками против дата-центров от 2026-12-02."
+    "Вечерний отчёт добавил новую тему постквантовой миграции: совместное заявление технологических компаний, предупреждение NSA и реакция Bitcoin нельзя завтра повторять как новый факт без новой стадии.",
+    "Новая стадия по Nvidia и Megaspeed: Huang заявил, что поставки были прекращены после сопротивления инспекции оборудования; это отличается от утреннего разрыва DayOne с Megaspeed.",
+    "Главный инфраструктурный сдвиг вечера: NextEra требует проверять коммерческую долговечность спроса дата-центров, а Nscale перенёс IPO на 2027 год.",
+    "OpenAI emissions complaint в ООН и комментарий GE Vernova по SMR вошли как ресурсно-энергетические сигналы, не повторять без решения ООН или новой позиции OpenAI.",
+    "Агентный интерфейс вечера представлен Dew, Zocdoc и Meta Muse; завтра не дублировать как общий тренд без конкретных запусков или партнёрств."
   ],
-  "generated_at": "2026-12-03T05:04:00.686Z",
+  "generated_at": "2026-12-03T17:04:11.735Z",
   "momentum_trends": [
     {
       "id": "ai-regulation",
       "name": "Регулирование AI",
-      "momentum": 57,
+      "momentum": 62,
       "category": "accelerating",
-      "rationale": "Вчера тренд был на 49; сегодня он усилился за счёт публичной формулы Sanders о чрезвычайной теме AI, китайского ограничения AI-микродрам и жалобы в ООН на OpenAI.",
+      "rationale": "Вчера тренд был сильным; сегодня сигналы усилились за счёт Amazon с предварительным допуском AI-игрушек, китайских правил для роботов и обсуждения AI-политики в Палате представителей США.",
       "levels": [
         8,
-        1,
-        5
+        5,
+        4
       ],
       "is_new": false,
-      "signal_count": 3,
+      "signal_count": 5,
       "signal_urls": [
+        "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+        "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb24yZWVSNFZqVjlaYWFSNmhSb2VXWmlYS205Mmh4YXZ5Y2h5Zlg0SXJMVHFWN2lOcE96YXhVbGVfMmdiR2pLb2tmQmhzbDg0UmFldEFkdHFvTEpFd0lscGJwMTN3cXdrMWRZd19mYlRwMG1LczEweVBfU2YtMFBaT1VkVk1PaVZlMlM5NlZITkdycHVlRDhsSEFHaUxaOHRj?oc=5",
         "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
         "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNC04MEJ5d0ZrdFBHYnFwVXBFMmllaS1IbXZSY0tfdnRWTkw1c21ZZU54eWV2UXhxUUI3WncyUW9adUZUeDl3b05DQ0ktQTB3WFJCWWgtUFJ3TXh3bUY5RzI3MWdPWTI3eWpTZFl4Rzd0cThhSzZJYUFDeVBKdWt4d1l6VTR2QmZoVF9XMm12Sk96QQ?oc=5",
         "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
@@ -1347,118 +1756,155 @@
     {
       "id": "agent-security",
       "name": "Безопасность AI-агентов",
-      "momentum": 48,
+      "momentum": 54,
       "category": "accelerating",
-      "rationale": "Вчера тренд был на 39; сегодня его усилили сообщения о непрозрачных правах корпоративных агентов, угрозах AI-агентов у Fortinet и атаке автономного AI-хакера на Perplexity.",
+      "rationale": "Вчера тренд уже ускорялся; сегодня его усилили атака на Perplexity с автономным AI-инструментом, рои INT21 для реагирования на угрозы и срочная криптографическая повестка. (Оценка модели 56: рост за день ограничен +15.)",
       "levels": [
         6,
-        3,
+        5,
         8
       ],
       "is_new": false,
-      "signal_count": 3,
+      "signal_count": 4,
       "signal_urls": [
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0ZDRmRBdmtBTW1Zd1l1WUtHeU5YMVBBbE9Za3RERVZsSWxRc01qNHNSY3lQY1pqMWRpY2syaDYtX0RDX2xNN0ZrZEwtZ1dLVFRzV0NPMGN1SlBqYm5CUWtCN0pXME0wU0s5bFloeUQtZjFLdTNaTEpleGs2NTRVODlNeUd3bDhmZE1fWVlueHdDbWtsbzFGNEZGd2VuWHp1Tnd5VHFOVTNKQ3BBUThN?oc=5",
+        "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
         "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJEQUN0TTVLejcxUThYc3NEdk1CeGNCQTZWNllOZFZPeTBVdWZnem9IQXNOLWNnVUxQWGRiY0VqM2FLMWp2eDRDU2VhWXE2ZHdsbHI3b3cwZl9TYTlMR3lMTzFVTFlqdTBlMkU5UHRNRkp5YldjTUZYRVhtM2ZibWQtMzZtdHFXUjdPTndCQnBCZDc4ZGtxM3VfeTZxRDhDYW92Y1NXMDlJejVxYWJmRk91cnUyQkhXRHZiMFZmM3Y5SlR6dXBRZGZxajRob2ducU1B?oc=5",
-        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTJEQUN0TTVLejcxUThYc3NEdk1CeGNCQTZWNllOZFZPeTBVdWZnem9IQXNOLWNnVUxQWGRiY0VqM2FLMWp2eDRDU2VhWXE2ZHdsbHI3b3cwZl9TYTlMR3lMTzFVTFlqdTBlMkU5UHRNRkp5YldjTUZYRVhtM2ZibWQtMzZtdHFXUjdPTndCQnBCZDc4ZGtxM3VfeTZxRDhDYW92Y1NXMDlJejVxYWJmRk91cnUyQkhXRHZiMFZmM3Y5SlR6dXBRZGZxajRob2ducU1B?oc=5"
       ],
-      "quiet_days": 0
+      "quiet_days": 0,
+      "raw_momentum": 56
     },
     {
       "id": "agentic-platforms",
       "name": "Агентные AI-платформы",
-      "momentum": 42,
+      "momentum": 50,
       "category": "accelerating",
-      "rationale": "Вчера тренд был на 57; сегодня сигналы скорее уточняют ограничения: Sonar говорит о необходимости человеческого контекста, а Google ускоряет голосовой интерфейс Gemini 4 Live. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+      "rationale": "Вчера тренд был ускоряющимся; сегодня Dew, Zocdoc и Meta Muse показали перенос агентности в браузер, медицину и аппаратную экосистему.",
       "levels": [
-        4,
+        5,
+        6,
         3,
-        6
+        4
       ],
       "is_new": false,
-      "signal_count": 2,
+      "signal_count": 3,
       "signal_urls": [
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+        "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+        "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
         "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
         "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
       ],
-      "quiet_days": 0,
-      "raw_momentum": 50
+      "quiet_days": 0
     },
     {
       "id": "chip-export-control",
       "name": "Экспортный контроль чипов",
-      "momentum": 39,
-      "category": "emerging",
-      "rationale": "Вчера тренд был на 39; сегодня сигналы усилились, потому что Конгресс резко раскритиковал юриста Nvidia, а DayOne разорвала контракты с Megaspeed на фоне чипового скандала. (Оценка модели 49: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "momentum": 47,
+      "category": "accelerating",
+      "rationale": "Вчера тренд был на границе ускорения; сегодня он усилился из-за показаний Huang о Megaspeed, атаки Warren на Nvidia и модели MiniMax под китайские чипы.",
       "levels": [
         8,
         4,
-        2
+        2,
+        5
       ],
       "is_new": false,
-      "signal_count": 2,
+      "signal_count": 3,
       "signal_urls": [
+        "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
         "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
         "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs"
       ],
-      "quiet_days": 0,
-      "raw_momentum": 49
+      "quiet_days": 0
     },
     {
       "id": "ai-capex",
       "name": "AI-CapEx и инфраструктура",
-      "momentum": 39,
-      "category": "emerging",
-      "rationale": "Вчера тренд был на 50; сегодня сигналы инфраструктуры стали более рискованными, а не расширительными: кредит под AI-чипы застопорился, а сети получают нагрузку от агентов. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
+      "momentum": 43,
+      "category": "accelerating",
+      "rationale": "Вчера тренд был развивающимся; сегодня Nscale перенёс IPO, а NextEra поставила под сомнение надёжность части проектов дата-центров как инфраструктурных инвестиций.",
       "levels": [
         9,
         2,
-        4
+        1
       ],
       "is_new": false,
-      "signal_count": 2,
+      "signal_count": 3,
       "signal_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
+        "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+        "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
         "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
         "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
       ],
-      "quiet_days": 0,
-      "raw_momentum": 42
+      "quiet_days": 0
     },
     {
       "id": "ai-energy",
       "name": "Энергетика для AI",
       "momentum": 39,
       "category": "emerging",
-      "rationale": "Вчера тренд был на 45; сегодня энергетический сигнал сузился до климатической жалобы против OpenAI, без новых крупных проектов дата-центров или генерации. (Оценка модели 42: независимых источников 1, для «ускоряется» нужно от 3.)",
+      "rationale": "Вчера тренд был развивающимся; сегодня его поддержали жалоба по выбросам OpenAI, оценка NextEra о качестве спроса дата-центров и комментарий GE Vernova о горизонте SMR. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
       "levels": [
         1,
-        8,
+        2,
         9
       ],
       "is_new": false,
-      "signal_count": 1,
+      "signal_count": 2,
       "signal_urls": [
-        "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+        "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+        "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+        "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/"
       ],
       "quiet_days": 0,
-      "raw_momentum": 42
+      "raw_momentum": 43
     },
     {
       "id": "sovereign-ai",
       "name": "Суверенный AI (национальные модели)",
       "momentum": 39,
       "category": "emerging",
-      "rationale": "Вчера тренд был на 29; сегодня он усилился, потому что Sakana AI прямо предложила строить японскую LLM с нуля, а Народный банк Китая включил AI в макрооценку.",
+      "rationale": "Вчера тренд был развивающимся; сегодня MiniMax выпустил модель под китайские чипы, а DeepSeek допустил ограничение открытых релизов из соображений безопасности. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
       "levels": [
         4,
         8,
-        9
+        5
       ],
       "is_new": false,
       "signal_count": 2,
       "signal_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+        "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
         "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDI2OUFKVGV1SGhrN1UzV3k0SGprQzRJbXliMlVzVTVVaXVOSE1Ra2lIWjA2cTA5VDd5LUgwY1QxSkxKVUh3NVJmX3JpcTdqc0FjNVU0eGw1LS1xWmFWdEFiNFZNX3FZR3ZscG1oaEZhLTFkcXBtNkJ3akVnYmYxY1dEV3RlZnAyQzhWaF9RWnRfNzZkeGVKc093?oc=5"
+      ],
+      "quiet_days": 0,
+      "raw_momentum": 43
+    },
+    {
+      "id": "ai-talent-market",
+      "name": "Рынок AI-талантов",
+      "momentum": 39,
+      "category": "emerging",
+      "rationale": "Вчера тренд был развивающимся; сегодня FT связал сокращения в технологическом секторе с AI, а MIT Technology Review описал разделение ролей между человеком и автономной системой.",
+      "levels": [
+        3,
+        5,
+        6
+      ],
+      "is_new": false,
+      "signal_count": 4,
+      "signal_urls": [
+        "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
+        "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5"
       ],
       "quiet_days": 0
     },
@@ -1483,39 +1929,82 @@
       "raw_momentum": 50
     },
     {
-      "id": "ai-talent-market",
-      "name": "Рынок AI-талантов",
-      "momentum": 36,
+      "id": "post-quantum-migration",
+      "name": "Переход к постквантовой криптографии",
+      "momentum": 38,
       "category": "emerging",
-      "rationale": "Вчера тренд был на 30; сегодня появились сигналы переустройства карьеры: Gartner говорит о конце пошаговых путей, а Техас предлагает AI-грамотность в школах.",
+      "rationale": "Сегодня появился отдельный устойчивый сигнал: технологические компании поддержали срочную миграцию шифрования, FT сообщил о предупреждении NSA, а рынки цифровых активов отреагировали падением Bitcoin.",
       "levels": [
-        3,
-        7
+        6,
+        8,
+        9
+      ],
+      "is_new": true,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+        "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "open-weight-models",
+      "name": "Open-weight модели",
+      "momentum": 29,
+      "category": "emerging",
+      "rationale": "Вчера тренд был развивающимся; сегодня сигналы стали смешанными: Molmo 3 и VisionPsy2 поддерживают открытые модели, но DeepSeek обозначил риск ограничения open-source релизов.",
+      "levels": [
+        6,
+        4,
+        8
       ],
       "is_new": false,
       "signal_count": 2,
       "signal_urls": [
-        "https://www.hrdive.com/news/step-by-step-career-path-may-be-dying/876155/",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOWVXeEl2Zk51bGRjNXRZV0VVanc0UEVFYVNHQkJVdFdrd0JlbTBUeWw5MFh5LWdGMWNSellGU1lPRzFqTUhKR3djbXoyX1RUNDhEU3NzYnhTM3MwRXFQUkY4X0JCRXM5ZG1pMVItT01RLVZ0aWN2SGxmamFoZmg3UU1ncWNRUEZHLUkwZVNKQXpwWS1Y?oc=5"
+        "https://huggingface.co/blog/allenai/molmo3",
+        "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
       ],
       "quiet_days": 0
     },
     {
       "id": "ai-market-repricing",
       "name": "Переоценка AI-активов",
-      "momentum": -32,
+      "momentum": -27,
       "category": "decelerating",
-      "rationale": "Вчера тренд был на -25; сегодня отрицательный сигнал усилился: долг под AI-чипы столкнулся с препятствиями, а Flock сокращает 28% сотрудников на фоне отката против AI-наблюдения.",
+      "rationale": "Вчера тренд был отрицательным; сегодня падение Bitcoin из-за криптографических опасений и перенос IPO Nscale показывают, что часть AI-связанных активов переоценивается через риск, а не рост.",
       "levels": [
         9,
-        8,
+        6,
+        2
+      ],
+      "is_new": false,
+      "signal_count": 3,
+      "signal_urls": [
+        "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+        "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
+        "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+        "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1"
+      ],
+      "quiet_days": 0
+    },
+    {
+      "id": "classic-saas",
+      "name": "Классический SaaS под давлением AI",
+      "momentum": 26,
+      "category": "emerging",
+      "rationale": "Вчера тренд был умеренным; сегодня Zocdoc обсуждает мир без сайтов, Dew строит браузер с агентами, а Automattic покупает AI-дизайн для WordPress.",
+      "levels": [
+        5,
         3
       ],
       "is_new": false,
       "signal_count": 2,
       "signal_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-        "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1"
+        "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+        "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
       ],
       "quiet_days": 0
     },
@@ -1539,23 +2028,6 @@
     {
       "id": "physical-ai",
       "name": "Физический AI и робототехника",
-      "momentum": 31,
-      "category": "emerging",
-      "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
-      "levels": [
-        4,
-        5,
-        6
-      ],
-      "is_new": false,
-      "signal_count": 0,
-      "signal_urls": [],
-      "quiet_days": 1,
-      "carried": true
-    },
-    {
-      "id": "open-weight-models",
-      "name": "Open-weight модели",
       "momentum": 31,
       "category": "emerging",
       "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
@@ -1606,23 +2078,6 @@
       "carried": true
     },
     {
-      "id": "classic-saas",
-      "name": "Классический SaaS под давлением AI",
-      "momentum": 22,
-      "category": "emerging",
-      "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 28.",
-      "levels": [
-        5,
-        9,
-        3
-      ],
-      "is_new": false,
-      "signal_count": 0,
-      "signal_urls": [],
-      "quiet_days": 2,
-      "carried": true
-    },
-    {
       "id": "ai-cloud-rental",
       "name": "AI-облака и аренда вычислений",
       "momentum": 18,
@@ -1658,12 +2113,12 @@
     }
   ],
   "metrics": {
-    "total_events": 23,
+    "total_events": 35,
     "structural_shifts_count": 3,
-    "radar_signals_count": 6,
+    "radar_signals_count": 7,
     "cross_level_links_count": 4,
-    "trends_count": 18,
-    "total_sources": 26
+    "trends_count": 19,
+    "total_sources": 35
   },
   "quality_notes": [
     {
@@ -1674,10 +2129,10 @@
       "exact_duplicate_groups": 0,
       "excluded_events": 2,
       "affected_levels": [
-        1,
-        8
+        3,
+        6
       ]
     }
   ],
-  "content_version": "report_1445e175a1eaa313d666"
+  "content_version": "report_c2346088a0b366444ea1"
 }
