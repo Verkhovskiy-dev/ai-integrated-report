@@ -45,6 +45,52 @@ export function buildFacebookShareUrl(url: string) {
   return `https://www.facebook.com/sharer/sharer.php?${params.toString()}`;
 }
 
+// Direct popups pass the destination URL to window.open, so dropping the
+// opener reference at creation time is safe.
+export const SHARE_POPUP_FEATURES = "noopener,noreferrer,width=720,height=640";
+
+// A blank handoff has to keep a Window reference until the preflight settles.
+// Chrome returns null when these features include noopener or noreferrer.
+export const FACEBOOK_SHARE_HANDOFF_FEATURES = "width=720,height=640";
+
+export interface FacebookSharePopup {
+  close: () => void;
+  location: { replace: (url: string) => void };
+  opener: unknown;
+}
+
+export type ShareWindowOpener = (
+  url: string,
+  target: string,
+  features: string,
+) => FacebookSharePopup | null;
+
+export type FacebookSharePopupResult = "navigated" | "not-ready";
+
+// Popup blockers drop window.open that runs after await. Open a blank popup
+// inside the click, then point it at the sharer once the news card is ready.
+export async function openFacebookSharePopup(
+  pageUrl: string,
+  openWindow: ShareWindowOpener,
+  fetcher: typeof fetch = fetch,
+): Promise<FacebookSharePopupResult> {
+  const popup = openWindow("", "_blank", FACEBOOK_SHARE_HANDOFF_FEATURES);
+  if (!popup) {
+    if (!await isNewsSharePageReady(pageUrl, fetcher)) return "not-ready";
+    openWindow(buildFacebookShareUrl(pageUrl), "_blank", SHARE_POPUP_FEATURES);
+    return "navigated";
+  }
+
+  popup.opener = null;
+  const ready = await isNewsSharePageReady(pageUrl, fetcher).catch(() => false);
+  if (!ready) {
+    popup.close();
+    return "not-ready";
+  }
+  popup.location.replace(buildFacebookShareUrl(pageUrl));
+  return "navigated";
+}
+
 export async function isNewsSharePageReady(url: string, fetcher: typeof fetch = fetch) {
   const parsed = new URL(url);
   if (!parsed.pathname.startsWith("/share/v3/news/")) return true;
