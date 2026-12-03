@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
 import { toast } from "sonner";
-import { buildFacebookShareUrl, buildShareUrl, buildTelegramShareUrl, isNewsSharePageReady, shouldUseNativeFacebookShare } from "@/lib/share";
+import { buildFacebookShareUrl, buildShareUrl, buildTelegramShareUrl, isNewsSharePageReady, openFacebookSharePopup, SHARE_POPUP_FEATURES, shouldUseNativeFacebookShare } from "@/lib/share";
 
 type ShareTarget = "telegram" | "facebook" | "instagram" | "copy";
 
@@ -72,28 +72,43 @@ export function ShareButton({ id, title, text, compact = false, className }: Sha
     }
   };
 
+  const showFacebookNotReady = () => {
+    window.umami?.track("dashboard_block_share_not_ready", { block: id, target: "facebook" });
+    toast.info(isEn
+      ? "The Facebook card is still being prepared. Please try again in a minute."
+      : "Карточка для Facebook ещё готовится. Попробуйте снова через минуту.");
+  };
+
   const openShare = async (target: "telegram" | "facebook") => {
     const url = shareUrl();
-    if (target === "facebook" && !await isNewsSharePageReady(url)) {
-      window.umami?.track("dashboard_block_share_not_ready", { block: id, target });
-      toast.info(isEn
-        ? "The Facebook card is still being prepared. Please try again in a minute."
-        : "Карточка для Facebook ещё готовится. Попробуйте снова через минуту.");
-      return;
-    }
 
     // facebook.com/sharer is unreliable when Safari hands it off to the iOS app.
     // The native share sheet preserves the exact per-news URL and lets iOS pass it
     // directly to the installed Facebook app.
     if (target === "facebook"
-      && shouldUseNativeFacebookShare(navigator.userAgent, navigator.platform, navigator.maxTouchPoints)
-      && await shareNatively(target)) return;
+      && shouldUseNativeFacebookShare(navigator.userAgent, navigator.platform, navigator.maxTouchPoints)) {
+      if (!await isNewsSharePageReady(url)) {
+        showFacebookNotReady();
+        return;
+      }
+      if (await shareNatively(target)) return;
+      track(target);
+      window.open(buildFacebookShareUrl(url), "_blank", SHARE_POPUP_FEATURES);
+      return;
+    }
 
-    const outboundUrl = target === "telegram"
-      ? buildTelegramShareUrl(url, shareText)
-      : buildFacebookShareUrl(url);
+    if (target === "facebook") {
+      const outcome = await openFacebookSharePopup(url, (popupUrl, popupTarget, features) => window.open(popupUrl, popupTarget, features));
+      if (outcome === "not-ready") {
+        showFacebookNotReady();
+        return;
+      }
+      track(target);
+      return;
+    }
+
     track(target);
-    window.open(outboundUrl, "_blank", "noopener,noreferrer,width=720,height=640");
+    window.open(buildTelegramShareUrl(url, shareText), "_blank", SHARE_POPUP_FEATURES);
   };
 
   const shareToInstagram = async () => {
