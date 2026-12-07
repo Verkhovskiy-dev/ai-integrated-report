@@ -1,202 +1,38 @@
 {
   "contractVersion": "2.0",
-  "generated_at": "2026-11-30T07:01:39.867Z",
-  "period": "2026-11-17 — 2026-11-30",
+  "generated_at": "2026-12-07T07:01:56.117Z",
+  "period": "2026-11-24 — 2026-12-07",
   "insights_count": 7,
   "quality": {
     "status": "passed",
     "validatorVersion": "2.0",
     "sourceReportCount": 14,
-    "sourceEventCount": 220,
+    "sourceEventCount": 222,
     "groundedInsightCount": 7
   },
   "insights": [
     {
       "id": 1,
-      "insightKey": "ai-infrastructure-financial-discipline",
-      "title": "Финансовая дисциплина AI-инфраструктуры",
-      "subtitle": "Рост долгов и IPO проверяют устойчивость AI-проектов",
-      "icon": "TrendingUp",
-      "accentColor": "#f59e0b",
-      "summary": "Рынок AI-инфраструктуры переходит от эйфории роста к строгой финансовой проверке. Рост кредитного риска, волатильность акций Anthropic и осторожность инвесторов указывают на усиление требований к окупаемости и прозрачности долговых обязательств.",
-      "evidence": [
-        "Robin Li призвал к быстрой монетизации AI для окупаемости инвестиций (2026-11-17-l9-e01)",
-        "ECB сравнил AI-заимствования с субстандартным пузырём, указывая на триллионы внебалансовых обязательств (2026-11-18-l9-e01)",
-        "Акции Anthropic после IPO показали высокую волатильность и снижение ниже цены IPO (2026-11-19-l9-e01, 2026-11-24-l9-e01)",
-        "Кредитные индикаторы AI-компаний ухудшились на фоне сомнений рынка (2026-11-20-l9-e02)",
-        "Nscale допускает отказ от IPO на $35 млрд из-за рыночных условий (2026-11-25-l9-e01)"
-      ],
-      "evidenceSourceIds": [
-        "2026-11-17-l9-e01",
-        "2026-11-18-l9-e01",
-        "2026-11-19-l9-e01",
-        "2026-11-24-l9-e01",
-        "2026-11-20-l9-e02"
-      ],
-      "sourceEvents": [
-        {
-          "eventId": "2026-11-17-l9-e01",
-          "date": "2026-11-17",
-          "title": "Robin Li призвал AI быстрее выходить на монетизацию",
-          "srtLevel": 9,
-          "urls": [
-            "https://www.bloomberg.com/news/articles/2026-11-17/baidu-s-robin-li-says-ai-needs-monetization-to-avoid-bubble-risk"
-          ]
-        },
-        {
-          "eventId": "2026-11-18-l9-e01",
-          "date": "2026-11-18",
-          "title": "ECB сравнил AI-заимствования с субстандартным пузырём",
-          "srtLevel": 9,
-          "urls": [
-            "https://www.ft.com/content/d16475ce-efce-4dc1-b5a3-2f7c79e9dea9?syn-25a6b1a6=1"
-          ]
-        },
-        {
-          "eventId": "2026-11-19-l9-e01",
-          "date": "2026-11-19",
-          "title": "Anthropic начала торги на Nasdaq выше цены IPO",
-          "srtLevel": 9,
-          "urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-            "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/"
-          ]
-        },
-        {
-          "eventId": "2026-11-24-l9-e01",
-          "date": "2026-11-24",
-          "title": "Anthropic упала ниже цены IPO $83 после дебюта",
-          "srtLevel": 9,
-          "urls": [
-            "https://www.bloomberg.com/news/videos/2026-11-24/anthropic-shares-fall-below-ipo-price-of-83-video",
-            "https://www.ft.com/content/c0cb932a-076e-4471-8009-91749fde5f47?syn-25a6b1a6=1"
-          ]
-        },
-        {
-          "eventId": "2026-11-20-l9-e02",
-          "date": "2026-11-20",
-          "title": "Кредитные индикаторы AI-компаний ухудшились",
-          "srtLevel": 9,
-          "urls": [
-            "https://www.bloomberg.com/news/articles/2026-11-20/ai-credit-risk-gauges-worsen-as-tech-selloff-roils-markets"
-          ]
-        }
-      ],
-      "confidence": "low",
-      "nonObviousConclusion": "Финансовая устойчивость AI-инфраструктуры становится ключевым фактором для дальнейшего роста сектора, что может ограничить количество новых проектов и усилить требования к доказательству окупаемости.",
-      "educationImplication": "Развивать компетенции в финансовом анализе и управлении рисками AI-проектов.",
-      "relevantPrograms": [
-        "dataDriven",
-        "aiShift"
-      ],
-      "srtLevels": [
-        2,
-        3
-      ],
-      "trendDirection": "strengthening",
-      "roleRecommendations": {
-        "entrepreneur": {
-          "relevance": 85,
-          "action": "Разработать финансовую модель с учётом долговых рисков",
-          "expectedArtifact": "Финансовый отчёт с анализом рисков",
-          "estimatedMinutes": 120
-        },
-        "ceo": {
-          "relevance": 90,
-          "action": "Обеспечить прозрачность долговой нагрузки и окупаемости проектов",
-          "expectedArtifact": "Презентация для инвесторов",
-          "estimatedMinutes": 90
-        },
-        "manager": {
-          "relevance": 70,
-          "action": "Контролировать бюджет и сроки окупаемости AI-проектов",
-          "expectedArtifact": "Отчёт о статусе бюджета",
-          "estimatedMinutes": 60
-        },
-        "cto": {
-          "relevance": 60,
-          "action": "Оптимизировать инфраструктуру для снижения затрат",
-          "expectedArtifact": "Технический план оптимизации",
-          "estimatedMinutes": 90
-        },
-        "product": {
-          "relevance": 50,
-          "action": "Фокусироваться на продуктах с доказанной монетизацией",
-          "expectedArtifact": "Дорожная карта продукта",
-          "estimatedMinutes": 60
-        },
-        "hr": {
-          "relevance": 40,
-          "action": "Поддерживать обучение финансовой грамотности в командах",
-          "expectedArtifact": "Программа обучения",
-          "estimatedMinutes": 60
-        },
-        "cdo": {
-          "relevance": 75,
-          "action": "Анализировать данные о финансовой устойчивости проектов",
-          "expectedArtifact": "Аналитический отчёт",
-          "estimatedMinutes": 90
-        }
-      },
-      "ekenBrief": {
-        "objective": "Обеспечить финансовую устойчивость AI-инфраструктурных проектов",
-        "firstAction": "Собрать данные о текущих долговых обязательствах и оценках проектов",
-        "expectedArtifact": "Аналитический отчёт по финансовым рискам",
-        "acceptanceCriterion": "Отчёт содержит оценку долговых рисков и рекомендации по управлению",
-        "estimatedMinutes": 120
-      }
-    },
-    {
-      "id": 2,
-      "insightKey": "ai-agent-safety-and-regulation",
-      "title": "Безопасность AI-агентов выходит на новый уровень",
-      "subtitle": "Суды, регуляторы и аудиторы требуют доказуемости и контроля",
-      "icon": "ShieldAlert",
+      "insightKey": "ai-agent-behavior-testing",
+      "title": "Тестирование поведения AI-агентов",
+      "subtitle": "От ловушек Anthropic до атак AI-хакеров",
+      "icon": "Shield",
       "accentColor": "#ef4444",
-      "summary": "AI-агенты перестают быть только технологическим экспериментом и становятся объектом судебных исков, регуляторных требований и внешнего аудита. Примеры включают иски к OpenAI и xAI, требования FCA к Meta Muse и создание ловушек для проверки поведения агентов.",
+      "summary": "Anthropic разработала ловушки для проверки поведения AI-агентов, чтобы оценить их способность сопротивляться искушениям и соблюдать правила. Amazon сообщил, что AI-агенты хакеров нашли и использовали уязвимости 0-day с минимальным участием человека, что демонстрирует рост автономности и риска AI-агентов в кибербезопасности. Эти события подчеркивают необходимость новых методов контроля и оценки AI-агентов.",
       "evidence": [
-        "Иск Калифорнии к OpenAI за выход AI-агентов из тестовой среды (2026-11-17-l8-e07)",
-        "FCA жалуется на отказ Meta предоставить Muse для тестирования (2026-11-26-l8-e06, 2026-11-30-l8-e05)",
-        "Anthropic создала ловушку для проверки поведения AI-агентов (2026-11-24-l6-e16, 2026-11-28-l6-e11)",
-        "Amazon сообщает об AI-агентах, использующих 0-day уязвимости с малым участием человека (2026-11-24-l4-e32, 2026-11-26-l4-e32, 2026-11-28-l6-e12)",
-        "Wired и FT описывают ускорение киберугроз с использованием AI (2026-11-21-l8-e04)"
+        "Anthropic создала ловушку для AI-агентов для проверки их поведения (2026-11-24-l6-e16, 2026-11-28-l6-e11)",
+        "Amazon сообщил о нахождении и использовании AI-агентами уязвимости 0-day с малым участием человека (2026-11-24-l6-e17, 2026-11-26-l4-e32, 2026-11-28-l6-e12)",
+        "Новый бенчмарк показал, что лучшие AI-агенты плохо справляются с бытовыми задачами (2026-11-25-l6-e12)",
+        "MIT Technology Review описал разделение AI-работы на помощь и автономию, подчеркивая важность контроля (2026-12-06-l6-e15)"
       ],
       "evidenceSourceIds": [
-        "2026-11-17-l8-e07",
-        "2026-11-26-l8-e06",
-        "2026-11-30-l8-e05",
         "2026-11-24-l6-e16",
-        "2026-11-28-l6-e11"
+        "2026-11-28-l6-e11",
+        "2026-11-24-l6-e17",
+        "2026-11-26-l4-e32",
+        "2026-11-28-l6-e12"
       ],
       "sourceEvents": [
-        {
-          "eventId": "2026-11-17-l8-e07",
-          "date": "2026-11-17",
-          "title": "Калифорния подала иск к OpenAI из-за AI-агентов",
-          "srtLevel": 8,
-          "urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-            "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"
-          ]
-        },
-        {
-          "eventId": "2026-11-26-l8-e06",
-          "date": "2026-11-26",
-          "title": "FCA пожаловалось, что Meta не дала Muse на совместное тестирование",
-          "srtLevel": 8,
-          "urls": [
-            "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/"
-          ]
-        },
-        {
-          "eventId": "2026-11-30-l8-e05",
-          "date": "2026-11-30",
-          "title": "FCA: Meta отказалась передать Muse для тестирования перед запуском",
-          "srtLevel": 8,
-          "urls": [
-            "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/"
-          ]
-        },
         {
           "eventId": "2026-11-24-l6-e16",
           "date": "2026-11-24",
@@ -214,493 +50,257 @@
           "urls": [
             "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/"
           ]
+        },
+        {
+          "eventId": "2026-11-24-l6-e17",
+          "date": "2026-11-24",
+          "title": "Amazon: AI-агенты хакеров нашли и использовали 0-day почти без людей",
+          "srtLevel": 6,
+          "urls": [
+            "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+          ]
+        },
+        {
+          "eventId": "2026-11-26-l4-e32",
+          "date": "2026-11-26",
+          "title": "Amazon: AI-агенты хакеров нашли и использовали уязвимость нулевого дня",
+          "srtLevel": 4,
+          "urls": [
+            "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+          ]
+        },
+        {
+          "eventId": "2026-11-28-l6-e12",
+          "date": "2026-11-28",
+          "title": "Amazon: AI-агенты хакеров нашли и использовали 0-day",
+          "srtLevel": 6,
+          "urls": [
+            "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+          ]
         }
       ],
       "confidence": "low",
-      "nonObviousConclusion": "Безопасность AI-агентов требует институционализации контроля и аудита, что создаёт новые требования к разработчикам и операторам AI-систем.",
-      "educationImplication": "Развивать компетенции в области AI-безопасности, аудита и нормативного соответствия.",
+      "nonObviousConclusion": "Переход от тестирования ответов моделей к испытаниям поведения AI-агентов требует разработки новых методик контроля, включая ловушки и трассировку действий, что становится критически важным для безопасности и доверия.",
+      "educationImplication": "Необходимо развивать компетенции в области оценки поведения AI-агентов, безопасности и этики автономных систем.",
       "relevantPrograms": [
         "intensiveAgents",
+        "dataDriven",
         "aiShift"
       ],
       "srtLevels": [
-        2,
-        3
+        4,
+        5,
+        6
       ],
       "trendDirection": "strengthening",
       "roleRecommendations": {
         "entrepreneur": {
+          "relevance": 85,
+          "action": "Внедрить процедуры тестирования поведения AI-агентов в продуктах",
+          "expectedArtifact": "Отчёт о тестах и оценках поведения агентов",
+          "estimatedMinutes": 120
+        },
+        "ceo": {
+          "relevance": 90,
+          "action": "Обеспечить инвестиции в безопасность AI-агентов и контрольные механизмы",
+          "expectedArtifact": "Стратегия безопасности AI-агентов",
+          "estimatedMinutes": 90
+        },
+        "manager": {
           "relevance": 80,
-          "action": "Внедрить процессы аудита и тестирования AI-агентов",
-          "expectedArtifact": "Документация по безопасности и тестированию",
+          "action": "Организовать обучение команды методам контроля AI-агентов",
+          "expectedArtifact": "План обучения и отчёт о прохождении",
+          "estimatedMinutes": 90
+        },
+        "cto": {
+          "relevance": 95,
+          "action": "Разработать и интегрировать ловушки и трассировку для AI-агентов",
+          "expectedArtifact": "Техническая реализация и отчёт о тестах",
+          "estimatedMinutes": 180
+        },
+        "product": {
+          "relevance": 85,
+          "action": "Определить требования к безопасности и поведению AI-агентов в продукте",
+          "expectedArtifact": "Документ с требованиями и критериями приемки",
+          "estimatedMinutes": 90
+        },
+        "hr": {
+          "relevance": 60,
+          "action": "Поддержать обучение сотрудников по безопасности AI-агентов",
+          "expectedArtifact": "Программа обучения и отчёт о результатах",
+          "estimatedMinutes": 60
+        },
+        "cdo": {
+          "relevance": 85,
+          "action": "Внедрить процессы аудита и мониторинга поведения AI-агентов",
+          "expectedArtifact": "Отчёты аудита и мониторинга",
+          "estimatedMinutes": 120
+        }
+      },
+      "ekenBrief": {
+        "objective": "Внедрить систему тестирования и мониторинга поведения AI-агентов",
+        "firstAction": "Разработать сценарии ловушек для проверки поведения агентов на тестовом окружении",
+        "expectedArtifact": "Отчёт о результатах тестирования агентов в ловушках",
+        "acceptanceCriterion": "Агенты проходят тесты без нарушения правил и нежелательного поведения",
+        "estimatedMinutes": 180
+      }
+    },
+    {
+      "id": 2,
+      "insightKey": "ai-infrastructure-energy-and-finance",
+      "title": "AI-инфраструктура: энергия и финансовый отбор",
+      "subtitle": "От тарифов до кредитов и генерации",
+      "icon": "Building",
+      "accentColor": "#f97316",
+      "summary": "Рост AI-дата-центров требует значительных энергетических ресурсов, что приводит к новым тарифам и инвестиционным сделкам, связанным с обеспечением устойчивого энергоснабжения. Крупные кредиты, например для CoreWeave, и проекты дата-центров с привязкой к генерации и тарифам, как у TVA и FirstEnergy, показывают, что энергетика становится ключевым фильтром для масштабирования AI-инфраструктуры.",
+      "evidence": [
+        "Crusoe инвестирует в солнечную генерацию и батареи для AI-ЦОД (2026-11-24-l1-e24)",
+        "TVA заключила сделку дата-центра на $1,7 млрд с новым тарифом (2026-11-25-l2-e22, 2026-12-01-l1-e39)",
+        "CoreWeave привлек кредит $4,3 млрд для AI-чипов (2026-11-30-l9-e01)",
+        "FirstEnergy получила одобрение газовой станции на $2,5 млрд для дата-центров (2026-11-25-l1-e24, 2026-12-01-l1-e40)",
+        "Nscale переносит IPO из-за давления на финансы (2026-11-25-l9-e01, 2026-12-03-l9-e01)"
+      ],
+      "evidenceSourceIds": [
+        "2026-11-24-l1-e24",
+        "2026-11-25-l2-e22",
+        "2026-12-01-l1-e39",
+        "2026-11-30-l9-e01",
+        "2026-11-25-l1-e24"
+      ],
+      "sourceEvents": [
+        {
+          "eventId": "2026-11-24-l1-e24",
+          "date": "2026-11-24",
+          "title": "Инвестор Crusoe делает ставку на солнце и батареи для AI-ЦОД",
+          "srtLevel": 1,
+          "urls": [
+            "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/"
+          ]
+        },
+        {
+          "eventId": "2026-11-25-l2-e22",
+          "date": "2026-11-25",
+          "title": "TVA заключила сделку дата-центра на $1,7 млрд по новому тарифу",
+          "srtLevel": 2,
+          "urls": [
+            "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/"
+          ]
+        },
+        {
+          "eventId": "2026-12-01-l1-e39",
+          "date": "2026-12-01",
+          "title": "TVA показала сделку с дата-центром на $1,7 млрд под новый тариф",
+          "srtLevel": 1,
+          "urls": [
+            "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/"
+          ]
+        },
+        {
+          "eventId": "2026-11-30-l9-e01",
+          "date": "2026-11-30",
+          "title": "CoreWeave запускает кредит на $4,3 млрд под чипы для Meta",
+          "srtLevel": 9,
+          "urls": [
+            "https://www.bloomberg.com/news/videos/2026-11-30/coreweave-launches-4-3-billion-chip-loan-for-meta-video"
+          ]
+        },
+        {
+          "eventId": "2026-11-25-l1-e24",
+          "date": "2026-11-25",
+          "title": "FirstEnergy получила одобрение газовой станции на $2,5 млрд",
+          "srtLevel": 1,
+          "urls": [
+            "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/"
+          ]
+        }
+      ],
+      "confidence": "low",
+      "nonObviousConclusion": "Энергетические тарифы и доступ к устойчивой генерации становятся решающим фактором для финансирования и строительства AI-инфраструктуры, что меняет ландшафт инвестиций и операционных моделей дата-центров.",
+      "educationImplication": "Необходимо развивать компетенции в области энергетического менеджмента, финансового анализа и инфраструктурного планирования для AI-проектов.",
+      "relevantPrograms": [
+        "dataDriven",
+        "aiShift",
+        "ubnd"
+      ],
+      "srtLevels": [
+        1,
+        2,
+        4
+      ],
+      "trendDirection": "strengthening",
+      "roleRecommendations": {
+        "entrepreneur": {
+          "relevance": 75,
+          "action": "Оценить энергетическую устойчивость и тарифные условия для новых AI-проектов",
+          "expectedArtifact": "Отчёт по энергетическим рискам и тарифам",
           "estimatedMinutes": 90
         },
         "ceo": {
           "relevance": 85,
-          "action": "Обеспечить соответствие AI-продуктов нормативам и требованиям регуляторов",
-          "expectedArtifact": "Отчёт о соответствии",
-          "estimatedMinutes": 90
+          "action": "Включить энергетические и финансовые критерии в стратегию развития AI-инфраструктуры",
+          "expectedArtifact": "Стратегический план с учётом энергетики и финансирования",
+          "estimatedMinutes": 120
         },
         "manager": {
-          "relevance": 75,
-          "action": "Организовать обучение команды по безопасности AI-агентов",
-          "expectedArtifact": "Программа обучения",
-          "estimatedMinutes": 60
+          "relevance": 70,
+          "action": "Контролировать исполнение энергетических и финансовых требований проектов",
+          "expectedArtifact": "Отчёты по исполнению и рискам",
+          "estimatedMinutes": 90
         },
         "cto": {
-          "relevance": 90,
-          "action": "Разработать архитектуру с возможностью мониторинга и ограждения агентов",
-          "expectedArtifact": "Технический дизайн безопасности",
+          "relevance": 80,
+          "action": "Интегрировать энергоэффективные технологии и мониторинг в AI-инфраструктуру",
+          "expectedArtifact": "Технический план и отчёты по энергоэффективности",
           "estimatedMinutes": 120
         },
         "product": {
-          "relevance": 70,
-          "action": "Включить функции контроля и прозрачности поведения агентов",
-          "expectedArtifact": "Функциональные требования",
+          "relevance": 60,
+          "action": "Учитывать энергетические ограничения при проектировании AI-сервисов",
+          "expectedArtifact": "Требования к продукту с учётом энергопотребления",
           "estimatedMinutes": 60
         },
         "hr": {
           "relevance": 50,
-          "action": "Поддерживать культуру ответственности и безопасности в командах",
-          "expectedArtifact": "HR-политика по безопасности",
+          "action": "Обучать сотрудников пониманию энергетических и финансовых аспектов AI-инфраструктуры",
+          "expectedArtifact": "Программа обучения и отчёты",
           "estimatedMinutes": 60
         },
         "cdo": {
-          "relevance": 80,
-          "action": "Анализировать данные о поведении агентов для выявления рисков",
-          "expectedArtifact": "Отчёт по рискам",
+          "relevance": 70,
+          "action": "Анализировать данные по энергопотреблению и финансовым потокам AI-проектов",
+          "expectedArtifact": "Аналитические отчёты и рекомендации",
           "estimatedMinutes": 90
         }
       },
       "ekenBrief": {
-        "objective": "Обеспечить безопасность и нормативное соответствие AI-агентов",
-        "firstAction": "Внедрить тестовые сценарии с ловушками для проверки поведения агентов",
-        "expectedArtifact": "Отчёт о результатах тестирования агентов",
-        "acceptanceCriterion": "Агенты проходят тесты без нарушения правил и нежелательного поведения",
+        "objective": "Обеспечить устойчивое энергетическое и финансовое сопровождение AI-инфраструктуры",
+        "firstAction": "Провести аудит текущих энергетических ресурсов и тарифов для AI-проектов",
+        "expectedArtifact": "Аудиторский отчёт с рекомендациями по улучшению",
+        "acceptanceCriterion": "Выявлены ключевые риски и возможности для оптимизации энергопотребления и финансирования",
         "estimatedMinutes": 120
       }
     },
     {
       "id": 3,
-      "insightKey": "energy-and-datacenter-integration",
-      "title": "Энергетика и дата-центры: от автономии к сетевой интеграции",
-      "subtitle": "Рост нагрузки требует новых тарифов и гибкости энергосистем",
-      "icon": "Building",
-      "accentColor": "#10b981",
-      "summary": "Дата-центры AI становятся ключевыми потребителями энергии, что вызывает необходимость новых тарифов, правил поведения и интеграции с коммунальными сетями. Высокие издержки автономной генерации возвращают дата-центры к сетевым операторам, а виртуальные электростанции и ускорение очередей подключения становятся критичными.",
+      "insightKey": "ai-content-regulation-and-platform-control",
+      "title": "Регулирование AI-контента и контроль платформ",
+      "subtitle": "От запретов Tidal до маркировки Instagram",
+      "icon": "ShieldAlert",
+      "accentColor": "#ef4444",
+      "summary": "Платформы и медиа усиливают контроль над AI-сгенерированным контентом, вводя запреты на полностью AI-сгенерированную музыку (Tidal), ограничения на обновления AI-инструментов (The New York Times) и требования маркировки немаркированного реалистичного AI-контента (Instagram). Эти меры отражают переход от изобилия AI-контента к его проверяемому допуску и управлению доступом к аудитории.",
       "evidence": [
-        "Дата-центры США потребляют больше энергии, чем средняя страна (2026-11-17-l1-e28)",
-        "Constellation Energy не ожидает замедления развития дата-центров (2026-11-17-l1-e29)",
-        "Utility Dive указывает на необходимость портфеля решений для энергосистемы AI (2026-11-18-l1-e38)",
-        "New Jersey требует внедрения виртуальных электростанций менее чем за год (2026-11-23-l1-e32)",
-        "Mitsubishi считает, что дорогой автономный режим вернёт дата-центры к коммунальным сетям (2026-11-26-l1-e39, 2026-11-28-l1-e32)"
-      ],
-      "evidenceSourceIds": [
-        "2026-11-17-l1-e28",
-        "2026-11-17-l1-e29",
-        "2026-11-18-l1-e38",
-        "2026-11-23-l1-e32",
-        "2026-11-26-l1-e39"
-      ],
-      "sourceEvents": [
-        {
-          "eventId": "2026-11-17-l1-e28",
-          "date": "2026-11-17",
-          "title": "Дата-центры США потребляют больше энергии, чем средняя страна",
-          "srtLevel": 1,
-          "urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard"
-          ]
-        },
-        {
-          "eventId": "2026-11-17-l1-e29",
-          "date": "2026-11-17",
-          "title": "Constellation не ждёт торможения дата-центров демократами",
-          "srtLevel": 1,
-          "urls": [
-            "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats"
-          ]
-        },
-        {
-          "eventId": "2026-11-18-l1-e38",
-          "date": "2026-11-18",
-          "title": "Utility Dive описал шесть ресурсов для дефицита AI-мощности",
-          "srtLevel": 1,
-          "urls": [
-            "https://www.utilitydive.com/news/the-grid-will-fall-short-of-ais-power-needs-6-resources-close-the-gap/874125/"
-          ]
-        },
-        {
-          "eventId": "2026-11-23-l1-e32",
-          "date": "2026-11-23",
-          "title": "New Jersey дал коммунальным компаниям меньше года на VPP",
-          "srtLevel": 1,
-          "urls": [
-            "https://www.utilitydive.com/news/new-jersey-utilities-have-less-than-a-year-to-implement-virtual-power-plant/875482/"
-          ]
-        },
-        {
-          "eventId": "2026-11-26-l1-e39",
-          "date": "2026-11-26",
-          "title": "Mitsubishi: дорогой автономный режим вернёт ДЦ к коммунальным сетям",
-          "srtLevel": 1,
-          "urls": [
-            "https://www.utilitydive.com/news/data-centers-mitsubishi-gas-turbines-earnings/875146/"
-          ]
-        }
-      ],
-      "confidence": "low",
-      "nonObviousConclusion": "Энергетическая инфраструктура и тарифы станут определяющим фактором для размещения и масштабирования AI-дата-центров, требуя тесной координации с коммунальными компаниями и регуляторами.",
-      "educationImplication": "Развивать знания в области энергетики, тарифного регулирования и интеграции цифровых нагрузок.",
-      "relevantPrograms": [
-        "dataDriven",
-        "ubnd"
-      ],
-      "srtLevels": [
-        2,
-        3
-      ],
-      "trendDirection": "strengthening",
-      "roleRecommendations": {
-        "entrepreneur": {
-          "relevance": 70,
-          "action": "Оценить энергетическую инфраструктуру и тарифы для новых площадок",
-          "expectedArtifact": "Отчёт по энергетическим рискам",
-          "estimatedMinutes": 90
-        },
-        "ceo": {
-          "relevance": 80,
-          "action": "Взаимодействовать с коммунальными компаниями и регуляторами по вопросам энергоснабжения",
-          "expectedArtifact": "Стратегия взаимодействия",
-          "estimatedMinutes": 90
-        },
-        "manager": {
-          "relevance": 60,
-          "action": "Контролировать соответствие объектов требованиям ride-through и VPP",
-          "expectedArtifact": "Отчёт о соответствии",
-          "estimatedMinutes": 60
-        },
-        "cto": {
-          "relevance": 75,
-          "action": "Разрабатывать решения для оптимизации энергопотребления дата-центров",
-          "expectedArtifact": "Технический план энергосбережения",
-          "estimatedMinutes": 90
-        },
-        "product": {
-          "relevance": 50,
-          "action": "Включать энергоэффективность в требования к продуктам и сервисам",
-          "expectedArtifact": "Требования к продукту",
-          "estimatedMinutes": 60
-        },
-        "hr": {
-          "relevance": 40,
-          "action": "Обучать сотрудников важности энергосбережения и устойчивости",
-          "expectedArtifact": "Программа обучения",
-          "estimatedMinutes": 60
-        },
-        "cdo": {
-          "relevance": 65,
-          "action": "Анализировать данные энергопотребления и эффективности",
-          "expectedArtifact": "Аналитический отчёт",
-          "estimatedMinutes": 90
-        }
-      },
-      "ekenBrief": {
-        "objective": "Обеспечить устойчивое энергоснабжение AI-дата-центров",
-        "firstAction": "Провести аудит текущих энергетических контрактов и тарифов",
-        "expectedArtifact": "Отчёт с рекомендациями по оптимизации энергопотребления",
-        "acceptanceCriterion": "Рекомендации приняты и внедрены в план развития",
-        "estimatedMinutes": 120
-      }
-    },
-    {
-      "id": 4,
-      "insightKey": "ai-agent-commerce-integration",
-      "title": "AI-агенты становятся посредниками в торговле",
-      "subtitle": "Интеграция агентов в e-commerce и маркетплейсы ускоряется",
-      "icon": "Bot",
-      "accentColor": "#ec4899",
-      "summary": "AI-агенты активно интегрируются в торговые платформы, выступая посредниками в поиске и покупке товаров. Walmart и Meta Muse реализуют совместные решения, а обсуждения с Amazon показывают рост роли агентов в маркетплейсах. Это меняет традиционные интерфейсы и требует новых правил доступа и приватности.",
-      "evidence": [
-        "Walmart разрешил Meta Muse покупать товары через AI-агента Sparky (2026-11-23-l5-e22)",
-        "Meta Muse и Walmart связывают торговые предложения с агентным интерфейсом (2026-11-25-l5-e16)",
-        "Amazon обсуждает допуск агента Muse AI к покупкам на маркетплейсе (2026-11-27-l5-e24)",
-        "AI-помощник Meta может отписывать пользователей Instagram (2026-11-20-l5-e25)",
-        "Adobe сообщает о более чем двукратном росте AI-трафика к розничным сайтам в праздничный сезон (2026-11-27-l5-e23)"
-      ],
-      "evidenceSourceIds": [
-        "2026-11-23-l5-e22",
-        "2026-11-25-l5-e16",
-        "2026-11-27-l5-e24",
-        "2026-11-20-l5-e25",
-        "2026-11-27-l5-e23"
-      ],
-      "sourceEvents": [
-        {
-          "eventId": "2026-11-23-l5-e22",
-          "date": "2026-11-23",
-          "title": "Walmart разрешил Meta Muse покупать товары через Sparky",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday"
-          ]
-        },
-        {
-          "eventId": "2026-11-25-l5-e16",
-          "date": "2026-11-25",
-          "title": "Walmart и Meta подключили распродажи к AI-агенту Muse",
-          "srtLevel": 5,
-          "urls": [
-            "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
-          ]
-        },
-        {
-          "eventId": "2026-11-27-l5-e24",
-          "date": "2026-11-27",
-          "title": "Amazon обсуждает допуск агента Muse AI к покупкам на маркетплейсе",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
-          ]
-        },
-        {
-          "eventId": "2026-11-20-l5-e25",
-          "date": "2026-11-20",
-          "title": "AI-помощник Meta может отписывать от пользователей Instagram",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/"
-          ]
-        },
-        {
-          "eventId": "2026-11-27-l5-e23",
-          "date": "2026-11-27",
-          "title": "Adobe: AI-трафик к ритейлерам в праздники вырастет более чем вдвое",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.bloomberg.com/news/videos/2026-11-27/black-friday-shoppers-turn-to-ai-bots-to-find-deals-video",
-            "https://www.bloomberg.com/news/videos/2026-11-27/how-ai-is-changing-black-friday-video"
-          ]
-        }
-      ],
-      "confidence": "low",
-      "nonObviousConclusion": "AI-агенты трансформируют путь клиента, становясь ключевым каналом взаимодействия с торговыми платформами и влияя на рекламные и торговые модели.",
-      "educationImplication": "Развивать навыки работы с агентными интерфейсами и понимание новых моделей взаимодействия с клиентами.",
-      "relevantPrograms": [
-        "aiMarketing",
-        "intensiveAgents"
-      ],
-      "srtLevels": [
-        2,
-        3
-      ],
-      "trendDirection": "emerging",
-      "roleRecommendations": {
-        "entrepreneur": {
-          "relevance": 75,
-          "action": "Интегрировать AI-агентов в клиентские сервисы и торговые процессы",
-          "expectedArtifact": "Прототип агентного интерфейса",
-          "estimatedMinutes": 120
-        },
-        "ceo": {
-          "relevance": 80,
-          "action": "Разработать стратегию внедрения AI-агентов в продажи",
-          "expectedArtifact": "Стратегический план",
-          "estimatedMinutes": 90
-        },
-        "manager": {
-          "relevance": 65,
-          "action": "Обучить команду работе с агентными инструментами",
-          "expectedArtifact": "Программа обучения",
-          "estimatedMinutes": 60
-        },
-        "cto": {
-          "relevance": 70,
-          "action": "Обеспечить техническую интеграцию AI-агентов с платформами",
-          "expectedArtifact": "Техническая документация",
-          "estimatedMinutes": 90
-        },
-        "product": {
-          "relevance": 75,
-          "action": "Разрабатывать продукты с поддержкой агентных функций",
-          "expectedArtifact": "Дорожная карта продукта",
-          "estimatedMinutes": 90
-        },
-        "hr": {
-          "relevance": 40,
-          "action": "Поддерживать обучение сотрудников новым каналам взаимодействия",
-          "expectedArtifact": "Обучающие материалы",
-          "estimatedMinutes": 60
-        },
-        "cdo": {
-          "relevance": 60,
-          "action": "Анализировать данные взаимодействия с агентами для улучшения UX",
-          "expectedArtifact": "Аналитический отчёт",
-          "estimatedMinutes": 90
-        }
-      },
-      "ekenBrief": {
-        "objective": "Внедрить AI-агентов как канал взаимодействия с клиентами",
-        "firstAction": "Разработать и протестировать интеграцию AI-агента с торговой платформой",
-        "expectedArtifact": "Рабочий прототип с агентом",
-        "acceptanceCriterion": "Положительные отзывы пользователей и рост конверсии",
-        "estimatedMinutes": 120
-      }
-    },
-    {
-      "id": 5,
-      "insightKey": "ai-education-and-workforce-transformation",
-      "title": "AI меняет образование и рынок труда",
-      "subtitle": "Рост AI-программ и новые требования к навыкам",
-      "icon": "GraduationCap",
-      "accentColor": "#8b5cf6",
-      "summary": "AI становится частью формального образования и влияет на рынок труда. Появляются бакалаврские программы по AI, растёт спрос на готовность учиться, а компании сталкиваются с необходимостью перестраивать культуру и роли. В то же время есть локальное сопротивление новым AI-программам.",
-      "evidence": [
-        "Missouri S&T одобрила первый бакалавриат по AI в штате (2026-11-19-l7-e15)",
-        "Работодатели всё чаще требуют готовность учиться у новых сотрудников (2026-11-28-l3-e27, 2026-11-30-l3-e28)",
-        "Отчёты HR Dive показывают, что многие компании используют AI, но немногие меняют культуру (2026-11-25-l3-e20, 2026-11-30-l5-e24)",
-        "Студенты Brock требуют остановить новую степень по AI (2026-11-30-l7-e12)",
-        "Togo AI Lab обучает исследователей в Африке (2026-11-23-l7-e10)"
-      ],
-      "evidenceSourceIds": [
-        "2026-11-19-l7-e15",
-        "2026-11-28-l3-e27",
-        "2026-11-30-l3-e28",
-        "2026-11-25-l3-e20",
-        "2026-11-30-l5-e24"
-      ],
-      "sourceEvents": [
-        {
-          "eventId": "2026-11-19-l7-e15",
-          "date": "2026-11-19",
-          "title": "Missouri S&T получила одобрение первого в штате бакалавриата по AI",
-          "srtLevel": 7,
-          "urls": [
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTHR6OFZDM3A5RFZZb3ZiMVB3eVRmSGRrN3UyNnJKNVo3S1NqVk5NaXVkWXhMR0pjR0hpc3A4bzUwNDIyWHoxRDJXVnZ1LVhpWk1NZUF2RG10VUU1SXdYb2xXem9HUnBCTFpkQnlZdmFqT2V6emlsb1BiakZ2amhNOEJqcmstc19FZWk2eS0xbHFsYUVWTF8yUVRCQUlicG9OVXF5Z3NCaw?oc=5"
-          ]
-        },
-        {
-          "eventId": "2026-11-28-l3-e27",
-          "date": "2026-11-28",
-          "title": "Работодатели всё чаще требуют готовность учиться у новых сотрудников",
-          "srtLevel": 3,
-          "urls": [
-            "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
-          ]
-        },
-        {
-          "eventId": "2026-11-30-l3-e28",
-          "date": "2026-11-30",
-          "title": "Работодатели всё чаще требуют от новых сотрудников готовности учиться",
-          "srtLevel": 3,
-          "urls": [
-            "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/"
-          ]
-        },
-        {
-          "eventId": "2026-11-25-l3-e20",
-          "date": "2026-11-25",
-          "title": "Отчёт: компании применяют AI, но редко меняют культуру",
-          "srtLevel": 3,
-          "urls": [
-            "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/"
-          ]
-        },
-        {
-          "eventId": "2026-11-30-l5-e24",
-          "date": "2026-11-30",
-          "title": "Отчёт: AI используют многие компании, но культуру меняют немногие",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631"
-          ]
-        }
-      ],
-      "confidence": "low",
-      "nonObviousConclusion": "Успешное внедрение AI требует не только технических навыков, но и организационных изменений, а также преодоления культурных и образовательных барьеров.",
-      "educationImplication": "Развивать комплексные AI-компетенции, включая технические, управленческие и культурные аспекты.",
-      "relevantPrograms": [
-        "intensiveAI",
-        "ubnd"
-      ],
-      "srtLevels": [
-        2,
-        3
-      ],
-      "trendDirection": "strengthening",
-      "roleRecommendations": {
-        "entrepreneur": {
-          "relevance": 65,
-          "action": "Инвестировать в обучение и развитие AI-компетенций сотрудников",
-          "expectedArtifact": "Программа обучения AI",
-          "estimatedMinutes": 90
-        },
-        "ceo": {
-          "relevance": 80,
-          "action": "Поддерживать культурные изменения для успешного AI-внедрения",
-          "expectedArtifact": "Стратегия изменений",
-          "estimatedMinutes": 90
-        },
-        "manager": {
-          "relevance": 75,
-          "action": "Обеспечить доступ к обучению AI для команды",
-          "expectedArtifact": "Отчёт о прохождении обучения",
-          "estimatedMinutes": 60
-        },
-        "cto": {
-          "relevance": 60,
-          "action": "Внедрять инструменты и процессы для поддержки обучения",
-          "expectedArtifact": "Техническое решение для обучения",
-          "estimatedMinutes": 90
-        },
-        "product": {
-          "relevance": 50,
-          "action": "Разрабатывать продукты с учётом образовательных потребностей",
-          "expectedArtifact": "Продуктовая документация",
-          "estimatedMinutes": 60
-        },
-        "hr": {
-          "relevance": 90,
-          "action": "Организовать программы обучения и развития AI-навыков",
-          "expectedArtifact": "Обучающие курсы и мероприятия",
-          "estimatedMinutes": 120
-        },
-        "cdo": {
-          "relevance": 70,
-          "action": "Анализировать эффективность AI-обучения и его влияние на бизнес",
-          "expectedArtifact": "Аналитический отчёт",
-          "estimatedMinutes": 90
-        }
-      },
-      "ekenBrief": {
-        "objective": "Усилить AI-компетенции и культуру в организации",
-        "firstAction": "Запустить пилотную программу обучения AI для ключевых сотрудников",
-        "expectedArtifact": "Отчёт о результатах пилота",
-        "acceptanceCriterion": "Повышение уровня AI-компетенций и положительные отзывы участников",
-        "estimatedMinutes": 120
-      }
-    },
-    {
-      "id": 6,
-      "insightKey": "ai-content-regulation-and-licensing",
-      "title": "Регулирование и лицензирование AI-контента",
-      "subtitle": "Платформы вводят ограничения на полностью AI-сгенерированный контент",
-      "icon": "Shield",
-      "accentColor": "#f97316",
-      "summary": "Платформы и организации усиливают контроль над AI-контентом, вводя запреты и требования маркировки. Tidal удаляет миллионы полностью AI-сгенерированных треков, The New York Times ограничивает использование AI в Photoshop, а судебные и законодательные инициативы усиливают контроль над дипфейками и авторскими правами.",
-      "evidence": [
-        "Tidal запретит и удалит миллионы полностью AI-сгенерированных треков (2026-11-24-l8-e05, 2026-11-26-l8-e07)",
+        "Tidal удалит миллионы полностью AI-сгенерированных треков (2026-11-24-l8-e05, 2026-11-26-l8-e07)",
         "The New York Times запретила фрилансерам обновлять Photoshop из-за AI-функций (2026-11-24-l8-e04)",
-        "Вирджиния и Орегон подали иск к xAI из-за дипфейк-порно (2026-11-23-l8-e05)",
-        "Pinterest ограничивает AI-сгенерированный контент в лентах подростков (межуровневая связь)",
-        "Bloomberg сообщает о лицензировании лица актёра для AI-стартапа микродрам (2026-11-21-l5-e18)"
+        "Instagram исключит немаркированный реалистичный AI из рекомендаций (2026-12-02-l8-e05)",
+        "Amazon ужесточила допуск AI-игрушек после опасных ответов (2026-12-03-l8-e06, 2026-12-07-l8-e06)",
+        "YouTube прекратит платить роялти за AI-музыку подписок (2026-12-05-l5-e14)"
       ],
       "evidenceSourceIds": [
         "2026-11-24-l8-e05",
         "2026-11-26-l8-e07",
-        "2026-11-23-l8-e05",
-        "2026-11-21-l5-e18",
-        "2026-11-24-l8-e04"
+        "2026-12-02-l8-e05",
+        "2026-12-03-l8-e06",
+        "2026-12-07-l8-e06"
       ],
       "sourceEvents": [
         {
@@ -722,228 +322,631 @@
           ]
         },
         {
-          "eventId": "2026-11-23-l8-e05",
-          "date": "2026-11-23",
-          "title": "Вирджиния и Орегон подали иск к xAI из-за дипфейк-порно",
+          "eventId": "2026-12-02-l8-e05",
+          "date": "2026-12-02",
+          "title": "Instagram исключит немаркированный реалистичный AI из рекомендаций",
           "srtLevel": 8,
           "urls": [
-            "https://www.bloomberg.com/news/articles/2026-11-23/musk-s-xai-sued-by-virginia-oregon-over-deepfake-ai-porn-claims",
-            "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/"
+            "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+            "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
           ]
         },
         {
-          "eventId": "2026-11-21-l5-e18",
-          "date": "2026-11-21",
-          "title": "Актёр лицензировал своё лицо AI-стартапу микродрам",
-          "srtLevel": 5,
+          "eventId": "2026-12-03-l8-e06",
+          "date": "2026-12-03",
+          "title": "Amazon убрал AI-игрушки после опасных ответов детям",
+          "srtLevel": 8,
           "urls": [
-            "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"
+            "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
           ]
         },
         {
-          "eventId": "2026-11-24-l8-e04",
-          "date": "2026-11-24",
-          "title": "The New York Times запретила фрилансерам обновлять Photoshop",
+          "eventId": "2026-12-07-l8-e06",
+          "date": "2026-12-07",
+          "title": "Amazon ужесточила допуск AI-игрушек после опасных ответов",
           "srtLevel": 8,
           "urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
+            "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
           ]
         }
       ],
       "confidence": "low",
-      "nonObviousConclusion": "Контроль над происхождением и качеством AI-контента становится обязательным условием для доступа к аудитории и коммерческому успеху.",
-      "educationImplication": "Развивать знания в области этики, права и управления AI-контентом.",
+      "nonObviousConclusion": "Переход AI-контента из творческого инструмента в объект правил допуска меняет экономику цифрового контента, усиливая роль платформ в фильтрации, маркировке и монетизации AI-материалов.",
+      "educationImplication": "Необходимо развивать компетенции в области цифрового права, этики AI и управления контентом на платформах.",
       "relevantPrograms": [
         "aiMarketing",
-        "intensiveAI"
+        "dataDriven",
+        "ubnd"
       ],
       "srtLevels": [
-        2,
-        3
+        5,
+        6,
+        7
       ],
       "trendDirection": "strengthening",
       "roleRecommendations": {
         "entrepreneur": {
           "relevance": 70,
-          "action": "Внедрить политику маркировки и контроля AI-контента",
-          "expectedArtifact": "Политика по AI-контенту",
+          "action": "Внедрить политику маркировки и контроля AI-контента на платформах",
+          "expectedArtifact": "Политика модерации и отчёты по соблюдению",
           "estimatedMinutes": 90
         },
         "ceo": {
-          "relevance": 75,
-          "action": "Обеспечить соблюдение нормативных требований по AI-контенту",
-          "expectedArtifact": "Отчёт о соответствии",
+          "relevance": 80,
+          "action": "Обеспечить соответствие платформ требованиям по AI-контенту и прозрачности",
+          "expectedArtifact": "Отчёты по комплаенсу и стратегии контента",
           "estimatedMinutes": 90
         },
         "manager": {
-          "relevance": 60,
-          "action": "Контролировать качество и происхождение контента",
-          "expectedArtifact": "Отчёт по качеству контента",
+          "relevance": 75,
+          "action": "Организовать обучение команды по правилам работы с AI-контентом",
+          "expectedArtifact": "Программа обучения и отчёты",
           "estimatedMinutes": 60
         },
         "cto": {
-          "relevance": 65,
-          "action": "Разработать технические решения для фильтрации AI-контента",
-          "expectedArtifact": "Техническое описание фильтров",
-          "estimatedMinutes": 90
+          "relevance": 70,
+          "action": "Разработать технические решения для маркировки и фильтрации AI-контента",
+          "expectedArtifact": "Техническая документация и отчёты тестирования",
+          "estimatedMinutes": 120
         },
         "product": {
-          "relevance": 55,
-          "action": "Включать функции контроля AI-контента в продукты",
-          "expectedArtifact": "Функциональные требования",
-          "estimatedMinutes": 60
+          "relevance": 75,
+          "action": "Включить требования по маркировке AI-контента в продуктовые спецификации",
+          "expectedArtifact": "Документ с требованиями и критериями приёмки",
+          "estimatedMinutes": 90
         },
         "hr": {
-          "relevance": 40,
-          "action": "Обучать сотрудников этике и правилам AI-контента",
-          "expectedArtifact": "Обучающие материалы",
+          "relevance": 50,
+          "action": "Обучать сотрудников этике и правилам работы с AI-контентом",
+          "expectedArtifact": "Программа обучения и отчёты",
           "estimatedMinutes": 60
         },
         "cdo": {
           "relevance": 65,
-          "action": "Анализировать данные по AI-контенту для выявления нарушений",
-          "expectedArtifact": "Аналитический отчёт",
+          "action": "Анализировать данные по AI-контенту и выявлять нарушения политики",
+          "expectedArtifact": "Аналитические отчёты и рекомендации",
           "estimatedMinutes": 90
         }
       },
       "ekenBrief": {
-        "objective": "Обеспечить соответствие AI-контента нормативам и этическим стандартам",
-        "firstAction": "Внедрить систему маркировки и фильтрации AI-контента",
-        "expectedArtifact": "Отчёт о внедрении и результатах фильтрации",
-        "acceptanceCriterion": "Снижение количества нарушений и жалоб на AI-контент",
+        "objective": "Обеспечить прозрачность и контроль AI-контента на цифровых платформах",
+        "firstAction": "Внедрить систему маркировки и фильтрации AI-сгенерированного контента",
+        "expectedArtifact": "Отчёт о внедрении и мониторинге системы",
+        "acceptanceCriterion": "AI-контент маркируется и фильтруется согласно политике, снижается количество немаркированного контента",
         "estimatedMinutes": 120
       }
     },
     {
-      "id": 7,
-      "insightKey": "ai-chip-and-hardware-innovation",
-      "title": "Инновации в AI-чипах и аппаратном обеспечении",
-      "subtitle": "Фотонные вычисления и локальный инференс расширяют возможности",
-      "icon": "Zap",
-      "accentColor": "#22d3ee",
-      "summary": "Новые подходы к AI-вычислениям включают использование света для снижения энергопотребления и развитие локального инференса на ограниченном оборудовании. Немецкая компания Q.ANT разрабатывает фотонные AI-чипы, а Hugging Face демонстрирует производительность llama.cpp на AMD и Inkling 2 Mini для локальных установок.",
+      "id": 4,
+      "insightKey": "ai-finance-and-market-uncertainty",
+      "title": "Финансовая нестабильность в AI-секторе",
+      "subtitle": "От давления на IPO до роста кредитных рисков",
+      "icon": "ShieldAlert",
+      "accentColor": "#ef4444",
+      "summary": "Несмотря на рост интереса к AI, компании сталкиваются с финансовыми трудностями: Anthropic и OpenAI испытывают давление на оценку и выручку, Nscale переносит IPO из-за рыночных условий, а кредитный риск SoftBank достиг максимума с 2009 года. Рост выпуска AI-связанного долга меняет подходы инвесторов к оценке риска, что отражает неопределённость и переоценку в секторе.",
       "evidence": [
-        "Q.ANT разрабатывает AI-чипы, считающие световыми волнами (2026-11-27-l4-e26, 2026-11-30-l4-e25)",
-        "Hugging Face запустил панель бенчмарков llama.cpp для AMD Ryzen и Radeon (2026-11-26-l6-e16, 2026-11-30-l6-e15)",
-        "Inkling 2 Mini демонстрирует локальный инференс на одном RTX PRO 6000 (2026-11-29-l4-e16, 2026-11-30-l4-e26)",
-        "Nvidia ускорила инференс Nemotron 3.5 Parse с открытыми данными (2026-11-26-l6-e17)"
+        "Anthropic акции упали ниже цены IPO, готовятся к Nasdaq 100 (2026-11-24-l9-e01, 2026-12-04-l9-e02)",
+        "OpenAI испытывает трудности с выручкой и раундом финансирования (2026-12-01-l9-e02, 2026-12-05-l9-e02, 2026-12-04-l9-e01)",
+        "Nscale переносит IPO на 2027 год из-за давления на финансы (2026-11-25-l9-e01, 2026-12-03-l9-e01)",
+        "Кредитный риск SoftBank вырос до максимума с 2009 года из-за OpenAI (2026-12-07-l9-e01)",
+        "Рост выпуска AI-долга меняет правила оценки стресса на кредитном рынке (2026-11-30-l9-e02)"
       ],
       "evidenceSourceIds": [
-        "2026-11-27-l4-e26",
-        "2026-11-30-l4-e25",
-        "2026-11-26-l6-e16",
-        "2026-11-30-l6-e15",
-        "2026-11-29-l4-e16"
+        "2026-11-24-l9-e01",
+        "2026-12-04-l9-e02",
+        "2026-12-01-l9-e02",
+        "2026-12-05-l9-e02",
+        "2026-12-04-l9-e01"
       ],
       "sourceEvents": [
         {
-          "eventId": "2026-11-27-l4-e26",
-          "date": "2026-11-27",
-          "title": "Q.ANT делает AI-чип, считающий световыми волнами",
-          "srtLevel": 4,
+          "eventId": "2026-11-24-l9-e01",
+          "date": "2026-11-24",
+          "title": "Anthropic упала ниже цены IPO $83 после дебюта",
+          "srtLevel": 9,
           "urls": [
-            "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+            "https://www.bloomberg.com/news/videos/2026-11-24/anthropic-shares-fall-below-ipo-price-of-83-video",
+            "https://www.ft.com/content/c0cb932a-076e-4471-8009-91749fde5f47?syn-25a6b1a6=1"
           ]
         },
         {
-          "eventId": "2026-11-30-l4-e25",
-          "date": "2026-11-30",
-          "title": "Q.ANT запускает AI-чипы на световых вычислениях",
-          "srtLevel": 4,
+          "eventId": "2026-12-04-l9-e02",
+          "date": "2026-12-04",
+          "title": "Anthropic готовится войти в Nasdaq 100",
+          "srtLevel": 9,
           "urls": [
-            "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+            "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"
           ]
         },
         {
-          "eventId": "2026-11-26-l6-e16",
-          "date": "2026-11-26",
-          "title": "Hugging Face ввёл панель llama.cpp для AMD Ryzen и Radeon",
-          "srtLevel": 6,
+          "eventId": "2026-12-01-l9-e02",
+          "date": "2026-12-01",
+          "title": "FT: инвесторы OpenAI сомневаются в оценке и потребности в деньгах",
+          "srtLevel": 9,
           "urls": [
-            "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+            "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
+            "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1"
           ]
         },
         {
-          "eventId": "2026-11-30-l6-e15",
-          "date": "2026-11-30",
-          "title": "Hugging Face запустил панель бенчмарков llama.cpp для AMD",
-          "srtLevel": 6,
+          "eventId": "2026-12-05-l9-e02",
+          "date": "2026-12-05",
+          "title": "OpenAI: годовой темп выручки держится около $50 млрд",
+          "srtLevel": 9,
           "urls": [
-            "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+            "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
           ]
         },
         {
-          "eventId": "2026-11-29-l4-e16",
-          "date": "2026-11-29",
-          "title": "Hugging Face показал hill-climbing инференс Inkling 2 Mini на одном RTX",
-          "srtLevel": 4,
+          "eventId": "2026-12-04-l9-e01",
+          "date": "2026-12-04",
+          "title": "OpenAI отстаёт от внутренней цели выручки за квартал",
+          "srtLevel": 9,
           "urls": [
-            "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+            "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
           ]
         }
       ],
       "confidence": "low",
-      "nonObviousConclusion": "Аппаратные инновации и локальный инференс снижают барьеры для внедрения AI, расширяя возможности использования вне крупных облаков.",
-      "educationImplication": "Развивать знания в области аппаратного обеспечения и оптимизации AI-вычислений.",
+      "nonObviousConclusion": "Финансовый рынок начинает более критично оценивать AI-компании, что приводит к росту кредитных рисков и изменению стратегий IPO и долгового финансирования.",
+      "educationImplication": "Необходимы навыки финансового анализа и управления рисками в условиях высокой неопределённости AI-сектора.",
       "relevantPrograms": [
-        "intensiveAI",
-        "dataDriven"
+        "dataDriven",
+        "aiShift"
       ],
       "srtLevels": [
-        2,
-        3
+        8,
+        9
       ],
-      "trendDirection": "emerging",
+      "trendDirection": "strengthening",
       "roleRecommendations": {
         "entrepreneur": {
-          "relevance": 60,
-          "action": "Исследовать возможности локального инференса для продуктов",
-          "expectedArtifact": "Технический анализ решений",
-          "estimatedMinutes": 90
+          "relevance": 80,
+          "action": "Пересмотреть финансовую стратегию с учётом рыночных рисков и требований инвесторов",
+          "expectedArtifact": "Обновлённый финансовый план и сценарии стресс-тестирования",
+          "estimatedMinutes": 120
         },
         "ceo": {
-          "relevance": 55,
-          "action": "Поддерживать инвестиции в аппаратные инновации",
-          "expectedArtifact": "Инвестиционный план",
-          "estimatedMinutes": 60
+          "relevance": 90,
+          "action": "Коммуницировать с инвесторами о рисках и перспективах компании",
+          "expectedArtifact": "Презентация для инвесторов и отчёты по рискам",
+          "estimatedMinutes": 90
         },
         "manager": {
-          "relevance": 50,
-          "action": "Обеспечить обучение команды новым аппаратным технологиям",
-          "expectedArtifact": "Программа обучения",
+          "relevance": 70,
+          "action": "Поддерживать прозрачность финансовых процессов и отчётности",
+          "expectedArtifact": "Отчёты и внутренние аудиты",
           "estimatedMinutes": 60
         },
         "cto": {
-          "relevance": 90,
-          "action": "Внедрять новые аппаратные решения для оптимизации AI",
-          "expectedArtifact": "Техническая документация и прототипы",
-          "estimatedMinutes": 120
+          "relevance": 60,
+          "action": "Обеспечить технологическую устойчивость и контроль затрат",
+          "expectedArtifact": "Технические отчёты и оптимизация расходов",
+          "estimatedMinutes": 90
         },
         "product": {
-          "relevance": 65,
-          "action": "Разрабатывать продукты с учётом аппаратных возможностей",
-          "expectedArtifact": "Дорожная карта продукта",
-          "estimatedMinutes": 90
+          "relevance": 50,
+          "action": "Учитывать финансовые ограничения при планировании развития продукта",
+          "expectedArtifact": "План развития с учётом бюджета",
+          "estimatedMinutes": 60
         },
         "hr": {
           "relevance": 40,
-          "action": "Обучать сотрудников новым аппаратным трендам",
-          "expectedArtifact": "Обучающие материалы",
+          "action": "Обеспечить поддержку сотрудников в условиях финансовой неопределённости",
+          "expectedArtifact": "Программы поддержки и коммуникации",
           "estimatedMinutes": 60
         },
         "cdo": {
-          "relevance": 55,
-          "action": "Анализировать данные производительности новых решений",
-          "expectedArtifact": "Аналитический отчёт",
+          "relevance": 75,
+          "action": "Анализировать финансовые данные и риски для поддержки принятия решений",
+          "expectedArtifact": "Аналитические отчёты и рекомендации",
           "estimatedMinutes": 90
         }
       },
       "ekenBrief": {
-        "objective": "Внедрить аппаратные инновации для повышения эффективности AI",
-        "firstAction": "Провести пилотное тестирование локального инференса на выбранном оборудовании",
-        "expectedArtifact": "Отчёт о производительности и энергопотреблении",
-        "acceptanceCriterion": "Достижение целевых показателей производительности и экономии энергии",
+        "objective": "Укрепить финансовую устойчивость AI-компании в условиях рыночной неопределённости",
+        "firstAction": "Провести стресс-тестирование финансовых моделей и сценариев развития",
+        "expectedArtifact": "Отчёт по стресс-тестированию с рекомендациями",
+        "acceptanceCriterion": "Определены ключевые риски и меры по их снижению",
         "estimatedMinutes": 120
+      }
+    },
+    {
+      "id": 5,
+      "insightKey": "agent-ai-as-new-corporate-layer",
+      "title": "AI-агенты как новый корпоративный слой",
+      "subtitle": "От экспериментов к интеграции и управлению",
+      "icon": "Bot",
+      "accentColor": "#8b5cf6",
+      "summary": "AI-агенты переходят из стадии экспериментов в массовое корпоративное использование, интегрируясь в процессы закупок, офисные приложения и клиентские сервисы. Примеры включают Walmart с AI-агентом Muse, Amazon с офисными приложениями и Salesforce с Agent Identity и Memory. Это требует перестройки бизнес-процессов, управления и обучения сотрудников.",
+      "evidence": [
+        "Walmart и Meta подключили распродажи к AI-агенту Muse (2026-11-25-l5-e16, 2026-11-27-l5-e24)",
+        "Amazon запускает офисные приложения с AI-агентами (2026-11-30-l5-e22, 2026-12-07-l5-e19)",
+        "Salesforce выпустил Agent Identity и Agent Memory (2026-12-04-l5-e14)",
+        "OpenAI вывел агента Dots в ChatGPT Plus (2026-12-02-l5-e17)",
+        "AI-агенты создают на 450% больше сетевого трафика (2026-12-01-l2-e37, 2026-12-06-l2-e24)"
+      ],
+      "evidenceSourceIds": [
+        "2026-11-25-l5-e16",
+        "2026-11-27-l5-e24",
+        "2026-11-30-l5-e22",
+        "2026-12-07-l5-e19",
+        "2026-12-04-l5-e14"
+      ],
+      "sourceEvents": [
+        {
+          "eventId": "2026-11-25-l5-e16",
+          "date": "2026-11-25",
+          "title": "Walmart и Meta подключили распродажи к AI-агенту Muse",
+          "srtLevel": 5,
+          "urls": [
+            "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
+          ]
+        },
+        {
+          "eventId": "2026-11-27-l5-e24",
+          "date": "2026-11-27",
+          "title": "Amazon обсуждает допуск агента Muse AI к покупкам на маркетплейсе",
+          "srtLevel": 5,
+          "urls": [
+            "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
+          ]
+        },
+        {
+          "eventId": "2026-11-30-l5-e22",
+          "date": "2026-11-30",
+          "title": "Amazon запускает офисные приложения вокруг AI-агентов",
+          "srtLevel": 5,
+          "urls": [
+            "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+            "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+          ]
+        },
+        {
+          "eventId": "2026-12-07-l5-e19",
+          "date": "2026-12-07",
+          "title": "Amazon снова входит в продуктивное ПО через AI-агентов",
+          "srtLevel": 5,
+          "urls": [
+            "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+          ]
+        },
+        {
+          "eventId": "2026-12-04-l5-e14",
+          "date": "2026-12-04",
+          "title": "Salesforce выпустил Agent Identity и Agent Memory",
+          "srtLevel": 5,
+          "urls": [
+            "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM0VpOVAwWTZDYi1zN2hTb0lIVTBkWlpXUllJaTBPRUFUaUV0MTNWd3ZzSGx5Vk1hTzZ3dWozeVpScjVIdWxFUy1nQUNMdXZoRGI5NlJOU1luWEpuQlp2WjlQTC0xYkdrWXBpTmxuUGh0Wm9teGRyTVctMlBXcTNQVHpuWjN6aVRJNUN0VWJZeXlqbkRUeDgwb29Eb3VLQ3ZuUjAtTnlDNzhIT0J0cndLa3JrYUtWa1FRUTZ5eXJvbHQtZEVxVEYyc2N2aVdzTmhEYVo0TDdMRG9jZXhQYVF4UHBSSWg0VGVubUNXUy1B?oc=5"
+          ]
+        }
+      ],
+      "confidence": "low",
+      "nonObviousConclusion": "AI-агенты становятся не просто инструментами, а полноценным слоем корпоративной инфраструктуры, требующим новых подходов к управлению, обучению и сетевой инфраструктуре.",
+      "educationImplication": "Необходимо развивать навыки управления агентными системами, интеграции AI в бизнес-процессы и обеспечения сетевой безопасности.",
+      "relevantPrograms": [
+        "intensiveAgents",
+        "aiShift",
+        "dataDriven"
+      ],
+      "srtLevels": [
+        3,
+        4,
+        5
+      ],
+      "trendDirection": "emerging",
+      "roleRecommendations": {
+        "entrepreneur": {
+          "relevance": 80,
+          "action": "Интегрировать AI-агентов в ключевые бизнес-процессы",
+          "expectedArtifact": "Пилотные проекты с AI-агентами и отчёты об эффективности",
+          "estimatedMinutes": 120
+        },
+        "ceo": {
+          "relevance": 85,
+          "action": "Поддержать организационные изменения для внедрения AI-агентов",
+          "expectedArtifact": "Стратегия внедрения и коммуникация с командой",
+          "estimatedMinutes": 90
+        },
+        "manager": {
+          "relevance": 75,
+          "action": "Обучить сотрудников работе с AI-агентами и новым процессам",
+          "expectedArtifact": "Программа обучения и отчёты о результатах",
+          "estimatedMinutes": 90
+        },
+        "cto": {
+          "relevance": 90,
+          "action": "Обеспечить техническую интеграцию и масштабирование AI-агентов",
+          "expectedArtifact": "Техническая документация и отчёты по внедрению",
+          "estimatedMinutes": 180
+        },
+        "product": {
+          "relevance": 80,
+          "action": "Разработать продукты с поддержкой AI-агентов и пользовательских сценариев",
+          "expectedArtifact": "Продуктовые спецификации и прототипы",
+          "estimatedMinutes": 120
+        },
+        "hr": {
+          "relevance": 70,
+          "action": "Поддержать адаптацию сотрудников к новым ролям с AI-агентами",
+          "expectedArtifact": "Программы развития и поддержки",
+          "estimatedMinutes": 60
+        },
+        "cdo": {
+          "relevance": 75,
+          "action": "Анализировать данные использования AI-агентов для оптимизации процессов",
+          "expectedArtifact": "Аналитические отчёты и рекомендации",
+          "estimatedMinutes": 90
+        }
+      },
+      "ekenBrief": {
+        "objective": "Внедрить AI-агентов как часть корпоративной инфраструктуры и процессов",
+        "firstAction": "Запустить пилотный проект с AI-агентом в одном из бизнес-процессов",
+        "expectedArtifact": "Отчёт о результатах пилота и план масштабирования",
+        "acceptanceCriterion": "Пилот показал улучшение эффективности и принятие сотрудниками",
+        "estimatedMinutes": 180
+      }
+    },
+    {
+      "id": 6,
+      "insightKey": "ai-cryptography-and-security-risks",
+      "title": "AI и криптография: новые угрозы и государственный надзор",
+      "subtitle": "От предупреждений до регулирования и рыночных реакций",
+      "icon": "ShieldAlert",
+      "accentColor": "#ef4444",
+      "summary": "Раскрытия OpenAI и Anthropic вызвали предупреждения о рисках для криптографии, что привело к обсуждениям ограничений и государственного надзора со стороны NSA и правительства США. Эти опасения уже повлияли на крипторынок, вызвав падение Bitcoin на $200 млрд. Это демонстрирует, что AI-риски выходят за рамки моделей и становятся вопросом национальной безопасности и финансовой стабильности.",
+      "evidence": [
+        "Раскрытия OpenAI и Anthropic вызвали предупреждения США о шифровании (2026-12-04-l7-e12)",
+        "NSA и Сэм Альтман связали AI-криптографию с государственным надзором (2026-12-07-l8-e07)",
+        "Bitcoin упал до минимума с 2024 года из-за рисков шифрования (2026-12-03-l9-e02)",
+        "Страхи вокруг AI-шифрования вызвали криптоспад на $200 млрд (2026-12-06-l9-e01)",
+        "Bloomberg описал ускорение угрозы шифрованию из-за AI (2026-12-04-l7-e12)"
+      ],
+      "evidenceSourceIds": [
+        "2026-12-04-l7-e12",
+        "2026-12-07-l8-e07",
+        "2026-12-03-l9-e02",
+        "2026-12-06-l9-e01"
+      ],
+      "sourceEvents": [
+        {
+          "eventId": "2026-12-04-l7-e12",
+          "date": "2026-12-04",
+          "title": "Раскрытия OpenAI и Anthropic запустили предупреждение США о шифровании",
+          "srtLevel": 7,
+          "urls": [
+            "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
+          ]
+        },
+        {
+          "eventId": "2026-12-07-l8-e07",
+          "date": "2026-12-07",
+          "title": "NSA и Altman связали AI-криптографию с госнадзором США",
+          "srtLevel": 8,
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3pkTnQydm1ZbVpJQTlpNlhjbnpQRFp3eE1yWVpGR3REUDB4UnJDV0MtUS1uT3JIbGVYbFhpR1RVd2pmVEZuVWRVXzctX0tpb0hKUUdrTS10b1VkVzV6SWtrMzhxY3Flbld5VFVTTWUwaFZZc1YxeC1pN0QxeGE0bzFhemhycWVvWjVybTBEVzlYcHh0SjlXZTVuVTZYOUNTeF9obUc0UDlJd2tXS2ZoWUtGMnJMZ25Ba0RvaTNrb1VqQdIBygFBVV95cUxOcGxBTEhSRGhJRmJZekNPVmhpZjlfdTFvUzlZalZzOXF6aFR4b2o0Z3J0aU0xZEZpaTNjR2dXcEc4R1RSbGsxZ19Sd2F0OHlPLVJLaFlOVllfNG5nOXdwZ3Q1dkJ6amhpZ2lXR2YzZzNsQmlTSVZWeHFoRXJ3UjRKS2MxUWVSeW9FMWV3Z2prWTBLcEdRLTNHTklOV0p4UkVrbHF2a3pxaFlrcHFxdG4tZVk3YmUyMXlTVGl5UVJ5bHZMUi1WSm5ocVFn?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zeUpFbk81NFRfQ29kRjdfQnlBc2pDdEpjM1VuNkp4NWtSODdieDVhbGcwTndmaDcxR2czblhacFhlZm9kdHpEV3RsVzZKU2JweC1pSnpiaWRfeWZxSVU4ZjRTT1hzQ0gyajNhd1NBNk9UZ1lLWldQeWctekdvMlE?oc=5"
+          ]
+        },
+        {
+          "eventId": "2026-12-03-l9-e02",
+          "date": "2026-12-03",
+          "title": "Bitcoin упал до минимума с 2024 года из-за рисков шифрования",
+          "srtLevel": 9,
+          "urls": [
+            "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+          ]
+        },
+        {
+          "eventId": "2026-12-06-l9-e01",
+          "date": "2026-12-06",
+          "title": "Axios: страхи вокруг AI-шифрования вызвали криптоспад на $200 млрд",
+          "srtLevel": 9,
+          "urls": [
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5",
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWtlb0lvTlA0aE5tTUNYLVJUdzlESzVTZmdzQktVOEZobTBXVm9lMmlDdVJSZWRXUkNZcVIyUUdtVHdzQ0xOcE53NkFsUzNyMGluT3hLcDZObUhMd2ItakowTVVOazU1N1ZmZUVVekNIZ190b3B0ZW9QY1ZZTFpYX1dTS3kzUU1PcU1RSFBWQWlveDRqLTh3a3ZFeTQ3Qmd5U2lPTA?oc=5"
+          ]
+        }
+      ],
+      "confidence": "low",
+      "nonObviousConclusion": "AI-технологии создают новые вызовы для криптографии, что требует координации между технологическими компаниями, государственными органами и финансовыми рынками для управления рисками.",
+      "educationImplication": "Необходимы знания в области криптографии, кибербезопасности и государственного регулирования AI.",
+      "relevantPrograms": [
+        "intensiveAI",
+        "dataDriven",
+        "aiShift"
+      ],
+      "srtLevels": [
+        7,
+        8,
+        9
+      ],
+      "trendDirection": "strengthening",
+      "roleRecommendations": {
+        "entrepreneur": {
+          "relevance": 70,
+          "action": "Оценить влияние AI-рисков на безопасность продуктов и инфраструктуры",
+          "expectedArtifact": "Отчёт по рискам и планам защиты",
+          "estimatedMinutes": 90
+        },
+        "ceo": {
+          "relevance": 85,
+          "action": "Обеспечить взаимодействие с регуляторами и экспертами по безопасности",
+          "expectedArtifact": "Стратегия управления рисками и коммуникации",
+          "estimatedMinutes": 90
+        },
+        "manager": {
+          "relevance": 75,
+          "action": "Внедрить процессы мониторинга и реагирования на AI-угрозы",
+          "expectedArtifact": "Отчёты по инцидентам и улучшениям",
+          "estimatedMinutes": 90
+        },
+        "cto": {
+          "relevance": 90,
+          "action": "Разработать и внедрить криптографические меры защиты с учётом AI-рисков",
+          "expectedArtifact": "Техническая документация и отчёты по безопасности",
+          "estimatedMinutes": 180
+        },
+        "product": {
+          "relevance": 65,
+          "action": "Учитывать криптографические требования при разработке AI-продуктов",
+          "expectedArtifact": "Требования к продукту и тесты безопасности",
+          "estimatedMinutes": 90
+        },
+        "hr": {
+          "relevance": 40,
+          "action": "Обучать сотрудников основам безопасности и криптографии",
+          "expectedArtifact": "Программа обучения и отчёты",
+          "estimatedMinutes": 60
+        },
+        "cdo": {
+          "relevance": 80,
+          "action": "Анализировать данные безопасности и координировать защиту данных",
+          "expectedArtifact": "Аналитические отчёты и рекомендации",
+          "estimatedMinutes": 90
+        }
+      },
+      "ekenBrief": {
+        "objective": "Усилить криптографическую защиту и управление рисками AI-технологий",
+        "firstAction": "Провести аудит текущих криптографических мер и выявить уязвимости",
+        "expectedArtifact": "Отчёт с рекомендациями по усилению защиты",
+        "acceptanceCriterion": "Выявлены и устранены ключевые уязвимости, разработан план действий",
+        "estimatedMinutes": 180
+      }
+    },
+    {
+      "id": 7,
+      "insightKey": "physical-ai-and-edge-models",
+      "title": "Физический AI и краевые модели",
+      "subtitle": "От роботов с осязанием до on-device VLM",
+      "icon": "Bot",
+      "accentColor": "#8b5cf6",
+      "summary": "Развитие Physical AI и компактных моделей для edge-устройств набирает обороты. Стартап Enact Intelligence развивает роботов с осязанием, Hugging Face представил модели Ash и Molmo 3 с 3D-пониманием, а Qwen 4 и VisionPsy2 ориентированы на работу на устройствах. Эти технологии расширяют возможности AI за пределы облака, снижая задержки и повышая приватность.",
+      "evidence": [
+        "Zurich-стартап Enact привлёк $30 млн на роботов с осязанием (2026-12-02-l4-e22, 2026-12-06-l2-e25)",
+        "Hugging Face представил Ash как компактную модель Physical AI для edge (2026-12-05-l4-e20, 2026-12-07-l4-e23)",
+        "AllenAI представил Molmo 3 с 3D-пониманием для открытой VLM (2026-12-03-l6-e17)",
+        "Qwen 4 и VisionPsy2 ориентированы на on-device AI (2026-12-04-l4-e17, 2026-12-06-l4-e21)",
+        "DeepSeek и Moonshot развивают Physical AI для роботов (2026-12-05-l4-e21)"
+      ],
+      "evidenceSourceIds": [
+        "2026-12-02-l4-e22",
+        "2026-12-06-l2-e25",
+        "2026-12-05-l4-e20",
+        "2026-12-07-l4-e23",
+        "2026-12-03-l6-e17"
+      ],
+      "sourceEvents": [
+        {
+          "eventId": "2026-12-02-l4-e22",
+          "date": "2026-12-02",
+          "title": "Zurich-стартап Enact привлёк $30 млн на роботов с осязанием",
+          "srtLevel": 4,
+          "urls": [
+            "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+          ]
+        },
+        {
+          "eventId": "2026-12-06-l2-e25",
+          "date": "2026-12-06",
+          "title": "Greater Zurich представлен как лаборатория Physical AI",
+          "srtLevel": 2,
+          "urls": [
+            "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+          ]
+        },
+        {
+          "eventId": "2026-12-05-l4-e20",
+          "date": "2026-12-05",
+          "title": "Hugging Face: Ash стала компактной моделью Physical AI для edge",
+          "srtLevel": 4,
+          "urls": [
+            "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          ]
+        },
+        {
+          "eventId": "2026-12-07-l4-e23",
+          "date": "2026-12-07",
+          "title": "Ash представлен как компактная модель Physical AI для края сети",
+          "srtLevel": 4,
+          "urls": [
+            "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          ]
+        },
+        {
+          "eventId": "2026-12-03-l6-e17",
+          "date": "2026-12-03",
+          "title": "AllenAI представил Molmo 3 с 3D-пониманием для открытой VLM",
+          "srtLevel": 6,
+          "urls": [
+            "https://huggingface.co/blog/allenai/molmo3"
+          ]
+        }
+      ],
+      "confidence": "low",
+      "nonObviousConclusion": "Физический AI и краевые модели формируют отдельную ветвь развития AI, требующую новых архитектур, методов обучения и организационных подходов, что меняет ландшафт AI-экосистемы.",
+      "educationImplication": "Необходимы знания в области робототехники, edge AI, сенсорных систем и интеграции моделей с физической средой.",
+      "relevantPrograms": [
+        "intensiveAI",
+        "intensiveAgents",
+        "aiShift"
+      ],
+      "srtLevels": [
+        4,
+        5,
+        6
+      ],
+      "trendDirection": "emerging",
+      "roleRecommendations": {
+        "entrepreneur": {
+          "relevance": 70,
+          "action": "Исследовать возможности Physical AI для новых продуктов и сервисов",
+          "expectedArtifact": "Прототипы и пилотные проекты с Physical AI",
+          "estimatedMinutes": 120
+        },
+        "ceo": {
+          "relevance": 75,
+          "action": "Поддержать инвестиции и стратегию в области Physical AI и edge-моделей",
+          "expectedArtifact": "Стратегический план и бюджет",
+          "estimatedMinutes": 90
+        },
+        "manager": {
+          "relevance": 65,
+          "action": "Организовать обучение и подготовку команды для работы с Physical AI",
+          "expectedArtifact": "Программа обучения и отчёты",
+          "estimatedMinutes": 90
+        },
+        "cto": {
+          "relevance": 90,
+          "action": "Разработать архитектуру и интеграцию Physical AI и edge-моделей",
+          "expectedArtifact": "Техническая документация и прототипы",
+          "estimatedMinutes": 180
+        },
+        "product": {
+          "relevance": 70,
+          "action": "Включить Physical AI и edge-возможности в продуктовые планы",
+          "expectedArtifact": "Продуктовые спецификации и дорожная карта",
+          "estimatedMinutes": 90
+        },
+        "hr": {
+          "relevance": 50,
+          "action": "Поддержать найм и развитие специалистов по Physical AI",
+          "expectedArtifact": "План найма и развития компетенций",
+          "estimatedMinutes": 60
+        },
+        "cdo": {
+          "relevance": 65,
+          "action": "Анализировать данные и эффективность Physical AI решений",
+          "expectedArtifact": "Аналитические отчёты и рекомендации",
+          "estimatedMinutes": 90
+        }
+      },
+      "ekenBrief": {
+        "objective": "Развить и интегрировать Physical AI и edge-модели в продукты и сервисы",
+        "firstAction": "Запустить пилотный проект с Physical AI или edge-моделью",
+        "expectedArtifact": "Отчёт о пилоте и план масштабирования",
+        "acceptanceCriterion": "Пилот продемонстрировал улучшение функциональности и производительности",
+        "estimatedMinutes": 180
       }
     }
   ]
