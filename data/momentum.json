@@ -7876,14 +7876,14 @@
   },
   {
     "date": "2026-12-10",
-    "generated_at": "2026-12-10T08:48:25.303Z",
+    "generated_at": "2026-12-10T17:04:02.474Z",
     "trends": [
       {
         "id": "agent-security",
         "name": "Безопасность AI-агентов",
-        "momentum": 60,
+        "momentum": 63,
         "category": "accelerating",
-        "rationale": "После сильного предыдущего значения появились новые сигналы: британские банки должны защищаться от AI, торговые агенты требуют представительства интересов, а Telefónica описала риски AI-разработки ПО.",
+        "rationale": "Вчера тренд уже ускорялся; сегодня его усилили Foil для различения ботов, меры OpenAI по разговорам с риском насилия и сообщения Bloomberg о кибератаках с AI-фактором. (Оценка модели 64: рост за день ограничен +15.)",
         "levels": [
           5,
           6,
@@ -7892,29 +7892,82 @@
         "is_new": false,
         "signal_count": 6,
         "signal_urls": [
+          "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "https://www.bloomberg.com/news/articles/2026-12-10/ai-and-cybersecurity-why-cyberattacks-are-getting-harder-to-stop",
           "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1",
           "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
           "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWlKSXBYd0VhMEFKM29ZR1MyOFZxRWJwS19xWnZacEwxSlpPNHViX21GRERqT2FEN1JQMjd4OThldGRhdkpkdTNxdTBXbURrZ3hfZmFSZlp5Z1dRRHFISkY0N05vZlhHZG1yMFMzRmFINzR6S2M2UHNJSGtjN0lfVk5qaEpZQWJLSEJpUzBSQTkweWRVdkk2ZlFYY0RXUmhSdWgwaG94M09SX1ZLV01zag?oc=5",
-          "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-          "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
           "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 64
+      },
+      {
+        "id": "agentic-platforms",
+        "name": "Агентные AI-платформы",
+        "momentum": 52,
+        "category": "accelerating",
+        "rationale": "Вчера были Google Minis; сегодня независимые сигналы Instinct, Muse, Ivy, Claude и CUGA показывают ускорение перехода агентов в мессенджеры и рабочие приложения.",
+        "levels": [
+          5,
+          6,
+          3
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "https://www.wired.com/story/flora-ai-ivy-agent/",
+          "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE02b3EtZjRiVHN1eTN3ZUxVWW9NS2ZQMFN4SGkzb2lzMkNuQzF0UTRVYlZVUE5mSi1kS01GRXZHeFBscHRzV1VSVGROaEt3d3JMREZOTFZvNnlMcWdFWlpoU1Eyb3NmcEd3UTdYWU5EZEU5LWNDb295cVp1MlVVcjQ?oc=5",
+          "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+          "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
         ],
         "quiet_days": 0
       },
       {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
-        "momentum": 59,
+        "id": "chip-export-control",
+        "name": "Экспортный контроль чипов",
+        "momentum": 51,
         "category": "accelerating",
-        "rationale": "В предыдущем реестре тренд уже был сильным; сегодня его усилили земельный шаг SpaceX на $50 млрд, рост выручки TSMC и отдельная проверка окупаемости AI-вложений.",
+        "rationale": "После утреннего оборонного сюжета вечер дал три новых сигнала: переписки о контрабанде Nvidia, слушания Хуанга и предупреждение о существенных штрафах.",
         "levels": [
-          2,
+          8,
           4,
           9
         ],
         "is_new": false,
         "signal_count": 3,
         "signal_urls": [
+          "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVZIRHI5bVhOMEl3NFQ2NExjb09sU1gxUzVrV0Z4aFpHSThZeDJ6Y2FzMnIyOVBMTVRvMC1fc3dqZVd5ZWItVVMwMmF6aUoyMHMzaG9sWmlRN3J3bFdnT2VaSmZOcnlWVlB3M1JBLTEzYUkwYkpZY2psQ0xVM2dmZENWWWRYSXVPdEJET2ZodjFueGJObjhOdVI1a0NEVDlvTDRkSnM5M0FoWUxhZUp4UlJTcFlHWFdxazdFWWNUeHE2MXpGWVpn?oc=5",
+          "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
+          "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video",
+          "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 50,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был высоким; сегодня сигналы сместились от расширения к проверке устойчивости: пауза Nscale, отложенная продажа Stack и тревоги о финансировании ослабляют импульс.",
+        "levels": [
+          2,
+          5,
+          9
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "https://www.bloomberg.com/news/videos/2026-12-10/why-blue-owl-is-shelving-25b-stack-data-centers-sale-video",
+          "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
           "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
           "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
           "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
@@ -7928,17 +7981,20 @@
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 44,
+        "momentum": 49,
         "category": "accelerating",
-        "rationale": "По сравнению с предыдущим реестром сигнал стал шире: ЕС обсуждает запрет увольнений AI-агентом, Британия давит на банки, а Австралия проверяет исполнимость платформенного запрета.",
+        "rationale": "После утренних сигналов регулирование получило новые конкретные формы: мораторий Хоули на ЦОД, правила Pasadena для AI-отчетов полиции и отчетность для офиса AI ЕС.",
         "levels": [
           8,
-          3,
-          9
+          2,
+          6
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 5,
         "signal_urls": [
+          "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY1BlMExJMHdGMFpqckZ1enNxcW5ERS1GUEd2WTJpMEhpTm9uZ2RwWEIteW4yWFVmUG85dUo2LUliWndZdXZMRjZBRVhpYmtGdzBBRmVEVS00czZKYzg2aFRNQ2tZdUs1dTN3enNlZkdoQ0hKUERLQnhYZ1ZBdDNST3NjdWdHeC1oTFpYcXpjUkNPY3JFc05ZWmZXRC1QOGJmY29KeWlMTGpTak42RHJyZFhkem0zRU9UYkxwRlNMLVhuOFpqd2JkU09fTVFMTklPOTNEZUFhbkVEejA?oc=5",
+          "https://huggingface.co/blog/evaleval-eu-ai-office",
           "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
           "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1",
           "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
@@ -7952,82 +8008,90 @@
       {
         "id": "post-quantum-migration",
         "name": "Переход к постквантовой криптографии",
-        "momentum": 44,
+        "momentum": 48,
         "category": "accelerating",
-        "rationale": "В предыдущем реестре тема была заметной; сегодня она получила институциональное продолжение через предупреждение британского министра банкам и новые публикации о доверии к AI через криптографию.",
+        "rationale": "Вчера тренд ускорялся; сегодня The Verge и MIT Technology Review добавили сигналы срочности и коммуникационного сбоя вокруг криптографической миграции.",
         "levels": [
           6,
           8,
-          9
+          7
         ],
         "is_new": false,
         "signal_count": 4,
         "signal_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+          "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
           "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
           "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2tCLWlrdmRGZWlwSW1VMF9WMEQzRElQdjBkcFNJWWM5TGh3N05pZ1U1anBqbXFvQi1MVGdaRVRoM3kzNm5oSGszZDNLR0d5MXNZUkVtZWFvajBYdUM4LUltWjl4QnQ5TUZOQ0hhajRTRDl5UDRHM1pFck0yQWdsakc3bw?oc=5",
-          "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-          "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
           "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
         ],
         "quiet_days": 0
       },
       {
-        "id": "agentic-platforms",
-        "name": "Агентные AI-платформы",
-        "momentum": 43,
-        "category": "accelerating",
-        "rationale": "Предыдущий импульс получил новые потребительские подтверждения: Meta вывела Muse в Корею, Wired описал покупки AI-агентов, а ChatGPT снова возглавил бесплатные загрузки iPhone в США.",
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -45,
+        "category": "collapsing",
+        "rationale": "Вчера тренд был отрицательным; сегодня падение акций на тревогах финансирования, пауза Nscale, отложенная продажа Stack и предупреждение Apollo усилили отрицательный сигнал.",
         "levels": [
-          5,
-          6,
-          3
+          9,
+          2,
+          5
         ],
         "is_new": false,
-        "signal_count": 4,
+        "signal_count": 3,
         "signal_urls": [
-          "https://news.google.com/rss/articles/CBMif0FVX3lxTE02b3EtZjRiVHN1eTN3ZUxVWW9NS2ZQMFN4SGkzb2lzMkNuQzF0UTRVYlZVUE5mSi1kS01GRXZHeFBscHRzV1VSVGROaEt3d3JMREZOTFZvNnlMcWdFWlpoU1Eyb3NmcEd3UTdYWU5EZEU5LWNDb295cVp1MlVVcjQ?oc=5",
-          "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-          "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-          "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-          "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+          "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
+          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "https://www.bloomberg.com/news/videos/2026-12-10/why-blue-owl-is-shelving-25b-stack-data-centers-sale-video",
+          "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+          "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
+          "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+          "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+          "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam"
         ],
         "quiet_days": 0
       },
       {
         "id": "physical-ai",
         "name": "Физический AI и робототехника",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Сигнал остался сильным, но сегодня подтвержден двумя основными событиями: раундом Auterion для автономных транспортных средств и ставкой Black Forest Labs на роботов.",
+        "momentum": 44,
+        "category": "accelerating",
+        "rationale": "К утренним сигналам робототехники добавились Vega от Niantic Spatial, запуск World Mechanics и носимые AI-очки Google как интерфейс к физическому миру.",
         "levels": [
-          5,
+          4,
           6,
-          9
+          7
         ],
         "is_new": false,
-        "signal_count": 4,
+        "signal_count": 5,
         "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-10/valor-equity-backs-drone-startup-auterion-at-1-8-billion-value",
-          "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
           "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-          "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+          "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "https://www.bloomberg.com/news/articles/2026-12-10/valor-equity-backs-drone-startup-auterion-at-1-8-billion-value",
+          "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
         ],
         "quiet_days": 0
       },
       {
         "id": "ai-talent-market",
         "name": "Рынок AI-талантов",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Предыдущее значение поддержано, но не усилено резко: Bloomberg обсуждал влияние AI на рабочие места emerging markets, а Inside Higher Ed связал AI-сдвиг занятости с ролью вузов.",
+        "momentum": 44,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был восходящим; сегодня FT сообщил о сбое найма из-за AI-заявок, а HR Dive — о готовности более половины Gen Z на передовой уйти из-за AI-раздражения.",
         "levels": [
           3,
+          5,
           7
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 4,
         "signal_urls": [
+          "https://www.ft.com/content/803af61c-5ed9-4abb-9bc2-1a00d2482488?syn-25a6b1a6=1",
+          "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
+          "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0xYX0ZwZEw3TXV5NUF2SldUc3Jwamo2WndhTklfcGNrU0VUX0VwaHBFSjZ3VGpZY3kyQjk3cThFdTF1RUxrTExDZHdGWTU4bmR4Mi1hTUROcWx5YU9YbVNJcTMwRUZyX1czLS1LMDM1RDNoaHhJdlFOQ0hJMGoyVl94S01OWlR3dV9QejRxVUc2blV5SVFKeDE5TF9oSTdQdEJIMy1Fa2tzaURPc2ZTQ2s2ZF8xYTVPSGpuSTdqNVVYeGhW?oc=5",
           "https://www.bloomberg.com/news/videos/2026-12-10/will-ai-really-take-all-our-jobs-the-hype-vs-reality-video",
           "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcUpCY3R5WTRnQ0tESU5iXzlVQWlNaVVnN01JMXZOY0tkSnpzOFpCNVhPTnFqWkg3eDN6VzgyQjhTaDJYZEpHNDlULTFSbVlNbnZWVGpZYml6c003RjlQZGx3X19QeW5QZlA0VlJ6a3lhcGNmczBaT0EzMmlnX3JVRWRpWTAtNjJoVTI5TVg0cHFZeVloSXEyYkk2MXg2RmloX2h0TDRFSl9VZ1B6a1F6NHJ2cy0waXBmellFX0N3?oc=5",
           "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkE0WkF5VFNQMmgtdnYzZTk3ZXRIcERrZ1pWUDZ6R3FQenNlWnFnZUhkeS1TVUN4emxncVBkdEN1QmxlS3pieEFaLVR6LS1jR3lSOXpuQ3N6UjVaWVdRNFQxc094ZXZpNUY4TEVYc0R2OE1rQ1NGMU5kcDE5NEpWM0xDNWYxZzgyZUdtRjhuRmlla1BGS01kekJzbmZQdw?oc=5",
@@ -8038,43 +8102,45 @@
       {
         "id": "ai-energy",
         "name": "Энергетика для AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера было 39; сегодня ресурсный слой усилили отчёт о воде и энергии OpenAI и федеральный законопроект о моратории на дата-центры. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "momentum": 43,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был восходящим; сегодня Wired добавил сигнал по воде и энергии запросов OpenAI, а Utility Dive — по рискам ядерной генерации для крупных нагрузок.",
         "levels": [
           1,
           2,
-          5
+          9
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
           "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+          "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
+          "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
           "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 42
+        "quiet_days": 0
       },
       {
-        "id": "chip-export-control",
-        "name": "Экспортный контроль чипов",
+        "id": "classic-saas",
+        "name": "Классический SaaS под давлением AI",
         "momentum": 39,
         "category": "emerging",
-        "rationale": "Вчера было 39; сегодня сигналы усилились за счёт раскрытий Nvidia о рисках штрафов, сообщений о контрабанде чипов и обвинениях по поставкам в Китай. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера тренд был умеренно сильным; сегодня Muse, Ivy и Conduct показывают давление на классические приложения через AI-слои интеграции и модернизации. (Оценка модели 40: независимых источников 2, для «ускоряется» нужно от 3.)",
         "levels": [
-          4,
-          8,
+          5,
+          3,
           9
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
-          "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video",
-          "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-          "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips"
+          "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "https://www.wired.com/story/flora-ai-ivy-agent/",
+          "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+          "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
         ],
         "quiet_days": 0,
-        "raw_momentum": 50
+        "raw_momentum": 40
       },
       {
         "id": "ai-in-government",
@@ -8098,42 +8164,21 @@
         "raw_momentum": 43
       },
       {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -36,
-        "category": "decelerating",
-        "rationale": "Отрицательный импульс немного смягчен, но сохраняется: Bloomberg поставил вопрос окупаемости AI-вложений, а Nvidia отдельно раскрыла снижение вознаграждения гендиректора на фоне внимания к управлению.",
-        "levels": [
-          9,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 3,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
-          "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-          "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
-          "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
-          "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-          "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "classic-saas",
-        "name": "Классический SaaS под давлением AI",
-        "momentum": 35,
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 31,
         "category": "emerging",
-        "rationale": "Вчера было 31; сегодня Hercules с $41 млн прямо заявляет замену готового ПО AI-созданными пользовательскими приложениями для бизнеса.",
+        "rationale": "Вчера были сигналы по малым моделям; сегодня AllenAI и Hugging Face добавили обучение следующего Olmo на TPUs и ускорение Color открытыми моделями.",
         "levels": [
-          5,
-          3,
-          6
+          7,
+          6,
+          4
         ],
         "is_new": false,
         "signal_count": 1,
         "signal_urls": [
-          "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+          "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "https://huggingface.co/blog/color-speech"
         ],
         "quiet_days": 0
       },
@@ -8165,23 +8210,6 @@
           8,
           7,
           5
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 2,
-        "carried": true
-      },
-      {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 25,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 31.",
-        "levels": [
-          4,
-          6,
-          7
         ],
         "is_new": false,
         "signal_count": 0,
