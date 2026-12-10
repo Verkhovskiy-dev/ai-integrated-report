@@ -63,7 +63,7 @@
       "subtitle": "Фундамент экосистемы",
       "shortTitle": "Фундамент экосистемы",
       "shortDesc": "Генерация текста, кода, анализ",
-      "description": "Генерация текста, кода, анализ — без выполнения действий. К июлю 2026 конкуренция обострилась: GPT-5.6 (Sol/Terra/Luna), Claude Sonnet 5 и Fable 5, Grok 4.5 вышли за один месяц. Китайские модели (GLM-5.2, DeepSeek V4, Qwen 3.7, Kimi K2.7, MiniMax M3) занимают 30–46% enterprise-трафика США через шлюзы (CNBC, июль 2026) при цене на 60–90% ниже западных аналогов.",
+      "description": "Генерация текста, кода, анализ — без выполнения действий. К июлю 2026 конкуренция обострилась: GPT-5.6 (Sol/Terra/Luna), Claude Sonnet 5 и Fable 5, Grok 4.5 вышли за один месяц. Китайские модели (GLM-5.2, DeepSeek V4, Qwen 3.7, Kimi K2.7, MiniMax M3) занимают 30–46% enterprise-трафика США через шлюзы (CNBC, июль 2026) при цене на 60–90% ниже западных аналогов. Обновление на декабрь 2026: у OpenAI линейка GPT-6.2, у Anthropic Claude Opus 5.5 / Fable 5.2, у Google Gemini 4, у Meta Muse Wonder; из открытых моделей — Kimi K3, Qwen3.8 и Qwen 4, GLM-5.3, Mistral Large 4, Inkling, Muse Spark Open. Данные об энтерпрайз-трафике китайских моделей (CNBC) относятся к июлю.",
       "color": "#00d4ff",
       "image": "https://d2xsxph8kpxj0f.cloudfront.net/310419663031817411/LmcKwojoPuoroSjGyukkEi/level1-models-bvmEmyXuQTm3TBVWp6yUoz.webp",
       "categories": [
@@ -71,9 +71,230 @@
           "name": "Проприетарные модели (Запад)",
           "tools": [
             {
+              "name": "xAI Grok 4.7",
+              "url": "https://grok.com",
+              "description": "Grok 4.7 (сентябрь 2026; точная дата выхода не подтверждена) — по заявлению xAI, самая мощная модель компании для кодинга и работы со знаниями: дольше работает над сложными задачами и перепроверяет результат; xAI сравнивает её с GPT-5.6 Sol и Fable 5.1 на собственных бенчмарках. Входит в планы Grok и в Grok Build.",
+              "strength": "Модель xAI для кодинга и офисных задач; доступна в Grok и Grok Build",
+              "features": [
+                "Grok 4.7 (сентябрь 2026)",
+                "Доступна в Grok, Grok Build и Grok API"
+              ],
+              "tags": [
+                "текст",
+                "код",
+                "агенты",
+                "reasoning"
+              ],
+              "businessUse": [
+                "development",
+                "analytics"
+              ],
+              "businessFocus": "Модель для кодинга и профессиональных задач в экосистеме Grok.",
+              "roles": [
+                "developer",
+                "analyst"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Разработчики в экосистеме Grok Build",
+              "sources": [
+                "https://grok.com/model",
+                "https://grok.com/pricing"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Meta Muse Wonder / Muse Ember",
+              "url": "https://dev.meta.ai",
+              "description": "Muse Wonder (12 октября 2026) — первая frontier-модель Meta: через Meta Model API, контекст 1 048 576 токенов, вход текст, изображения, видео, аудио и PDF, $4 за 1M входных и $20 за 1M выходных токенов. Muse Ember — лёгкая модель для агентных и кодинговых задач, версия 1.1: $0.07/$0.35 за 1M токенов.",
+              "strength": "Мультимодальная frontier-модель Meta и недорогая Ember для агентного исполнения",
+              "features": [
+                "Muse Wonder 1.0 (12 октября 2026)",
+                "Muse Ember 1.1",
+                "Контекст 1 048 576 токенов",
+                "Вход: текст, изображения, видео, аудио, PDF",
+                "Доступ через Meta Model API и Muse Code"
+              ],
+              "context": "1 048 576 токенов (Muse Wonder)",
+              "multimodal": "Вход: текст, изображения, видео, аудио, PDF; выход: текст",
+              "apiPrice": "за 1M tok: Wonder $4/$20, Ember 1.1 $0.07/$0.35",
+              "tags": [
+                "текст",
+                "код",
+                "изображения",
+                "видео",
+                "аудио",
+                "агенты"
+              ],
+              "businessUse": [
+                "development",
+                "analytics",
+                "automation"
+              ],
+              "businessFocus": "Модели Meta для разработчиков и агентных сценариев через собственный API.",
+              "roles": [
+                "developer",
+                "analyst"
+              ],
+              "pricing": "paid",
+              "recommendedFor": "Мультимодальные и агентные сценарии на моделях Meta",
+              "sources": [
+                "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
+                "https://dev.meta.ai/docs/muse-wonder",
+                "https://dev.meta.ai/docs/pricing-rate-limits",
+                "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Google Gemini 4 (Argon / Carbon / Neon / Hydrogen / Live)",
+              "url": "https://ai.google.dev",
+              "description": "Gemini 4 Argon — 30 сентября 2026 для партнёров по кибербезопасности (программа Fairwind), для всех с 13 октября, контекст 1M токенов, $4/$20 после вводного периода. Gemini 4 Carbon — ограниченный доступ с 29 октября, публичный запуск 11 ноября, $4/$20. Gemini 4 Neon ($3/$15) и Gemini 4 Hydrogen ($1.50/$7.50; в ноябре заменил 3.8 Flash в Поиске, бесплатен в Antigravity). Gemini 4 Live и Live Translate (2 декабря): синхронный перевод речи на 70+ языков с задержкой до 2 секунд. Промежуточные Flash-версии: 3.6 (21 июля), 3.7 (14 августа), 3.8 (2 сентября).",
+              "strength": "Семейство Gemini 4 в API, Antigravity, Google AI Studio и Gemini; 1M контекст",
+              "features": [
+                "Gemini 4 Argon (30 сентября для партнёров, 13 октября для всех)",
+                "Gemini 4 Carbon (ограниченный доступ 29 октября, публично 11 ноября)",
+                "Gemini 4 Neon и Hydrogen",
+                "Gemini 4 Live / Live Translate (2 декабря)",
+                "Gemini 3.6 / 3.7 / 3.8 Flash",
+                "Nano Banana 3 (8 декабря)"
+              ],
+              "context": "1M токенов",
+              "apiPrice": "за 1M tok: Argon и Carbon $4/$20, Neon $3/$15, Hydrogen $1.50/$7.50",
+              "tags": [
+                "текст",
+                "код",
+                "изображения",
+                "аудио",
+                "агенты",
+                "enterprise"
+              ],
+              "businessUse": [
+                "development",
+                "analytics",
+                "design",
+                "strategy"
+              ],
+              "businessFocus": "Модели Google для экосистемы Gemini, Workspace и Antigravity; Hydrogen — недорогой вариант, Neon и Carbon — для сложных задач.",
+              "roles": [
+                "developer",
+                "analyst",
+                "designer",
+                "researcher"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Компании в экосистеме Google и мультимодальные задачи (по данным Google)",
+              "sources": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+                "https://www.theverge.com/ai-artificial-intelligence/1009862/google-releases-gemini-4-argon",
+                "https://aistudio.google.com/docs/models/gemini-4-carbon",
+                "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+                "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+                "https://aistudio.google.com/docs/models/gemini-4-neon",
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Claude Opus 5.5 / Sonnet 5.5 / Fable 5.2 / Mythos 5.2 (Anthropic)",
+              "url": "https://www.anthropic.com",
+              "description": "Семейство Claude 5.5: Opus 5.5 (22 сентября 2026) — по данным Anthropic, уровень Fable 5.1 при цене $4/$20; Sonnet 5.5 (28 сентября) — $2/$10; Haiku 5.5 — $0.10/$0.50. Claude Fable 5.2 и Mythos 5.2 (9 ноября) — одна и та же модель по $8/$40: Fable доступна всем, Mythos только организациям, прошедшим программы верификации Anthropic (кибербезопасность, науки о жизни). Ранее: Opus 5 (24 июля, $5/$25), Fable 5.1 (1 сентября).",
+              "strength": "Длинные агентные задачи и кодинг; контекст 1M токенов",
+              "features": [
+                "Opus 5.5 (22 сентября 2026)",
+                "Sonnet 5.5 (28 сентября)",
+                "Fable 5.2 / Mythos 5.2 (9 ноября)",
+                "Haiku 5.5",
+                "Fast mode (до 2,5x быстрее)",
+                "1M контекст, вывод до 128K"
+              ],
+              "context": "1M токенов, вывод до 128K",
+              "apiPrice": "за 1M tok: Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Fable 5.2 $8/$40, Haiku 5.5 $0.10/$0.50",
+              "tags": [
+                "текст",
+                "код",
+                "агенты",
+                "reasoning",
+                "enterprise"
+              ],
+              "businessUse": [
+                "development",
+                "analytics",
+                "strategy",
+                "automation"
+              ],
+              "businessFocus": "Модели для длинных агентных процессов и разработки; Opus 5.5 — для сложной работы, Sonnet 5.5 — баланс цены и скорости, Haiku 5.5 — массовые простые задачи.",
+              "roles": [
+                "developer",
+                "analyst",
+                "manager",
+                "researcher"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Агентный кодинг и длинные рабочие сессии (по данным Anthropic)",
+              "sources": [
+                "https://www.anthropic.com/claude-opus-5-5",
+                "https://www.anthropic.com/claude-sonnet-5-5",
+                "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+                "https://platform.claude.com/docs/en/about-claude/pricing",
+                "https://www.anthropic.com/news/claude-opus-5",
+                "https://techcrunch.com/2026/09/01/anthropics-new-fable-release-is-cheaper-less-restrictive/"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "OpenAI GPT-6.2 Astra / Sol, GPT-6.1 Terra, GPT-6 Luna",
+              "url": "https://openai.com",
+              "description": "Линейка GPT-6: Astra (начало сентября 2026) — флагман, Sol и Luna (22 сентября) — дешевле, GPT-6.1 Sol (29 сентября), GPT-6.1 Terra (27 октября). С 17 ноября актуальны GPT-6.2 Astra и GPT-6.2 Sol; по данным OpenAI, цена GPT-6.2 Astra на 20% ниже, чем у GPT-6 Astra. GPT-6 Cyber (ноябрь) — модель для авторизованных задач кибербезопасности.",
+              "strength": "Frontier-модель для сложных профессиональных задач (Astra) и более дешёвые Sol, Terra, Luna для повседневной работы",
+              "features": [
+                "GPT-6.2 Astra и Sol (17 ноября 2026)",
+                "GPT-6.1 Terra (27 октября)",
+                "GPT-6.1 Sol (29 сентября)",
+                "GPT-6 Sol и Luna (22 сентября)",
+                "GPT-6 Astra (начало сентября)",
+                "GPT-6 Cyber (ноябрь)",
+                "Function calling, hosted shell, computer use в Responses API"
+              ],
+              "context": "1,05 млн токенов (GPT-6.2 Astra, GPT-6 Sol/Luna), вывод до 128K",
+              "multimodal": "Текст; изображения на входе",
+              "apiPrice": "за 1M tok: Astra 6.2 $8/$40, Sol $2/$10, Terra $1/$5, Luna $0.10/$0.50",
+              "tags": [
+                "текст",
+                "код",
+                "изображения",
+                "агенты",
+                "enterprise"
+              ],
+              "businessUse": [
+                "development",
+                "analytics",
+                "strategy",
+                "automation"
+              ],
+              "businessFocus": "Универсальные модели OpenAI для кода, аналитики и агентных процессов; выбор между Astra, Sol, Terra и Luna определяется ценой и сложностью задачи.",
+              "roles": [
+                "developer",
+                "analyst",
+                "manager",
+                "researcher"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Сложные профессиональные и агентные задачи (по данным OpenAI)",
+              "sources": [
+                "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+                "https://developers.openai.com/api/docs/pricing",
+                "https://openai.com/index/gpt-6-astra/",
+                "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+                "https://openai.com/index/introducing-gpt-6-1-terra",
+                "https://openai.com/index/introducing-gpt-6-cyber"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
               "name": "OpenAI GPT-5.6 (Sol / Terra / Luna) / GPT-5.5",
               "url": "https://openai.com",
-              "description": "GPT-5.6 (9 июля 2026) — семейство из трёх моделей: Sol (флагман), Terra (баланс), Luna (экономичная). SOTA на Agents' Last Exam (53.6) и Coding Agent Index (80). Режим ultra координирует до 16 агентов параллельно. Релиз задержан на месяц из-за проверки нацбезопасности США. GPT-5.5 Instant — дефолт ChatGPT; GPT-4.5 удалён 26 июня. GPT-Live (8 июля) — full-duplex голос. ChatGPT Work — документы и презентации для Pro/Enterprise.",
+              "description": "Предыдущее поколение: с 3 сентября 2026 флагман OpenAI — линейка GPT-6, см. карточку «OpenAI GPT-6.2 Astra / Sol…». GPT-5.6 (9 июля 2026) — семейство из трёх моделей: Sol (флагман), Terra (баланс), Luna (экономичная). SOTA на Agents' Last Exam (53.6) и Coding Agent Index (80). Режим ultra координирует до 16 агентов параллельно. Релиз задержан на месяц из-за проверки нацбезопасности США. GPT-5.5 Instant — дефолт ChatGPT; GPT-4.5 удалён 26 июня. GPT-Live (8 июля) — full-duplex голос. ChatGPT Work — документы и презентации для Pro/Enterprise.",
               "strength": "GPT-5.6 — SOTA в агентном кодинге; Terra/Luna дают уровень Fable 5 за ~1/16 цены",
               "features": [
                 "GPT-5.6 Sol / Terra / Luna (9 июля 2026)",
@@ -93,7 +314,8 @@
                 "изображения",
                 "аудио",
                 "reasoning",
-                "enterprise"
+                "enterprise",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "marketing",
@@ -112,12 +334,15 @@
               ],
               "pricing": "freemium",
               "rating": 5,
-              "recommendedFor": "Лучший универсальный AI для любых задач"
+              "recommendedFor": "Лучший универсальный AI для любых задач",
+              "status": "previous-generation",
+              "supersededBy": "OpenAI GPT-6.2 Astra / Sol, GPT-6.1 Terra, GPT-6 Luna",
+              "updated": "2026-12-10"
             },
             {
               "name": "Claude Fable 5 / Sonnet 5 / Opus 4.8",
               "url": "https://anthropic.com",
-              "description": "Claude Fable 5 (9 июня 2026) — первая публичная модель класса Mythos: 1M контекст, лидер в reasoning и агентных задачах (SWE-bench Pro ~80%). 12 июня приостановлена по требованию правительства США, восстановлена 30 июня; с 8 июля — платный add-on ($10/$50 за M токенов) для всех тарифов. Claude Sonnet 5 (30 июня) — самый агентный Sonnet, SWE-bench Pro 63.2%, интро-цена $2/$10 до 31 августа. Opus 4.8 ($5/$25) — включён в подписки.",
+              "description": "Предыдущее поколение: с сентября–ноября 2026 актуальны Claude 5.5 и Fable/Mythos 5.2, см. отдельную карточку. Claude Fable 5 (9 июня 2026) — первая публичная модель класса Mythos: 1M контекст, лидер в reasoning и агентных задачах (SWE-bench Pro ~80%). 12 июня приостановлена по требованию правительства США, восстановлена 30 июня; с 8 июля — платный add-on ($10/$50 за M токенов) для всех тарифов. Claude Sonnet 5 (30 июня) — самый агентный Sonnet, SWE-bench Pro 63.2%, цена $2/$10 за M токенов (прайс Anthropic на 10.12.2026). Opus 4.8 ($5/$25) — включён в подписки.",
               "strength": "Fable 5 — сильнейшая публичная модель в агентных задачах; Sonnet 5 — рациональный дефолт по цене/качеству",
               "features": [
                 "Claude Fable 5 (Mythos-класс, 9 июня 2026)",
@@ -136,7 +361,8 @@
                 "код",
                 "reasoning",
                 "агенты",
-                "enterprise"
+                "enterprise",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "development",
@@ -152,12 +378,15 @@
               ],
               "pricing": "freemium",
               "rating": 5,
-              "recommendedFor": "Лучший для глубокого анализа и кодинга"
+              "recommendedFor": "Лучший для глубокого анализа и кодинга",
+              "status": "previous-generation",
+              "supersededBy": "Claude Opus 5.5 / Sonnet 5.5 / Fable 5.2 / Mythos 5.2 (Anthropic)",
+              "updated": "2026-12-10"
             },
             {
               "name": "Gemini 3.5 Flash / 3.1.5 Pro / Deep Research Max",
               "url": "https://ai.google.dev",
-              "description": "Gemini 3.5 Flash — быстрая мультимодальная модель Google ($1.50/$9 за M токенов), 1M токенов, теперь с Computer Use (агенты на desktop/mobile/browser, июнь 2026). Gemini 3.5 Pro задержан — ожидается в июле 2026. Gemini Omni Flash (30 июня) — conversational video, $0.10/сек. Live Translate — speech-to-speech перевод на 70+ языков. NotebookLM получил advanced reasoning и cloud computer.",
+              "description": "Предыдущее поколение: с октября 2026 флагман Google — Gemini 4, см. отдельную карточку. Gemini 3.5 Flash — быстрая мультимодальная модель Google ($1.50/$9 за M токенов), 1M токенов, теперь с Computer Use (агенты на desktop/mobile/browser, июнь 2026). Gemini 3.5 Pro на 21 июля 2026 ещё не вышел (TechCrunch). Gemini Omni Flash (30 июня) — conversational video, $0.10/сек. Live Translate — speech-to-speech перевод на 70+ языков. NotebookLM получил advanced reasoning и cloud computer.",
               "strength": "Computer Use агенты, Veo 3.1 (видео), Omni Flash, Nano Banana 2 Lite, Google экосистема",
               "features": [
                 "Gemini 3.5 Flash + Computer Use",
@@ -165,7 +394,7 @@
                 "Live Translate 70+ языков",
                 "Nano Banana 2 Lite",
                 "Veo 3.1 Ultra",
-                "Gemini 3.5 Pro — ожидается в июле"
+                "Gemini 3.5 Pro — на 21 июля 2026 ещё не вышел"
               ],
               "context": "2M tokens",
               "reasoning": "Deep Think",
@@ -178,7 +407,8 @@
                 "видео",
                 "аудио",
                 "research",
-                "enterprise"
+                "enterprise",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "analytics",
@@ -195,12 +425,15 @@
               ],
               "pricing": "freemium",
               "rating": 5,
-              "recommendedFor": "Лучший для мультимодальных задач и исследований"
+              "recommendedFor": "Лучший для мультимодальных задач и исследований",
+              "status": "previous-generation",
+              "supersededBy": "Google Gemini 4 (Argon / Carbon / Neon / Hydrogen / Live)",
+              "updated": "2026-12-10"
             },
             {
               "name": "Grok 4.5 / 4.3 / Grok Imagine",
               "url": "https://x.ai",
-              "description": "Grok 4.5 (8 июля 2026) — первая модель xAI после IPO. 4-е место Artificial Analysis Index, но cost-per-task в 17 раз ниже Opus-класса. Grok Imagine Video 1.5 (16 июня) — #1 video-модель в blind-тестах (SuperGrok $30/мес). Grok 4.3 API: $1.25/$2.50 за M токенов. Эксклюзивные данные X/Twitter в реальном времени. В ЕС — с середины июля.",
+              "description": "Предыдущее поколение: в сентябре 2026 вышла Grok 4.7, см. отдельную карточку. Grok 4.5 (8 июля 2026) — первая модель xAI после IPO. 4-е место Artificial Analysis Index, но cost-per-task в 17 раз ниже Opus-класса. Grok Imagine Video 1.5 (16 июня) — #1 video-модель в blind-тестах (SuperGrok $30/мес). Grok 4.3 API: $1.25/$2.50 за M токенов. Эксклюзивные данные X/Twitter в реальном времени. В ЕС — с середины июля.",
               "strength": "Opus-класс качества при 1/17 стоимости, данные X/Twitter, Grok Imagine Video #1",
               "features": [
                 "Grok 4.5 (8 июля 2026)",
@@ -217,7 +450,8 @@
                 "текст",
                 "код",
                 "соцсети",
-                "enterprise"
+                "enterprise",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "marketing",
@@ -232,12 +466,15 @@
               ],
               "pricing": "freemium",
               "rating": 4,
-              "recommendedFor": "Лучший для мониторинга соцсетей и трендов"
+              "recommendedFor": "Лучший для мониторинга соцсетей и трендов",
+              "status": "previous-generation",
+              "supersededBy": "xAI Grok 4.7",
+              "updated": "2026-12-10"
             },
             {
               "name": "Meta Muse Spark",
               "url": "https://ai.meta.com",
-              "description": "Muse Spark — проприетарная модель Meta Superintelligence Labs, заменившая Llama. Новая версия представлена 9 июля 2026. 3B+ пользователей через WhatsApp/Facebook/Instagram. Внутреннее потребление AI Meta — 73.7 трлн токенов/мес.",
+              "description": "Muse Spark — проприетарная модель Meta Superintelligence Labs, заменившая Llama. Новая версия представлена 9 июля 2026. 3B+ пользователей через WhatsApp/Facebook/Instagram. Внутреннее потребление AI Meta — 73.7 трлн токенов/мес. Новые модели Meta (октябрь 2026): Muse Wonder и Muse Spark Open, см. отдельные карточки.",
               "strength": "Meta экосистема (3B+ пользователей), разрыв с open source",
               "features": [
                 "Muse Spark v2 (9 июля 2026)",
@@ -266,7 +503,8 @@
               ],
               "pricing": "freemium",
               "rating": 4,
-              "recommendedFor": "Лучший для маркетинга в экосистеме Meta"
+              "recommendedFor": "Лучший для маркетинга в экосистеме Meta",
+              "updated": "2026-12-10"
             },
             {
               "name": "Microsoft MAI (MAI-Thinking-1 / MAI-Code-1-Flash)",
@@ -290,6 +528,146 @@
         {
           "name": "Китайские модели",
           "tools": [
+            {
+              "name": "DeepSeek V4.1-Flash-1017",
+              "url": "https://www.deepseek.com",
+              "description": "Обновление DeepSeek-V4.1-Flash от 17 октября 2026: по данным DeepSeek, лучше на задачах кодинга и агентов, быстрее решает задачи и выдаёт более короткие ответы. API-идентификатор не изменился (deepseek-flash); веса открыты на Hugging Face и ModelScope. По сообщению Bloomberg от 3 декабря, DeepSeek может ограничить будущие open-source релизы из-за киберрисков.",
+              "strength": "Быстрая открытая модель для кодинга и агентов",
+              "features": [
+                "V4.1-Flash-1017 (17 октября 2026)",
+                "Открытые веса",
+                "API-модель deepseek-flash"
+              ],
+              "tags": [
+                "текст",
+                "код",
+                "open-source",
+                "бюджетный"
+              ],
+              "businessUse": [
+                "development"
+              ],
+              "businessFocus": "Недорогая модель для кодинга и агентных сценариев.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Кодинг и агенты при ограниченном бюджете",
+              "sources": [
+                "https://api-docs.deepseek.com/news/news261017/",
+                "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+                "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-concerns"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "GLM-5.3 / GLM-5.3-Flash (Z.ai)",
+              "url": "https://z.ai",
+              "description": "GLM-5.3 вышла 14 августа 2026; веса GLM-5.3-Flash опубликованы 26 августа, веса GLM-5.3 — 28 августа (Hugging Face). Кастомная лицензия: широкие права на использование и изменение, но операторы MaaS с годовой выручкой свыше $10 млрд должны пройти проверку безопасности Z.ai.",
+              "strength": "Открытые веса для агентного кодинга; Flash-версия для дешёвого инференса",
+              "features": [
+                "GLM-5.3 (14 августа 2026)",
+                "GLM-5.3-Flash (веса 26 августа)",
+                "Открытые веса GLM-5.3 (28 августа)"
+              ],
+              "tags": [
+                "текст",
+                "код",
+                "open-source",
+                "агенты"
+              ],
+              "businessUse": [
+                "development"
+              ],
+              "businessFocus": "Открытая модель для агентного кодинга.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Агентный кодинг на открытых весах",
+              "sources": [
+                "https://huggingface.co/zai-org/GLM-5.3",
+                "https://z.ai/blog/glm-5.3-flash"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Alibaba Qwen3.8 / Qwen 4",
+              "url": "https://qwen.ai",
+              "description": "Qwen3.8-Max (4 августа 2026) — крупнейшая модель Alibaba на тот момент; веса Qwen3.8-2.4T-A95B открыты (MoE 2,4 трлн параметров, 95 млрд активных, нативный контекст 262 144 токена, только текст) по лицензии Qwen3.8-Max License. Qwen4-35B-A3B (4 декабря) — мультимодальная MoE-модель для устройств, контекст 1M, лицензия Apache-2.0. Qwen4-Max — только через API, без опубликованных весов.",
+              "strength": "Открытые веса от флагмана (Qwen3.8) до локальной модели (Qwen4-35B-A3B)",
+              "features": [
+                "Qwen3.8-Max (4 августа 2026)",
+                "Qwen3.8-2.4T-A95B — открытые веса",
+                "Qwen4-35B-A3B (4 декабря), Apache-2.0",
+                "Qwen4-Max — только API"
+              ],
+              "context": "262 144 токена (Qwen3.8-2.4T-A95B), 1M (Qwen4-35B-A3B)",
+              "tags": [
+                "текст",
+                "код",
+                "open-source",
+                "мультимодальность"
+              ],
+              "businessUse": [
+                "development",
+                "analytics"
+              ],
+              "businessFocus": "Открытые модели для self-hosted и локальных агентных сценариев.",
+              "roles": [
+                "developer",
+                "analyst"
+              ],
+              "pricing": "free",
+              "recommendedFor": "Self-hosted и локальные сценарии",
+              "sources": [
+                "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+                "https://www.theverge.com/ai-artificial-intelligence/974342/alibaba-qwen-max-open-weight-ai",
+                "https://huggingface.co/blog/qwen4",
+                "https://github.com/QwenLM/Qwen4"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Moonshot Kimi K3",
+              "url": "https://www.kimi.com",
+              "description": "Kimi K3 (июль 2026) вышла в открытых весах на Hugging Face: MoE на 2,8 трлн параметров (104 млрд активных), нативное зрение, контекст 1 048 576 токенов. Лицензия разрешает использование, дообучение, распространение и продажу, но провайдерам MaaS с выручкой свыше $20 млн за 12 месяцев нужно отдельное соглашение с Moonshot. API: $3 за 1M входных, $15 за 1M выходных токенов.",
+              "strength": "Открытая frontier-модель с нативным зрением и контекстом 1M токенов",
+              "features": [
+                "Открытые веса (Hugging Face)",
+                "2,8T параметров, 104B активных",
+                "Нативное зрение",
+                "Контекст 1 048 576 токенов",
+                "API $3/$15"
+              ],
+              "context": "1 048 576 токенов",
+              "multimodal": "Текст, изображения",
+              "apiPrice": "за 1M tok: $3/$15 (кэш $0.30)",
+              "tags": [
+                "текст",
+                "код",
+                "изображения",
+                "open-source",
+                "агенты"
+              ],
+              "businessUse": [
+                "development",
+                "analytics"
+              ],
+              "businessFocus": "Открытая модель для self-hosted и API-сценариев; перед коммерческим использованием проверьте условия лицензии.",
+              "roles": [
+                "developer",
+                "analyst"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Команды, которым нужны открытые веса уровня frontier",
+              "sources": [
+                "https://huggingface.co/moonshotai/Kimi-K3",
+                "https://www.bloomberg.com/news/articles/2026-07-27/china-s-moonshot-to-release-breakthrough-ai-model-for-download",
+                "https://www.kimi.com/news/kimi-k3-open-source"
+              ],
+              "updated": "2026-12-10"
+            },
             {
               "name": "Xiaomi MiMo-V2-Pro",
               "url": "https://github.com/XiaomiMiMo",
@@ -351,7 +729,7 @@
             {
               "name": "Qwen3.7 Max / Qwen3.7 Plus / Qwen3.6 27B",
               "url": "https://qwen.ai",
-              "description": "Qwen3.7 Max — flagship Alibaba, 1M токенов, GPQA 92.4%, SWE-bench Pro 60.6%. Qwen 3.5 397B-A17B — open-weight (GPQA 88.4%, AIME 91.3%). Qwen3-Coder 80B/30B (Apache 2.0) — локальный агентный кодинг. Qwen Code — агентный CLI.",
+              "description": "Предыдущее поколение: с августа 2026 вышли Qwen3.8 и Qwen 4, см. отдельную карточку. Qwen3.7 Max — flagship Alibaba, 1M токенов, GPQA 92.4%, SWE-bench Pro 60.6%. Qwen 3.5 397B-A17B — open-weight (GPQA 88.4%, AIME 91.3%). Qwen3-Coder 80B/30B (Apache 2.0) — локальный агентный кодинг. Qwen Code — агентный CLI.",
               "strength": "14% OpenRouter. Hybrid thinking. MCP support.",
               "features": [
                 "Qwen3.7 Max (GPQA 92.4%)",
@@ -365,7 +743,8 @@
                 "код",
                 "reasoning",
                 "бюджетный",
-                "api"
+                "api",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "development",
@@ -380,25 +759,29 @@
               "pricing": "free",
               "rating": 4,
               "recommendedFor": "Лучший для интеграции через MCP",
-              "context": "1M (Qwen3.7 Max)"
+              "context": "1M (Qwen3.7 Max)",
+              "status": "previous-generation",
+              "supersededBy": "Alibaba Qwen3.8 / Qwen 4",
+              "updated": "2026-12-10"
             },
             {
               "name": "Kimi K2.7-Code / K2.6 (Moonshot)",
               "url": "https://kimi.ai",
-              "description": "Kimi K2.7-Code (июнь 2026) — open-source модель для software engineering, −30% стоимости reasoning-токенов против K2.6. K2.6 Agent Swarm — до 300 суб-агентов и 4000 шагов на прогон. MoonViT-3D (400M) — visual-to-code. 1M контекст. Kimi K3 анонсирован.",
+              "description": "Предыдущее поколение: Kimi K3 вышла в открытых весах в июле 2026, см. отдельную карточку. Kimi K2.7-Code (июнь 2026) — open-source модель для software engineering, −30% стоимости reasoning-токенов против K2.6. K2.6 Agent Swarm — до 300 суб-агентов и 4000 шагов на прогон. MoonViT-3D (400M) — visual-to-code. 1M контекст. Kimi K3 уже вышла в открытых весах.",
               "strength": "Agent Swarm до 300 суб-агентов, open-source SWE-специализация, 1M контекст",
               "features": [
                 "K2.7-Code (июнь 2026, open source)",
                 "Agent Swarm: 300 суб-агентов",
                 "MoonViT-3D visual-to-code",
                 "1M Context",
-                "Kimi K3 анонсирован"
+                "Kimi K3 вышла (открытые веса)"
               ],
               "tags": [
                 "текст",
                 "код",
                 "reasoning",
-                "бюджетный"
+                "бюджетный",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "analytics",
@@ -412,7 +795,10 @@
               ],
               "pricing": "freemium",
               "rating": 5,
-              "recommendedFor": "Лучший для работы с длинными документами"
+              "recommendedFor": "Лучший для работы с длинными документами",
+              "status": "previous-generation",
+              "supersededBy": "Moonshot Kimi K3",
+              "updated": "2026-12-10"
             },
             {
               "name": "MiniMax M3 / M2.5",
@@ -473,7 +859,7 @@
             {
               "name": "GLM-5.2 (Z.ai / Zhipu)",
               "url": "https://z.ai",
-              "description": "GLM-5.2 (середина июня 2026) — 753B/40B MoE, MIT-лицензия, 1M контекст. SWE-bench Pro 62.1% (выше GPT-5.5), Terminal-Bench 81.0%, GPQA 91.2%. Цена ~$1.40/$4.40 за M токенов (~1/6 GPT-5.5). Обучена на Huawei Ascend 910B. Самая быстрая адопция в истории Vercel: 27x рост токенов и 80x рост клиентов за первую неделю.",
+              "description": "Предыдущее поколение: в августе 2026 вышла GLM-5.3, см. отдельную карточку. GLM-5.2 (середина июня 2026) — 753B/40B MoE, MIT-лицензия, 1M контекст. SWE-bench Pro 62.1% (выше GPT-5.5), Terminal-Bench 81.0%, GPQA 91.2%. Цена ~$1.40/$4.40 за M токенов (~1/6 GPT-5.5). Обучена на Huawei Ascend 910B. Самая быстрая адопция в истории Vercel: 27x рост токенов и 80x рост клиентов за первую неделю.",
               "strength": "SWE-bench Pro выше GPT-5.5 при 1/6 цены, MIT-лицензия без региональных ограничений",
               "features": [
                 "753B/40B MoE, MIT",
@@ -485,7 +871,8 @@
               "tags": [
                 "текст",
                 "код",
-                "мультимодальность"
+                "мультимодальность",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "development",
@@ -498,7 +885,10 @@
               ],
               "pricing": "freemium",
               "rating": 5,
-              "recommendedFor": "Лучшее соотношение цена/качество для агентного кодинга"
+              "recommendedFor": "Лучшее соотношение цена/качество для агентного кодинга",
+              "status": "previous-generation",
+              "supersededBy": "GLM-5.3 / GLM-5.3-Flash (Z.ai)",
+              "updated": "2026-12-10"
             },
             {
               "name": "Doubao / Seed (ByteDance)",
@@ -534,6 +924,148 @@
         {
           "name": "Open Source (Запад)",
           "tools": [
+            {
+              "name": "Amazon Ergo (open weights)",
+              "url": "https://www.aboutamazon.com/amazon-ergo",
+              "description": "Amazon Ergo (1 декабря 2026) — первая модель Amazon с открытыми весами (Hugging Face, Amazon-FMR/Ergo). Лицензия Amazon Ergo Open-Weights License разрешает запуск, дообучение, изменение и коммерческое использование, в том числе вне AWS; отдельное письменное соглашение требуется только бизнесу «модель как сервис» с выручкой аффилированных лиц свыше $20 млн за 12 месяцев.",
+              "strength": "Открытая модель Amazon для запуска у себя или в AWS",
+              "features": [
+                "Первая open-weights модель Amazon",
+                "Свободное коммерческое использование",
+                "Self-hosting вне AWS разрешён"
+              ],
+              "tags": [
+                "текст",
+                "open-source",
+                "enterprise"
+              ],
+              "businessUse": [
+                "development"
+              ],
+              "businessFocus": "Открытая модель для корпоративного запуска.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "free",
+              "recommendedFor": "Корпоративный self-hosting",
+              "sources": [
+                "https://www.aboutamazon.com/amazon-ergo",
+                "https://huggingface.co/Amazon-FMR/Ergo",
+                "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Thinking Machines Inkling",
+              "url": "https://thinkingmachines.ai",
+              "description": "Inkling (15 июля 2026) — первая открытая модель Thinking Machines Lab: мультимодальная MoE на 975 млрд параметров (41 млрд активных), вход текст, изображения и аудио, контекст до 1M токенов, лицензия Apache 2.0. Для self-hosting нужно около 2 ТБ VRAM в BF16 или примерно 600 ГБ с NVFP4.",
+              "strength": "Открытая мультимодальная модель с лицензией Apache 2.0",
+              "features": [
+                "Inkling (15 июля 2026)",
+                "975B параметров, 41B активных",
+                "Текст, изображения, аудио на входе",
+                "Apache 2.0"
+              ],
+              "context": "до 1M токенов",
+              "multimodal": "Вход: текст, изображения, аудио",
+              "tags": [
+                "текст",
+                "аудио",
+                "изображения",
+                "open-source",
+                "мультимодальность"
+              ],
+              "businessUse": [
+                "development",
+                "analytics"
+              ],
+              "businessFocus": "Открытая модель для компаний с собственной GPU-инфраструктурой.",
+              "roles": [
+                "developer",
+                "researcher"
+              ],
+              "pricing": "free",
+              "recommendedFor": "Команды с собственной GPU-инфраструктурой",
+              "sources": [
+                "https://thinkingmachines.ai/model-card/inkling/",
+                "https://www.wired.com/story/thinking-machines-lab-releases-its-first-model-inkling/"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Meta Muse Spark Open / Muse Glimmer 30B",
+              "url": "https://research.meta.ai",
+              "description": "Muse Spark Open (15 октября 2026) — открытая MoE-модель Meta на 816 млрд параметров (42 млрд активных), оптимизирована для Apple silicon через MLX; официальный чекпойнт NVFP4 требует два Mac Studio M5 Ultra по 512 ГБ или четыре по 256 ГБ. Muse Glimmer 30B (август) — открытые веса на Hugging Face под Apache 2.0; отдельная Usage Policy Meta содержит запреты на использование.",
+              "strength": "Открытые модели Meta: от 30B для устройств до 816B для кластера Mac",
+              "features": [
+                "Muse Spark Open 816B/42B (15 октября 2026)",
+                "Muse Glimmer 30B, Apache 2.0 (август)",
+                "MLX для Apple silicon"
+              ],
+              "tags": [
+                "текст",
+                "код",
+                "open-source",
+                "агенты"
+              ],
+              "businessUse": [
+                "development"
+              ],
+              "businessFocus": "Открытые модели для локального запуска.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "free",
+              "recommendedFor": "Локальный запуск на собственном оборудовании",
+              "sources": [
+                "https://research.meta.ai/blog/muse-spark-open",
+                "https://dev.meta.ai/docs/muse-spark-open/hardware-platforms",
+                "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+                "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Mistral Large 4 «Le Chonk» (open weight)",
+              "url": "https://mistral.ai",
+              "description": "Mistral Large 4 (6 октября 2026) — мультимодальная MoE-модель на 1,05 трлн параметров (около 52 млрд активных), контекст 1M токенов, вход текст и изображения. Веса опубликованы по Mistral Ecosystem Open-Weight License: бесплатное использование и дообучение, коммерческое применение разрешено, для бизнеса «модель как сервис» нужна отдельная лицензия. API: $0.70 за 1M входных, $2.10 за 1M выходных токенов.",
+              "strength": "Крупнейшая открытая модель европейского разработчика",
+              "features": [
+                "Large 4 (6 октября 2026)",
+                "Открытые веса (октябрь)",
+                "1,05T параметров, ~52B активных",
+                "Контекст 1M",
+                "API $0.70/$2.10"
+              ],
+              "context": "1M токенов",
+              "multimodal": "Вход: текст, изображения",
+              "apiPrice": "за 1M tok: $0.70/$2.10",
+              "tags": [
+                "текст",
+                "код",
+                "изображения",
+                "open-source",
+                "enterprise"
+              ],
+              "businessUse": [
+                "development",
+                "analytics"
+              ],
+              "businessFocus": "Открытые веса для компаний, которым важны европейский вендор и self-hosting.",
+              "roles": [
+                "developer",
+                "analyst"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Self-hosted сценарии и EU compliance",
+              "sources": [
+                "https://mistral.ai/news/mistral-large-4-oss/",
+                "https://docs.mistral.ai/models/mistral-large-4-0",
+                "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+                "https://techcrunch.com/2026/10/06/mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals/"
+              ],
+              "updated": "2026-12-10"
+            },
             {
               "name": "Gemma 4 (Google)",
               "url": "https://ai.google.dev/gemma",
@@ -591,7 +1123,7 @@
             {
               "name": "Mistral Large 3 / Codestral",
               "url": "https://mistral.ai",
-              "description": "Mistral Medium 3.5 — актуальный европейский флагман. Codestral — специализированная модель для кода. Mistral Vibe Pro ($14.99/мес) — потребительский продукт. Сильная позиция в EU compliance.",
+              "description": "Предыдущее поколение: в октябре 2026 вышла Mistral Large 4, см. отдельную карточку. Mistral Medium 3.5 — актуальный европейский флагман. Codestral — специализированная модель для кода. Mistral Vibe Pro ($14.99/мес) — потребительский продукт. Сильная позиция в EU compliance.",
               "strength": "Европейский лидер. Codestral для кода. EU compliance.",
               "features": [
                 "Mistral Medium 3.5",
@@ -603,7 +1135,8 @@
                 "текст",
                 "код",
                 "enterprise",
-                "open-source"
+                "open-source",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "development",
@@ -617,13 +1150,49 @@
               ],
               "pricing": "freemium",
               "rating": 4,
-              "recommendedFor": "Лучший выбор для EU compliance"
+              "recommendedFor": "Лучший выбор для EU compliance",
+              "status": "previous-generation",
+              "supersededBy": "Mistral Large 4 «Le Chonk» (open weight)",
+              "updated": "2026-12-10"
             }
           ]
         },
         {
           "name": "Генерация изображений",
           "tools": [
+            {
+              "name": "OpenAI GPT-Image-2.5 (Flare / Sunburst)",
+              "url": "https://openai.com",
+              "description": "GPT-Image-2.5 (8 сентября 2026): две модели в API — Flare для быстрой повседневной генерации и Sunburst для точного редактирования. Цена за 1M токенов: $5 текст на входе, $8 изображение на входе, $30 изображение на выходе; пакетный режим для изображений на выходе — $15. В ChatGPT — Images 2.5.",
+              "strength": "Генерация (Flare) и точное редактирование (Sunburst) изображений",
+              "features": [
+                "GPT-Image-2.5 Flare",
+                "GPT-Image-2.5 Sunburst",
+                "ChatGPT Images 2.5"
+              ],
+              "apiPrice": "за 1M tok: текст $5, изображение вход $8, выход $30",
+              "tags": [
+                "изображения",
+                "контент",
+                "дизайн"
+              ],
+              "businessUse": [
+                "marketing",
+                "design"
+              ],
+              "businessFocus": "Генерация и редактирование изображений для маркетинга и дизайна.",
+              "roles": [
+                "designer",
+                "marketer"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Маркетинговые изображения и точное редактирование",
+              "sources": [
+                "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare",
+                "https://openai.com/index/introducing-chatgpt-images-2-5/"
+              ],
+              "updated": "2026-12-10"
+            },
             {
               "name": "Midjourney V8.1",
               "url": "https://midjourney.com",
@@ -657,7 +1226,7 @@
             {
               "name": "DALL-E 3 / Images 2.0",
               "url": "https://openai.com/dall-e",
-              "description": "DALL-E 3 интегрирован в ChatGPT. Images 2.0 — новый движок OpenAI для генерации изображений.",
+              "description": "Предыдущее поколение: в сентябре 2026 вышла GPT-Image-2.5, см. отдельную карточку. DALL-E 3 интегрирован в ChatGPT. Images 2.0 — новый движок OpenAI для генерации изображений.",
               "strength": "Интеграция с ChatGPT. Точное следование промптам.",
               "features": [
                 "ChatGPT Integration",
@@ -667,7 +1236,8 @@
               "tags": [
                 "изображения",
                 "дизайн",
-                "контент"
+                "контент",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "design",
@@ -681,7 +1251,10 @@
               ],
               "pricing": "freemium",
               "rating": 4,
-              "recommendedFor": "Лучший для быстрой генерации в ChatGPT"
+              "recommendedFor": "Лучший для быстрой генерации в ChatGPT",
+              "status": "previous-generation",
+              "supersededBy": "OpenAI GPT-Image-2.5 (Flare / Sunburst)",
+              "updated": "2026-12-10"
             },
             {
               "name": "Stable Diffusion 4 / SDXL",
@@ -1109,7 +1682,7 @@
       "subtitle": "Действия и автоматизация",
       "shortTitle": "Действия и автоматизация",
       "shortDesc": "Выполнение задач, автономная работа",
-      "description": "Агентные системы выполняют действия автономно: пишут код, управляют браузером, создают контент. К июлю 2026 агенты — mainstream: Windsurf стал Devin Desktop (Cognition), Claude Code перешёл на Sonnet 5/Fable 5, GitHub Copilot ввёл flex billing, корпорации нормируют расходы на AI-инструменты (Tesla $200/нед, Uber $1500/мес).",
+      "description": "Агентные системы выполняют действия автономно: пишут код, управляют браузером, создают контент. К июлю 2026 агенты — mainstream: Windsurf стал Devin Desktop (Cognition), Claude Code перешёл на Sonnet 5/Fable 5, GitHub Copilot ввёл flex billing, корпорации нормируют расходы на AI-инструменты (Tesla $200/нед, Uber $1500/мес). Обновление на декабрь 2026: OpenAI Codex, Claude Ship, Grok Build (бывший Cursor, с 30 ноября), OpenAI dots, Meta Muse Code.",
       "color": "#a78bfa",
       "image": "",
       "categories": [
@@ -1117,9 +1690,143 @@
           "name": "Кодинг",
           "tools": [
             {
+              "name": "Meta Muse Code",
+              "url": "https://dev.meta.ai/products/muse-code",
+              "description": "Muse Code (5 августа 2026) — кодинговый агент Meta для больших кодовых баз. Подписка: Everyday $5, High $15, Power $50, Maximum $200 в месяц; в планах доступны Muse Spark, Muse Wonder и Muse Image, на старших уровнях Muse Wonder Full. Для высокого объёма задач есть Muse Ember.",
+              "strength": "Кодинговый агент Meta с подпиской от $5 в месяц",
+              "features": [
+                "Запуск 5 августа 2026",
+                "Тарифы $5, $15, $50, $200 в месяц",
+                "Muse Wonder и Muse Ember"
+              ],
+              "tags": [
+                "код",
+                "агенты",
+                "CLI"
+              ],
+              "businessUse": [
+                "development"
+              ],
+              "businessFocus": "Кодинговый агент для разработчиков в экосистеме Meta.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "$5–200/mo",
+              "recommendedFor": "Разработчики, которые хотят попробовать агента Meta",
+              "sources": [
+                "https://techcrunch.com/2026/08/05/meta-launches-muse-code-an-ai-agent-for-large-code-bases/",
+                "https://dev.meta.ai/products/muse-code"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Claude Ship (Anthropic)",
+              "url": "https://claude.com/product/claude-ship",
+              "description": "Claude Ship (23 ноября 2026, бета) — набор Anthropic для GitHub-процесса: Code Review ищет проблемы в pull request, PR Steward исправляет упавшие проверки, конфликты и замечания, Claude Approvals одобряет изменения по политике команды. Доступен в бете клиентам Claude Team и Enterprise, использующим GitHub.",
+              "strength": "Автоматизация ревью, правок и одобрения pull request",
+              "features": [
+                "Code Review",
+                "PR Steward",
+                "Claude Approvals",
+                "Бета для Team и Enterprise (GitHub)"
+              ],
+              "tags": [
+                "код",
+                "агенты",
+                "enterprise"
+              ],
+              "businessUse": [
+                "development",
+                "automation"
+              ],
+              "businessFocus": "Ускорение цикла pull request в командах разработки.",
+              "roles": [
+                "developer",
+                "manager"
+              ],
+              "pricing": "paid",
+              "recommendedFor": "Команды на GitHub с политикой согласования изменений",
+              "sources": [
+                "https://claude.com/resources/articles/introducing-claude-ship",
+                "https://code.claude.com/docs/en/claude-ship",
+                "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "Grok Build (бывший Cursor)",
+              "url": "https://grok.com",
+              "description": "SpaceX закрыла сделку по Cursor 15 августа 2026; 30 ноября Cursor стал десктопным приложением Grok Build (IDE и агентные сессии без изменений), терминальный Grok Build TUI получил агент Cursor и сторонние модели. Тарифы: Free $0, Plus $8, Premium $30, Super $100, Ultra $200 в месяц. В план входят модели Grok 4.7, 4.6, 4.5 и Composer 2.5; сторонние модели (в том числе Anthropic) доступны с Premium по API-ценам. OpenAI 28 августа уведомила SpaceX о прекращении поставок своих моделей в Cursor (срок 12 ноября, затем доступ временно продлён), но 2 декабря стороны заключили новое соглашение: модели OpenAI остаются доступны в Grok Build.",
+              "strength": "AI-IDE и терминальный агент с моделями Grok, Anthropic, OpenAI и Google",
+              "features": [
+                "Бывший Cursor, переименован 30 ноября 2026",
+                "Composer 2.5",
+                "Cloud Agents и Automations (с Premium)",
+                "Модели OpenAI остаются (соглашение от 2 декабря)",
+                "Тарифы $8–$200 в месяц"
+              ],
+              "tags": [
+                "код",
+                "IDE",
+                "агенты"
+              ],
+              "businessUse": [
+                "development"
+              ],
+              "businessFocus": "AI-IDE для разработчиков и команд.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "$8–200/mo",
+              "recommendedFor": "Разработчики, которым нужна IDE с несколькими провайдерами моделей",
+              "sources": [
+                "https://grok.com/news/cursor-is-now-grok-build",
+                "https://techcrunch.com/2026/08/15/spacex-officially-closes-its-cursor-acquisition/",
+                "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+                "https://grok.com/pricing",
+                "https://cursor.com/docs/models-and-pricing"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
+              "name": "OpenAI Codex",
+              "url": "https://openai.com/codex/",
+              "description": "Codex — агент OpenAI для разработки: CLI, облачные задачи и интеграции. Последний стабильный CLI 0.174.0 (4 декабря 2026): codex --cloud и codex resume --cloud, единый список локальных и облачных задач, /diff рядом с чатом. Входит в планы ChatGPT: Free и Go (ограниченная проба), Plus, Pro ($100 в месяц), Business (от $20 за место при годовой оплате), Enterprise. Agents API (10 сентября, public beta) даёт тот же harness как управляемый сервис.",
+              "strength": "Агент для кода, входящий в подписку ChatGPT, с локальными и облачными задачами",
+              "features": [
+                "CLI 0.174.0 (4 декабря 2026)",
+                "Облачные задачи из терминала",
+                "Входит в планы ChatGPT",
+                "Agents API (public beta)",
+                "Работа на моделях GPT-6"
+              ],
+              "tags": [
+                "код",
+                "агенты",
+                "CLI"
+              ],
+              "businessUse": [
+                "development",
+                "automation"
+              ],
+              "businessFocus": "Агентная разработка для команд, уже использующих ChatGPT.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "freemium",
+              "recommendedFor": "Разработчики с подпиской ChatGPT",
+              "sources": [
+                "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+                "https://chatgpt.com/codex/pricing/",
+                "https://openai.com/codex/",
+                "https://openai.com/index/introducing-the-agents-api/"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
               "name": "Cursor 3.0",
               "url": "https://cursor.com",
-              "description": "Cursor 3.0 — AI-first IDE. Background agents, multi-file editing, интеграция с Claude и GPT. В июне 2026 обновлены тарифы Teams и приобретён Continue.dev. Composer 3 анонсирован.",
+              "description": "Предыдущее поколение: с 30 ноября 2026 продукт называется Grok Build, см. отдельную карточку. Cursor куплен SpaceX (сделка закрыта 15 августа). Cursor 3.0 — AI-first IDE. Background agents, multi-file editing, интеграция с Claude и GPT. В июне 2026 обновлены тарифы Teams и приобретён Continue.dev. Composer 3 анонсирован.",
               "strength": "AI-first IDE. Background agents. Multi-file editing.",
               "features": [
                 "Background Agents",
@@ -1131,7 +1838,8 @@
               "tags": [
                 "код",
                 "IDE",
-                "агенты"
+                "агенты",
+                "предыдущее поколение"
               ],
               "businessUse": [
                 "development"
@@ -1142,7 +1850,10 @@
               ],
               "pricing": "$20/mo",
               "rating": 5,
-              "recommendedFor": "Лучшая AI IDE для разработчиков"
+              "recommendedFor": "Лучшая AI IDE для разработчиков",
+              "status": "previous-generation",
+              "supersededBy": "Grok Build (бывший Cursor)",
+              "updated": "2026-12-10"
             },
             {
               "name": "Devin 2.2 (Cognition)",
@@ -1175,7 +1886,7 @@
             {
               "name": "Claude Code",
               "url": "https://docs.anthropic.com/claude-code",
-              "description": "Claude Code — CLI-агент Anthropic, теперь на базе Sonnet 5 и Fable 5 (credit-billed). Dreaming, multi-agent orchestration, 1M контекст. Часть продуктовой линейки: Claude Cowork, Claude for Chrome, Claude Science (30 июня 2026).",
+              "description": "Claude Code — CLI-агент Anthropic, теперь на базе Sonnet 5 и Fable 5 (credit-billed). Dreaming, multi-agent orchestration, 1M контекст. Часть продуктовой линейки: Claude Cowork, Claude for Chrome, Claude Science (30 июня 2026). На 10.12.2026 последняя версия — v2.1.341 (9 декабря); входит в Pro ($17 в месяц при годовой оплате, $20 помесячно), Max ($100) и Ultra ($200), а также в Team и Enterprise. На Pro и Team Standard по умолчанию Opus 5.5. Claude Ship (ноябрь 2026) — автоматизация pull request, см. отдельную карточку.",
               "strength": "CLI-first. Dreaming. 1M контекст. Multi-agent.",
               "features": [
                 "Sonnet 5 / Fable 5",
@@ -1200,12 +1911,18 @@
               ],
               "pricing": "paid",
               "rating": 5,
-              "recommendedFor": "Лучший CLI-агент для автономной разработки"
+              "recommendedFor": "Лучший CLI-агент для автономной разработки",
+              "sources": [
+                "https://code.claude.com/docs/en/changelog",
+                "https://claude.com/pricing",
+                "https://claude.com/changelog/claude-opus-5-5"
+              ],
+              "updated": "2026-12-10"
             },
             {
               "name": "GitHub Copilot (Agent Mode)",
               "url": "https://github.com/features/copilot",
-              "description": "GitHub Copilot Agent Mode — автономное выполнение задач в GitHub. Coding agent в PR, Issues. В июне–июле 2026 введены live flex billing и план Max ($100/мес).",
+              "description": "GitHub Copilot Agent Mode — автономное выполнение задач в GitHub. Coding agent в PR, Issues. В июне–июле 2026 введены live flex billing и план Max ($100/мес). В ноябре 2026 добавлена функция Fusion (веб, мобильное приложение и Visual Studio) с уровнями усилия Standard, High и Max и новыми моделями; в VS Code — Browser Use, Inbox mode.",
               "strength": "GitHub интеграция. Agent Mode. Coding в PR.",
               "features": [
                 "Agent Mode",
@@ -1228,7 +1945,12 @@
               ],
               "pricing": "$19–100/mo",
               "rating": 4,
-              "recommendedFor": "Лучший для команд на GitHub"
+              "recommendedFor": "Лучший для команд на GitHub",
+              "sources": [
+                "https://blog.github.com/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models/",
+                "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+              ],
+              "updated": "2026-12-10"
             },
             {
               "name": "Devin Desktop (ex-Windsurf)",
@@ -1316,7 +2038,7 @@
             {
               "name": "Google Antigravity 2.0",
               "url": "https://antigravity.google",
-              "description": "Antigravity 2.0 — агентный IDE Google на базе Gemini 3.5 Flash. Автономные агенты с browser-контролем, артефакты, параллельные воркспейсы.",
+              "description": "Antigravity 2.0 — агентный IDE Google на базе Gemini 3.5 Flash. Автономные агенты с browser-контролем, артефакты, параллельные воркспейсы. На 10.12.2026 в Antigravity доступны модели Gemini 4: Hydrogen в бесплатном плане, Neon и Carbon в Google AI Pro ($19.99 в месяц) и Ultra ($99.99 и $199.99); команды — через Gemini Enterprise от $30 за место. Режим /swarm (preview) запускает несколько агентов.",
               "strength": "Google экосистема, Gemini 3.5 Flash + Computer Use, бесплатный доступ.",
               "features": [
                 "Agentic IDE",
@@ -1338,13 +2060,52 @@
               ],
               "pricing": "free",
               "rating": 4,
-              "recommendedFor": "Лучший бесплатный агентный IDE в экосистеме Google"
+              "recommendedFor": "Лучший бесплатный агентный IDE в экосистеме Google",
+              "sources": [
+                "https://antigravity.google/pricing/",
+                "https://antigravity.google/docs/models/",
+                "https://antigravity.google/docs/swarm/"
+              ],
+              "updated": "2026-12-10"
             }
           ]
         },
         {
           "name": "Браузер и автоматизация",
           "tools": [
+            {
+              "name": "OpenAI dots",
+              "url": "https://openai.com/index/introducing-dots/",
+              "description": "Dots (29 сентября 2026) — постоянно работающие агенты OpenAI с собственным облачным компьютером: учатся на обратной связи, работают над целями круглосуточно, подключаются к 4000+ приложений через плагины; доступны через ChatGPT, Slack и Teams, есть голосовой режим. Работают на GPT-6 Astra, с 3 ноября также на GPT-6.1 Terra. С 2 декабря доступны в ChatGPT Plus, Pro, Business Standard и Business Premium, для Enterprise включены по умолчанию.",
+              "strength": "Проактивный личный и рабочий агент внутри ChatGPT, Slack и Teams",
+              "features": [
+                "Собственный облачный компьютер",
+                "4000+ приложений через плагины",
+                "ChatGPT, Slack, Teams",
+                "Доступны с ChatGPT Plus (2 декабря)"
+              ],
+              "tags": [
+                "агенты",
+                "автоматизация",
+                "enterprise"
+              ],
+              "businessUse": [
+                "automation",
+                "strategy"
+              ],
+              "businessFocus": "Делегирование постоянных рабочих задач агенту.",
+              "roles": [
+                "manager",
+                "analyst"
+              ],
+              "pricing": "paid",
+              "recommendedFor": "Руководители и аналитики, которым нужен проактивный помощник",
+              "sources": [
+                "https://openai.com/index/introducing-dots/",
+                "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+              ],
+              "updated": "2026-12-10"
+            },
             {
               "name": "Manus",
               "url": "https://manus.im",
@@ -1600,7 +2361,7 @@
             {
               "name": "Nano Banana 2/3/Pro (Google)",
               "url": "https://gemini.google.com",
-              "description": "Nano Banana — генерация изображений в Gemini. Nano Banana 2 Lite (июнь 2026) — самая быстрая и дешёвая image-модель Gemini. Версии 2, 3, Pro для разных задач.",
+              "description": "Nano Banana — генерация изображений в Gemini. Nano Banana 2 Lite (июнь 2026) — самая быстрая и дешёвая image-модель Gemini. Версии 2, 3, Pro для разных задач. Nano Banana 3 (8 декабря 2026): генерация PNG с прозрачным фоном и разделение плоского изображения на слои фона, объектов и текста.",
               "strength": "Интеграция с Gemini. Быстрая генерация.",
               "features": [
                 "Nano Banana 2 Lite (июнь 2026)",
@@ -1623,7 +2384,12 @@
               ],
               "pricing": "freemium",
               "rating": 4,
-              "recommendedFor": "Лучший для генерации изображений в Gemini"
+              "recommendedFor": "Лучший для генерации изображений в Gemini",
+              "sources": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+                "https://aistudio.google.com/docs/models/gemini-nano-banana-3"
+              ],
+              "updated": "2026-12-10"
             },
             {
               "name": "NotebookLM / Illuminate",
@@ -2707,7 +3473,7 @@
       "subtitle": "Инфраструктура и оркестрация",
       "shortTitle": "Инфраструктура и оркестрация",
       "shortDesc": "Создание AI-решений, интеграция",
-      "description": "Платформы для создания собственных AI-решений: no-code конструкторы, фреймворки разработки и протоколы стандартизации. Ключевое событие июля 2026 — финализация MCP-спецификации 2026-07-28: stateless-ядро, MCP Apps, extensions framework.",
+      "description": "Платформы для создания собственных AI-решений: no-code конструкторы, фреймворки разработки и протоколы стандартизации. Ключевое событие июля 2026 — финализация MCP-спецификации 2026-07-28: stateless-ядро, MCP Apps, extensions framework. Обновление на декабрь 2026: OpenAI Agents API (public beta с 10 сентября), Cloudflare Kitesurf; последняя финальная версия MCP остаётся 2026-07-28.",
       "color": "#fb923c",
       "image": "",
       "categories": [
@@ -2863,6 +3629,38 @@
           "name": "Фреймворки разработки",
           "tools": [
             {
+              "name": "OpenAI Agents API",
+              "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+              "description": "Agents API (10 сентября 2026, public beta) — управляемый сервис для облачных агентов на harness Codex: OpenAI ведёт сессии, оркестрацию, сжатие контекста и восстановление. Разработчик задаёт задачу, модель, инструменты и среду; агенты могут работать в песочницах OpenAI, на собственной инфраструктуре или в песочницах партнёров.",
+              "strength": "Длительные облачные агенты без собственной оркестрации",
+              "features": [
+                "Public beta с 10 сентября 2026",
+                "Harness Codex",
+                "Песочницы OpenAI, собственные и партнёрские",
+                "Восстановление после сбоев"
+              ],
+              "tags": [
+                "фреймворк",
+                "агенты",
+                "api"
+              ],
+              "businessUse": [
+                "development",
+                "automation"
+              ],
+              "businessFocus": "Платформа для запуска корпоративных агентов.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "paid",
+              "recommendedFor": "Команды, которые строят долгоживущих облачных агентов",
+              "sources": [
+                "https://openai.com/index/introducing-the-agents-api/",
+                "https://developers.openai.com/api/docs/guides/agents-api/overview"
+              ],
+              "updated": "2026-12-10"
+            },
+            {
               "name": "LangGraph / LangChain",
               "url": "https://langchain.com",
               "description": "LangGraph — фреймворк для stateful AI-агентов. LangChain — оркестрация LLM-цепочек.",
@@ -3002,7 +3800,7 @@
             {
               "name": "MCP (Model Context Protocol)",
               "url": "https://modelcontextprotocol.io",
-              "description": "MCP — стандартный протокол подключения AI к инструментам. Спецификация 2026-07-28 (финал 28 июля) — крупнейшая ревизия: stateless-ядро (без сессий и handshake), response caching, extensions framework, MCP Apps (интерактивные HTML-интерфейсы), редизайн Tasks, формальная политика депрекации (12 месяцев).",
+              "description": "MCP — стандартный протокол подключения AI к инструментам. Спецификация 2026-07-28 (финал 28 июля) — крупнейшая ревизия: stateless-ядро (без сессий и handshake), response caching, extensions framework, MCP Apps (интерактивные HTML-интерфейсы), редизайн Tasks, формальная политика депрекации (12 месяцев). На 10.12.2026 последняя финальная спецификация — 2026-07-28; релиз 2026-12-15 в плане MCP не подготовлен, следующий запланирован на 30 марта 2027.",
               "strength": "Стандарт индустрии. Spec 2026-07-28: stateless core + MCP Apps.",
               "features": [
                 "Industry Standard",
@@ -3026,7 +3824,12 @@
               ],
               "pricing": "free",
               "rating": 5,
-              "recommendedFor": "Стандарт для интеграции AI с инструментами"
+              "recommendedFor": "Стандарт для интеграции AI с инструментами",
+              "sources": [
+                "https://github.com/modelcontextprotocol/modelcontextprotocol/releases",
+                "https://plan.modelcontextprotocol.io/releases"
+              ],
+              "updated": "2026-12-10"
             },
             {
               "name": "A2A (Agent-to-Agent Protocol)",
@@ -3170,6 +3973,39 @@
         {
           "name": "MLOps и инфраструктура",
           "tools": [
+            {
+              "name": "Cloudflare Kitesurf",
+              "url": "https://developers.cloudflare.com/browser-run/kitesurf/",
+              "description": "Kitesurf (август 2026) — лёгкий браузер без состояния для AI-агентов, работает на Cloudflare Workers в изолятах V8 и поддерживает CDP для Puppeteer, Playwright и MCP-клиентов. По данным Cloudflare, использует в 3–7 раз меньше CPU и памяти, чем Chromium. Подходит для одноразового рендеринга страниц, извлечения HTML, скриншотов и PDF. Не поддерживает видео и WebGL, постоянные авторизованные сессии и реальные TLS-проверки от ботов. Код открыт.",
+              "strength": "Дешёвый облачный браузер для агентных сценариев",
+              "features": [
+                "Работает на Workers",
+                "CDP: Puppeteer, Playwright, MCP",
+                "Открытый код",
+                "Без видео, WebGL и постоянных сессий"
+              ],
+              "tags": [
+                "инфраструктура",
+                "агенты",
+                "open-source"
+              ],
+              "businessUse": [
+                "automation",
+                "development"
+              ],
+              "businessFocus": "Браузерная инфраструктура для агентов.",
+              "roles": [
+                "developer"
+              ],
+              "pricing": "paid",
+              "recommendedFor": "Агенты, которым нужен лёгкий рендеринг страниц",
+              "sources": [
+                "https://developers.cloudflare.com/browser-run/kitesurf/",
+                "https://blog.cloudflare.com/kitesurf/",
+                "https://blog.cloudflare.com/kitesurf-open-source/"
+              ],
+              "updated": "2026-12-10"
+            },
             {
               "name": "Hugging Face",
               "url": "https://huggingface.co",
@@ -3383,13 +4219,211 @@
       ],
       [
         "Ключевой тренд 2026",
-        "GPT-5.6, Sonnet 5 / Fable 5, GLM-5.2, Grok 4.5",
-        "Devin Desktop (ex-Windsurf), Claude Code, Cursor 3, GPT-5.6 ultra",
-        "MCP spec 2026-07-28 (stateless), A2A v1.0 в Linux Foundation"
+        "GPT-6.2, Claude Opus 5.5 / Fable 5.2, Gemini 4, Kimi K3, Qwen 4",
+        "Codex, Claude Code и Claude Ship, Grok Build (ex-Cursor), Antigravity, dots",
+        "MCP spec 2026-07-28, OpenAI Agents API, Cloudflare Kitesurf"
       ]
     ]
   },
   "timeline": [
+    {
+      "date": "2026-12-08",
+      "event": "Google Nano Banana 3",
+      "description": "Модель изображений Google генерирует PNG с прозрачным фоном и разделяет плоское изображение на слои фона, объектов и текста.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "date": "2026-12-04",
+      "event": "Qwen4-35B-A3B (Alibaba), Apache-2.0",
+      "description": "Мультимодальная MoE-модель для устройств, контекст 1M. Qwen4-Max остаётся только в API.",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Gemini 4 Live Translate; OpenAI и SpaceX договорились по Grok Build",
+      "description": "Google: перевод речи на 70+ языков, задержка до 2 секунд. OpenAI: после соглашения с SpaceX модели OpenAI остаются в Grok Build (бывший Cursor).",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "Amazon Ergo: открытые веса",
+      "description": "Первая модель Amazon с открытыми весами; лицензия разрешает коммерческое использование, в том числе вне AWS.",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Cursor становится Grok Build",
+      "description": "SpaceX и Cursor объединяют кодинговые продукты под брендом Grok Build; приложение Cursor становится десктопным приложением Grok Build.",
+      "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "date": "2026-11-23",
+      "event": "Anthropic Claude Ship",
+      "description": "Code Review, PR Steward и Claude Approvals для pull request на GitHub; бета для Team и Enterprise.",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship"
+    },
+    {
+      "date": "2026-11-17",
+      "event": "OpenAI GPT-6.2 Astra и Sol",
+      "description": "GPT-6.2 Astra: $8/$40 за 1M токенов, на 20% дешевле GPT-6 Astra; цены GPT-6.2 Sol сохранены ($2/$10).",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      "date": "2026-11-11",
+      "event": "Gemini 4 Carbon: публичный запуск",
+      "description": "Google открывает Gemini 4 Carbon широкой аудитории; API $4/$20 за 1M токенов, контекст 1M.",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    },
+    {
+      "date": "2026-11-09",
+      "event": "Claude Fable 5.2 и Mythos 5.2",
+      "description": "Одна модель в двух вариантах: Fable доступна всем, Mythos только организациям после верификации. $8/$40 за 1M токенов.",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    },
+    {
+      "date": "2026-10-27",
+      "event": "OpenAI GPT-6.1 Terra",
+      "description": "Модель среднего уровня: $1/$5 за 1M токенов.",
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra"
+    },
+    {
+      "date": "2026-10-17",
+      "event": "DeepSeek-V4.1-Flash-1017",
+      "description": "Обновление V4.1-Flash: лучше кодинг и агентные задачи, короче ответы; открытые веса.",
+      "url": "https://api-docs.deepseek.com/news/news261017/"
+    },
+    {
+      "date": "2026-10-15",
+      "event": "Meta Muse Spark Open",
+      "description": "Открытая MoE-модель на 816B параметров (42B активных), оптимизирована для Apple silicon.",
+      "url": "https://research.meta.ai/blog/muse-spark-open"
+    },
+    {
+      "date": "2026-10-13",
+      "event": "Google Gemini 4 Argon: доступ для всех",
+      "description": "Argon доступен всем через API, Gemini и Поиск; контекст 1M, цена $4/$20 за 1M токенов.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1009862/google-releases-gemini-4-argon"
+    },
+    {
+      "date": "2026-10-12",
+      "event": "Meta Muse Wonder",
+      "description": "Первая frontier-модель Meta: контекст 1 048 576 токенов, $4/$20 за 1M токенов.",
+      "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/"
+    },
+    {
+      "date": "2026-10-06",
+      "event": "Mistral Large 4 «Le Chonk»",
+      "description": "Мультимодальная MoE на 1,05T параметров, контекст 1M; позже опубликованы открытые веса.",
+      "url": "https://techcrunch.com/2026/10/06/mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals/"
+    },
+    {
+      "date": "2026-09-30",
+      "event": "Gemini 4 Argon для партнёров по кибербезопасности",
+      "description": "Первый запуск Argon: ограниченный доступ для партнёров программы Fairwind; для всех модель открыта 13 октября.",
+      "url": "https://techcrunch.com/2026/09/30/google-releases-gemini-4-argon-called-its-most-powerful-model-yet/"
+    },
+    {
+      "date": "2026-09-29",
+      "event": "OpenAI dots; GPT-6.1 Sol",
+      "description": "Dots: постоянно работающие агенты с собственным облачным компьютером. GPT-6.1 Sol: $2/$10 за 1M токенов.",
+      "url": "https://openai.com/index/introducing-dots/"
+    },
+    {
+      "date": "2026-09-28",
+      "event": "Claude Sonnet 5.5",
+      "description": "Контекст 1M, вывод до 128K, $2/$10 за 1M токенов.",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5"
+    },
+    {
+      "date": "2026-09-22",
+      "event": "Claude Opus 5.5",
+      "description": "По данным Anthropic, уровень Fable 5.1 при цене $4/$20 за 1M токенов.",
+      "url": "https://www.anthropic.com/claude-opus-5-5"
+    },
+    {
+      "date": "2026-09-22",
+      "event": "OpenAI GPT-6 Sol и Luna",
+      "description": "Более доступные модели линейки GPT-6: Sol ($2/$10) и Luna ($0.10/$0.50 за 1M токенов).",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna"
+    },
+    {
+      "date": "2026-09-10",
+      "event": "OpenAI Agents API",
+      "description": "Public beta управляемого сервиса облачных агентов на harness Codex.",
+      "url": "https://openai.com/index/introducing-the-agents-api/"
+    },
+    {
+      "date": "2026-09-08",
+      "event": "OpenAI GPT-Image-2.5 (Flare и Sunburst)",
+      "description": "Две модели изображений в API: быстрая генерация и точное редактирование.",
+      "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare"
+    },
+    {
+      "date": "2026-09-03",
+      "event": "OpenAI GPT-6 Astra",
+      "description": "Новый флагман OpenAI, вышел в начале сентября.",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "date": "2026-09-02",
+      "event": "Gemini 3.8 Flash",
+      "description": "Вводная цена $0.75/$3.75 за 1M токенов до 31 декабря, затем $1.50/$7.50.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+    },
+    {
+      "date": "2026-09-01",
+      "event": "Claude Fable 5.1",
+      "description": "Anthropic снизила цену токенов и ограничения модели.",
+      "url": "https://techcrunch.com/2026/09/01/anthropics-new-fable-release-is-cheaper-less-restrictive/"
+    },
+    {
+      "date": "2026-08-28",
+      "event": "Z.ai GLM-5.3: открытые веса",
+      "description": "Веса GLM-5.3 опубликованы на Hugging Face (запуск 14 августа; веса Flash: 26 августа).",
+      "url": "https://huggingface.co/zai-org/GLM-5.3"
+    },
+    {
+      "date": "2026-08-28",
+      "event": "OpenAI уведомила SpaceX о прекращении поставок моделей в Cursor",
+      "description": "Срок прекращения — 12 ноября; позднее доступ временно продлён, а 2 декабря стороны заключили новое соглашение.",
+      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex"
+    },
+    {
+      "date": "2026-08-15",
+      "event": "SpaceX закрыла сделку по Cursor",
+      "description": "Cursor вошёл в SpaceX.",
+      "url": "https://techcrunch.com/2026/08/15/spacex-officially-closes-its-cursor-acquisition/"
+    },
+    {
+      "date": "2026-08-05",
+      "event": "Meta Muse Code",
+      "description": "Кодинговый агент Meta для больших кодовых баз.",
+      "url": "https://techcrunch.com/2026/08/05/meta-launches-muse-code-an-ai-agent-for-large-code-bases/"
+    },
+    {
+      "date": "2026-08-04",
+      "event": "Alibaba Qwen3.8-Max",
+      "description": "Крупнейшая модель Alibaba на тот момент; позже открыты веса Qwen3.8-2.4T-A95B.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/974342/alibaba-qwen-max-open-weight-ai"
+    },
+    {
+      "date": "2026-07-27",
+      "event": "Moonshot Kimi K3: открытые веса",
+      "description": "2,8T параметров (104B активных), контекст 1M, нативное зрение.",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3"
+    },
+    {
+      "date": "2026-07-24",
+      "event": "Claude Opus 5",
+      "description": "$5/$25 за 1M токенов, как у Opus 4.8.",
+      "url": "https://www.anthropic.com/news/claude-opus-5"
+    },
+    {
+      "date": "2026-07-15",
+      "event": "Thinking Machines Inkling",
+      "description": "Первая открытая модель лаборатории: 975B параметров (41B активных), Apache 2.0.",
+      "url": "https://thinkingmachines.ai/model-card/inkling/"
+    },
     {
       "date": "2026-07-09",
       "event": "GPT-5.6: Sol / Terra / Luna",
@@ -3742,5 +4776,12 @@
       "label": "Стратегия и управление",
       "icon": "📊"
     }
-  ]
+  ],
+  "meta": {
+    "updated": "2026-12-10",
+    "previousUpdate": "2026-07-11",
+    "coverage": "Июль–10 декабря 2026",
+    "sources": "Официальные блоги и документация разработчиков, Hugging Face, ведущие СМИ; ссылки указаны в поле sources карточек и в событиях хронологии. Цены и условия меняются, проверяйте их у разработчика.",
+    "statusNote": "Карточки со статусом previous-generation сохранены для истории; актуальная линейка указана в поле supersededBy."
+  }
 }
