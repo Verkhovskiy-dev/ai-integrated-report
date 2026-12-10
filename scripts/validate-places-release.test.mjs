@@ -10,12 +10,12 @@ const validate = (candidate, options = {}) => validatePlacesCandidate({
   candidate,
   baseline: options.baseline || good,
   html: options.html || htmlFor(candidate),
-  asOf: '2026-10-15',
+  asOf: good.meta.period.end_date,
   migratedIds: options.migratedIds || [],
 });
 
-test('accepted 49-place release passes', () => {
-  assert.deepEqual(validate(good), { places: 49, periodEnd: '2026-10-11' });
+test('accepted current release passes', () => {
+  assert.deepEqual(validate(good), { places: good.places.length, periodEnd: good.meta.period.end_date });
 });
 
 test('rejects missing coverage schema', () => {
@@ -40,7 +40,9 @@ test('allows an explicitly migrated ID', () => {
 
 test('rejects a future reporting period', () => {
   const candidate = clone(good);
-  candidate.meta.period.end_date = '2026-10-16';
+  const next = new Date(good.meta.period.end_date + 'T00:00:00Z');
+  next.setUTCDate(next.getUTCDate() + 1);
+  candidate.meta.period.end_date = next.toISOString().slice(0, 10);
   assert.throws(() => validate(candidate), /future period/);
 });
 
