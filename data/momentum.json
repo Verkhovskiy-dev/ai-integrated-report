@@ -8412,14 +8412,14 @@
   },
   {
     "date": "2026-12-12",
-    "generated_at": "2026-12-12T10:21:17.765Z",
+    "generated_at": "2026-12-12T17:03:40.731Z",
     "trends": [
       {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 50,
+        "momentum": 54,
         "category": "accelerating",
-        "rationale": "Вчера было 48; сегодня появились новые сигналы по рынку персональных агентов, каналу обвязка-модель и проверке интересов торговых агентов, поэтому тренд немного усилился.",
+        "rationale": "Вчера было 50; сегодня появились новые методические сигналы по HarnessWeaver, каузальной атрибуции навыков агентов и ограничениям pre-tool gates.",
         "levels": [
           6,
           5
@@ -8427,6 +8427,9 @@
         "is_new": false,
         "signal_count": 4,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.16328",
+          "https://arxiv.org/abs/2612.15898",
+          "https://arxiv.org/abs/2612.16477",
           "https://arxiv.org/abs/2612.15861",
           "https://arxiv.org/abs/2612.15697",
           "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
@@ -8437,22 +8440,118 @@
         "quiet_days": 0
       },
       {
+        "id": "ai-energy",
+        "name": "Энергетика для AI",
+        "momentum": 51,
+        "category": "accelerating",
+        "rationale": "Вчера было 43; сегодня добавились государственный сигнал Тайваня об AI-энергии, техасские проекты собственной генерации и компромисс воды против электричества в ЦОД.",
+        "levels": [
+          1,
+          2,
+          9
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBcjdzdXFiZUxZX3hIMkVuRkFVOTkxSnhNYUJpRWhTSE42VXNTYndBZ0dLUFBUWVRwQzJlSnhaTTJ3ZzVTUDd0Z3dNdHhfOWhwS1dfVWdoYjBuUEJ6eTNyZEF4cnhTMzB1X0lEeG15Z2dfYkxtaDFxaXlB?oc=5",
+          "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
+          "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
+          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPME9MOXNLTlh1SlNqcnN5R29IeHpfOG1tMEdqcU1zWlFFeXNnRW1DTEd0S1hQelVxbGV0OWdFZW81UUl2eFBBVHpKVjdLSmlPNjRmUWpyM25iSmV3OHBNVXFiYlJ3RGpXX0tRVDdReEpLVjJyOW1oblBlOC1qek8ySk1PRENSd0hQWTR3SXJQdHdzR0RkQUdraU5JNHF6TFJiN2R3a0wwWVl6Yl9UVmwzVy1MOG5XS0ZySVlfR1RhZl9ndw?oc=5",
+          "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
+          "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "agent-security",
+        "name": "Безопасность AI-агентов",
+        "momentum": 51,
+        "category": "accelerating",
+        "rationale": "Вчера было 43; сегодня появились федеральный меморандум об AI-киберзащите, локальный антискам-инструмент WhatsApp и работа о сбоях заслонов перед инструментами агентов.",
+        "levels": [
+          6,
+          8,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 5,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+          "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+          "https://arxiv.org/abs/2612.16477",
+          "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSFBSRDBvOG9ldmNWTlhEZUJXY1U2V1Zkc0N4dlg2dkZ2bm1vaDl5M0hJQTVzQmFTUWJSTE9zekxubzVuLVRnZ3EyR2tIVXliaXZIeDJTN1FLNjRXZjJTQWdXMjFKUzRJQnhhTU1oOU1EZk9yWURFWU5zTDhIMGIxYTBGVkxBMEU3SkYwbERibVpUVHhoeTR2NGNaeFNwQXpFcHBTWTU2NDBkZTdHb0Q3T2JZMXVJTlFFdjNCc29tQklmUEJPd3JmWXlnOFh5Z1FNbnlubl9rTl9GbGZzZVZSNVZHbFJTNHc?oc=5",
+          "https://arxiv.org/abs/2612.15908",
+          "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNDEyTmFnaUZBSnBtRmVmbm1nV3JKdlVfZWNkUGpMRmZZNGlzRlh4N3g0XzZUQXB5X3V2OG04czMwVWpHcnFIS25YeVFqT3FscG04cU9kVVFJNjdpajZlVUdkbW9sYTZsTjdlZ19pbVliTGV4dERMcTJjdnRWUXA0LXUycTUtXzRzSDNiNzBRVElYWTVoUEtSaXNNcjJZQVp5N1pnSHNyRW5NMTExRjhqem5sYkNodjJsSnZXdHpsdnppMVNrclBOeUNkSEJpc1piOW1qenpHWUVOWGRfcVRfWWJBbw?oc=5"
+        ],
+        "quiet_days": 0
+      },
+      {
         "id": "physical-ai",
         "name": "Физический AI и робототехника",
-        "momentum": 47,
+        "momentum": 51,
         "category": "accelerating",
-        "rationale": "Вчера тренд был на 40; сегодня появились независимые сигналы от Black Forest Labs и Mimic Robotics, Hyprlabs и Amazon с доставочными роботами.",
+        "rationale": "Вчера было 47; сегодня тренд поддержали трансформируемый робот Hyprlabs, повторный запуск роботов доставки Amazon в Техасе и планы Amazon по мобильным AI-гаджетам.",
         "levels": [
           4,
-          5,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+          "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+          "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 50,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был на 44; сегодня сигналы усилились за счет $167 млрд проектов собственной генерации для дата-центров, стены вокруг Colossus и раскрытия сетевых данных Вирджинии.",
+        "levels": [
+          9,
+          2,
+          1
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
+          "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
+          "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video",
+          "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
+          "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-regulation",
+        "name": "Регулирование AI",
+        "momentum": 47,
+        "category": "accelerating",
+        "rationale": "Вчера было 39; сегодня регулирование усилили законопроект Blumenthal об ответственности, калифорнийский закон об AI-увольнениях и меморандум о киберзащите федеральных сетей.",
+        "levels": [
+          8,
+          3,
           6
         ],
         "is_new": false,
         "signal_count": 3,
         "signal_urls": [
-          "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-          "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-          "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEpPMXc2SHZ4VlVsaGVhRE1WUTJOdG5WWFJaaWdoMFNjZmVKZVU3RmppQnp2UnJZelRnZGlrMnpmeXVGQzA5d0ZQbThxQU9JczRyOUdhd1JnZ2R3T2N4RXdmRnRkSmNmOVNzam9HeTZBa09BZUdkWk54YVlNeVlpb2JvZkEySmh1Y1kyZWxQV2hSVjJMSzFzU295ZWVUTUlOWDJwNldPYm80bVdxOUJxcHk5Qk5jRVd1U1VISDQ1M0h6Sy05cndseVJSOFh0WHhXbkFOVk9kaw?oc=5",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVNNU5ZbjE2bDRoM3ZIVkNhUUswR0oxTjJLZk9VdkhpWHgwSURlYUNLd3IwU3FfSXhuNjh2Yk9VS01yVFpBVFFGOXpjOGJOdTBWbVBHMG1DbEpCb1lHLUc0Njd5ZjBLekRpMmRvblBYV0hZZGU0aERQdDlxMlpyU0hjcTdTajRCTU1OMVJ4ZFFCTHY0RjhHOWhqbEVWaVdrQnpGbFNDMlhGXzg?oc=5",
+          "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+          "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRHNFYU1UX2dRN1RHdV81LTBtWUhkd3l6dk16cGRwSU9vNXlzNW1TbnI4MS1pU0p6TWlFV25BdFRHeUFEeW4wSVZTTmVzWlRRSTJmaFhWdE9HLWh0emRDckM0Qm9Fa2h6MUJldGM3NndDMk9EN2dBQnZqRHNMM0gyYzN2UkV2QQ?oc=5",
+          "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEk5TTNZOENxTm9oWEF5OG03a29mNjVOX2lpU3IyVkNTQW5nNEJDWDV5WHd2OVNXV21Yc1ZsR3BhblFwdS1WaGFCQm9kcWtfYS04UzNjV216ZG9lWEUzTnhzWHdDRTVmYzBjTVVoVHplNXR4NGlsbk9abjR6d2FVNERscjB1T1g4c3UtNG8wNFEyRTExbTB5LVcxMDJBcktDSE40cXNPSEJEOTdCWEhvVmJFTzQxNlBITFlRajR3?oc=5",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUNaQW93Y1ZhRjF2cVhGTmRIamYwdEdVZzFrT0tXak9LSE5pM2kwX1Z4UG5QbkdZNnVENlA1ODBITy15NkgtanFVTzJzcjJMQzVPLTM2ME5Vc2ZWUE00dmw4bnl6RU1aZ0ozY05HVHJEQlVQMmxJTDRlaWo0Y3B5d1UwVmhuSDFRS01Dcl9zU3JLRHRiVnZvbF9FOVAzSmVzOWN2bGJpT0l6WV9DS0pPZ3lJS25IVWlUWFE?oc=5",
+          "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+          "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5"
         ],
         "quiet_days": 0
       },
@@ -8461,105 +8560,21 @@
         "name": "Экспортный контроль чипов",
         "momentum": 45,
         "category": "accelerating",
-        "rationale": "Вчера было 48; сегодня прямых новых сигналов по американским мерам меньше, но поставки Huawei Ascend свыше 1 млн показывают адаптацию альтернативного аппаратного контура. (Оценка модели 39: снижение за день ограничено −15.)",
+        "rationale": "Вчера было 45; сегодня тема усилилась планами Nvidia сохранять собственность на чипы у региональных облаков и материалом о предполагаемой контрабанде Nvidia-чипов в Китай. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
         "levels": [
           4,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 39
-      },
-      {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
-        "momentum": 44,
-        "category": "accelerating",
-        "rationale": "Вчера тренд был на 39; сегодня сигнал усилился за счет прогноза KBRA о $1,9 трлн долга для AI-бума и новых сетевых полномочий FERC, которые влияют на реализацию капитальных проектов.",
-        "levels": [
-          9,
-          2,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 3,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video",
-          "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
-          "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
-          "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
-          "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "ai-energy",
-        "name": "Энергетика для AI",
-        "momentum": 43,
-        "category": "accelerating",
-        "rationale": "Вчера было 39; сегодня энергия стала темой G20 вместе с AI, а FERC получила новые задачи по передаче энергии, поэтому сигнал перешел из отраслевого в институциональный контур.",
-        "levels": [
-          1,
-          2,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 4,
-        "signal_urls": [
-          "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPME9MOXNLTlh1SlNqcnN5R29IeHpfOG1tMEdqcU1zWlFFeXNnRW1DTEd0S1hQelVxbGV0OWdFZW81UUl2eFBBVHpKVjdLSmlPNjRmUWpyM25iSmV3OHBNVXFiYlJ3RGpXX0tRVDdReEpLVjJyOW1oblBlOC1qek8ySk1PRENSd0hQWTR3SXJQdHdzR0RkQUdraU5JNHF6TFJiN2R3a0wwWVl6Yl9UVmwzVy1MOG5XS0ZySVlfR1RhZl9ndw?oc=5",
-          "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
-          "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-          "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
-          "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "agent-security",
-        "name": "Безопасность AI-агентов",
-        "momentum": 43,
-        "category": "accelerating",
-        "rationale": "Вчера было 39; сегодня сигнал усилился через срок Microsoft для защит Copilot Studio, работу о редактировании весов и критику безопасности AI-лабораторий со стороны раннего инвестора Anthropic.",
-        "levels": [
           5,
-          6,
-          7,
           8
-        ],
-        "is_new": false,
-        "signal_count": 4,
-        "signal_urls": [
-          "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSFBSRDBvOG9ldmNWTlhEZUJXY1U2V1Zkc0N4dlg2dkZ2bm1vaDl5M0hJQTVzQmFTUWJSTE9zekxubzVuLVRnZ3EyR2tIVXliaXZIeDJTN1FLNjRXZjJTQWdXMjFKUzRJQnhhTU1oOU1EZk9yWURFWU5zTDhIMGIxYTBGVkxBMEU3SkYwbERibVpUVHhoeTR2NGNaeFNwQXpFcHBTWTU2NDBkZTdHb0Q3T2JZMXVJTlFFdjNCc29tQklmUEJPd3JmWXlnOFh5Z1FNbnlubl9rTl9GbGZzZVZSNVZHbFJTNHc?oc=5",
-          "https://arxiv.org/abs/2612.15908",
-          "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
-          "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNDEyTmFnaUZBSnBtRmVmbm1nV3JKdlVfZWNkUGpMRmZZNGlzRlh4N3g0XzZUQXB5X3V2OG04czMwVWpHcnFIS25YeVFqT3FscG04cU9kVVFJNjdpajZlVUdkbW9sYTZsTjdlZ19pbVliTGV4dERMcTJjdnRWUXA0LXUycTUtXzRzSDNiNzBRVElYWTVoUEtSaXNNcjJZQVp5N1pnSHNyRW5NMTExRjhqem5sYkNodjJsSnZXdHpsdnppMVNrclBOeUNkSEJpc1piOW1qenpHWUVOWGRfcVRfWWJBbw?oc=5",
-          "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -43,
-        "category": "collapsing",
-        "rationale": "Вчера было -38; сегодня отрицательный сигнал усилился через предупреждение Гэри Генслера об AI-пузыре и обсуждение Chanos стресса вокруг AI-компаний и частного кредита.",
-        "levels": [
-          9
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
-          "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
-          "https://www.bloomberg.com/news/videos/2026-12-11/chanos-talks-nvidia-tech-pe-value-of-short-selling-video",
-          "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
-          "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-          "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUm5aVU9uMGY2YU1VR3BRU1VDMjlNZ2h5X245SFg0bERSaWRTM1NFOExJMGtfYW9QY19LbEV5dUo1YUN6Wm1PcmhJcy1FaFRNa2NYLWc1Q1hmOXVfMDBtUnZZUXZySTNSVU9JOXZTbDYzT1IwQngzWHRqX2t3OG8wZWZRTnlJS2J1QkQyRDJIb29XTFB1eTh3M0pkSHRsaVdjeEUxT1AyU05sNFVZR1E?oc=5"
+          "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+          "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
         ],
-        "quiet_days": 0
+        "quiet_days": 0,
+        "raw_momentum": 50
       },
       {
         "id": "ai-in-government",
@@ -8585,46 +8600,21 @@
         "quiet_days": 0
       },
       {
-        "id": "ai-regulation",
-        "name": "Регулирование AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера было 39; сегодня регулирование расширилось через G20, AI в полиции, тревогу по AI-игрушкам и локальный AI-разрыв, но сигналы пока разнотипные. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          8,
-          6,
-          3
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRHNFYU1UX2dRN1RHdV81LTBtWUhkd3l6dk16cGRwSU9vNXlzNW1TbnI4MS1pU0p6TWlFV25BdFRHeUFEeW4wSVZTTmVzWlRRSTJmaFhWdE9HLWh0emRDckM0Qm9Fa2h6MUJldGM3NndDMk9EN2dBQnZqRHNMM0gyYzN2UkV2QQ?oc=5",
-          "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEk5TTNZOENxTm9oWEF5OG03a29mNjVOX2lpU3IyVkNTQW5nNEJDWDV5WHd2OVNXV21Yc1ZsR3BhblFwdS1WaGFCQm9kcWtfYS04UzNjV216ZG9lWEUzTnhzWHdDRTVmYzBjTVVoVHplNXR4NGlsbk9abjR6d2FVNERscjB1T1g4c3UtNG8wNFEyRTExbTB5LVcxMDJBcktDSE40cXNPSEJEOTdCWEhvVmJFTzQxNlBITFlRajR3?oc=5",
-          "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUNaQW93Y1ZhRjF2cVhGTmRIamYwdEdVZzFrT0tXak9LSE5pM2kwX1Z4UG5QbkdZNnVENlA1ODBITy15NkgtanFVTzJzcjJMQzVPLTM2ME5Vc2ZWUE00dmw4bnl6RU1aZ0ozY05HVHJEQlVQMmxJTDRlaWo0Y3B5d1UwVmhuSDFRS01Dcl9zU3JLRHRiVnZvbF9FOVAzSmVzOWN2bGJpT0l6WV9DS0pPZ3lJS25IVWlUWFE?oc=5",
-          "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-          "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-          "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 42
-      },
-      {
         "id": "closed-api-models",
         "name": "Закрытые API-модели",
-        "momentum": 36,
-        "category": "emerging",
-        "rationale": "Вчера тренд был на 31; сегодня закрытый модельный слой получил сильные продуктовые сигналы от GPT-6.3 Astra, Gemini Notebook и Nano Banana 3, но OpenAI также показала недобор цели выручки.",
+        "momentum": 40,
+        "category": "accelerating",
+        "rationale": "Вчера было 36; сегодня закрытые модельные экосистемы получили продуктовые сигналы через GPT-6.3 Astra, обновление Gemini Notebook и Nano Banana 3 в Gemini.",
         "levels": [
           6,
-          5,
-          9
+          5
         ],
         "is_new": false,
         "signal_count": 3,
         "signal_urls": [
           "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
           "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-          "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
+          "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
           "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
         ],
         "quiet_days": 0
@@ -8632,22 +8622,64 @@
       {
         "id": "ai-talent-market",
         "name": "Рынок AI-талантов",
-        "momentum": 35,
-        "category": "emerging",
-        "rationale": "Вчера было 39; сегодня новых кадровых решений меньше, но работа об AI-отборе резюме и материал о фабриках ПО показывают сдвиг в оценке и организации инженерного труда.",
+        "momentum": 40,
+        "category": "accelerating",
+        "rationale": "Вчера было 35; сегодня трудовой контур усилили повышение ставок H-1B, закон Калифорнии об отчетности AI-увольнений и сигнал о выгорании фронтовых работников от AI.",
         "levels": [
           3,
-          6,
-          5
+          8
         ],
         "is_new": false,
         "signal_count": 4,
         "signal_urls": [
+          "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVNNU5ZbjE2bDRoM3ZIVkNhUUswR0oxTjJLZk9VdkhpWHgwSURlYUNLd3IwU3FfSXhuNjh2Yk9VS01yVFpBVFFGOXpjOGJOdTBWbVBHMG1DbEpCb1lHLUc0Njd5ZjBLekRpMmRvblBYV0hZZGU0aERQdDlxMlpyU0hjcTdTajRCTU1OMVJ4ZFFCTHY0RjhHOWhqbEVWaVdrQnpGbFNDMlhGXzg?oc=5",
+          "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/",
           "https://arxiv.org/abs/2612.15599",
           "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-          "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2xSeG9TcWItSlJpTzVLQ3Y4M1RxNjhTcldGYXJsU0hFUXp1eTVrLU95UjJ4bVFPNW9zXzd5UXZMenJlbERRVmdQNDJNWmx2aG9jdE8xbjViaFN0eXoxWWZBTGNrR0w3STMzdUdTUEVLYlpwdFdEblRndV81bTVPWdIBgAFBVV95cUxQcTRlLXhXUjVNcTRvR05yTy1rN2YxamNXU0daVW13dm02UkhUWF9fYTQ0WkRRVG5GUkNjV1ZnMGk5VHJ5amxLNXkxMnE1SXJ6TU9vMlU2RUQ2eWozbGhKZDZ0Ry04TlNURHpVOXBESFNiQzJuejlRaUw5MFZ2YXVqQw?oc=5",
-          "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/",
-          "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/"
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2xSeG9TcWItSlJpTzVLQ3Y4M1RxNjhTcldGYXJsU0hFUXp1eTVrLU95UjJ4bVFPNW9zXzd5UXZMenJlbERRVmdQNDJNWmx2aG9jdE8xbjViaFN0eXoxWWZBTGNrR0w3STMzdUdTUEVLYlpwdFdEblRndV81bTVPWdIBgAFBVV95cUxQcTRlLXhXUjVNcTRvR05yTy1rN2YxamNXU0daVW13dm02UkhUWF9fYTQ0WkRRVG5GUkNjV1ZnMGk5VHJ5amxLNXkxMnE1SXJ6TU9vMlU2RUQ2eWozbGhKZDZ0Ry04TlNURHpVOXBESFNiQzJuejlRaUw5MFZ2YXVqQw?oc=5"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -38,
+        "category": "decelerating",
+        "rationale": "Вчера было -43; сегодня негатив смягчен индексным включением Anthropic и фондом Iconiq, но сообщение о недоборе продуктовой выручки OpenAI сохраняет переоценку активной.",
+        "levels": [
+          9,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+          "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+          "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
+          "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
+          "https://www.bloomberg.com/news/videos/2026-12-11/chanos-talks-nvidia-tech-pe-value-of-short-selling-video",
+          "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUm5aVU9uMGY2YU1VR3BRU1VDMjlNZ2h5X245SFg0bERSaWRTM1NFOExJMGtfYW9QY19LbEV5dUo1YUN6Wm1PcmhJcy1FaFRNa2NYLWc1Q1hmOXVfMDBtUnZZUXZySTNSVU9JOXZTbDYzT1IwQngzWHRqX2t3OG8wZWZRTnlJS2J1QkQyRDJIb29XTFB1eTh3M0pkSHRsaVdjeEUxT1AyU05sNFVZR1E?oc=5"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 37,
+        "category": "emerging",
+        "rationale": "Вчера было 34; сегодня сигнал умеренно усилился за счет публикации об открытых данных Nemotron и обучения следующего Olmo на Google Cloud TPU.",
+        "levels": [
+          7,
+          6,
+          4
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "https://huggingface.co/blog/qvac/transcribepsy2"
         ],
         "quiet_days": 0
       },
@@ -8674,26 +8706,6 @@
         "quiet_days": 0
       },
       {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 34,
-        "category": "emerging",
-        "rationale": "Вчера тренд был на 32; сегодня его поддержали открытые данные Nemotron, обучение следующего OLMo на Google Cloud TPU и публикации Hugging Face по речевым моделям.",
-        "levels": [
-          7,
-          6,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "https://huggingface.co/blog/qvac/transcribepsy2"
-        ],
-        "quiet_days": 0
-      },
-      {
         "id": "sovereign-ai",
         "name": "Суверенный AI (национальные модели)",
         "momentum": 27,
@@ -8709,6 +8721,26 @@
         "signal_urls": [
           "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajdhRXBSS2FDMzFFNXRrckNuQU5kSGg1QlRqTEVxQ3BJa0xzakZBa0ZUXzFHUU5MeTdXT1VQRldRb2R4RXBKY2VheWZZN3RVY2VlRVB4VDdfUkVvUWlJVHlzSkpjbkdadVY5RzJ2VWk5T1NzYjhYSWtaY2UyY0RXcERJRFJlbzNmZ2VUWHU2eVA1T0JkeHc0MGlQbVUtRWUzN0E?oc=5",
           "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 25,
+        "category": "emerging",
+        "rationale": "Вчера было 12; сегодня доверительный контур усилили C2PA в SynthID, открытая отчетность для AI Office ЕС и работа о корректности против стиля в reward-моделях.",
+        "levels": [
+          6,
+          7,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "https://arxiv.org/abs/2612.16238"
         ],
         "quiet_days": 0
       },
@@ -8761,23 +8793,6 @@
         "signal_count": 0,
         "signal_urls": [],
         "quiet_days": 3,
-        "carried": true
-      },
-      {
-        "id": "ai-audit-trust",
-        "name": "Доверие и аудит AI-результатов",
-        "momentum": 12,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 5); значение плавно снижается, вчера было 15.",
-        "levels": [
-          6,
-          7,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 5,
         "carried": true
       },
       {
