@@ -9358,96 +9358,142 @@
   },
   {
     "date": "2026-12-16",
-    "generated_at": "2026-12-16T05:03:53.926Z",
+    "generated_at": "2026-12-16T17:03:27.389Z",
     "trends": [
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 60,
+        "momentum": 65,
         "category": "accelerating",
-        "rationale": "Вчера тренд уже был в ускорении; сегодня сигналы усилились за счёт расхождений США, China и Европы, позиции Argentina против превентивного регулирования и требований New York к utilities. (Оценка модели 82: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+        "rationale": "Вчера тренд уже был сильным; вечером он усилился из-за иска четырёх штатов к AI-компаниям, британского поиска G20-ограничителей и судебного кейса об использовании ChatGPT с доказательствами.",
         "levels": [
           8,
-          5,
-          2
+          6
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 5,
         "signal_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66?syn-25a6b1a6=1",
+          "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
           "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
           "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTlPRzduTDIxN09SbU85TXZBYjlOZ0JWMFNaNUktSTllTEh1b2pvM3Q4QW1wVHJGSWlNX200SHdPVG8yck5JOEp3SmFUQzl4cXBfOHF3MWY5UXgtTUhqQThReTJOVXNVWk0taExNTVpTNk1fd0gzS1JCUFZvRXM1WmJKdGZiMGg2Z2JjaWdkSGQ?oc=5",
           "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlFhT01YWG00aFY3ZG5UVVZGRzJkMVNtR25OYWdnN0s5dVlWVWR3dDFCdFltNm0yM1hOYkpRa3Exa3dzWEhRS3AxbVZsM2RKMVRUeWVWUVBBVDgxR0o4QVJTbjdwckhNU3VubnE5WlB2NWYwSXkxOXltaHFCWHhjRjM0U2dEMllKcDM2VW9VUWdrN3FQTzdyeUpHLTdNQVRMekNXUWNzeGwwWTB6bXJ6OGNsU3VqZF9aZkVqZNIBwgFBVV95cUxOLTdpQTJBNjhJY3lDdHNYTkNjdDhGR0QyWW8yOFc4c0dwQklvbWk0WXU1ak5fWE1HVFBXMWZ3dzJWdFlRY0lSWV9mejVud3hKYkR4LWY4NDZoWlJObDJwT2Naa1EzZjczSWN1dlkwTHhMbnVXc2xFWjdvTkxPcVJkQVBMUHhZMUlOSnB2aGFWNk5sM1VMWnNaNHF1RVBRODdpT193THF2WEdCRHVMYTE5cUhZelBxMFVXcWN3SHlOcDhrUQ?oc=5",
           "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 82
+        "quiet_days": 0
       },
       {
         "id": "agent-security",
         "name": "Безопасность AI-агентов",
-        "momentum": 50,
+        "momentum": 55,
         "category": "accelerating",
-        "rationale": "Вчера тренд был сильным; сегодня он получил новые независимые сигналы от METR, атаки на coding-агентов, сбоя Allstate и раунда Goodfire. (Оценка модели 72: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+        "rationale": "После утренних сигналов по агентной безопасности добавились A2X-MultiLabel для межагентного трафика и работа о том, что chain-of-thought reliance не гарантирует monitorability.",
         "levels": [
           6,
-          5,
           8,
-          9
+          5
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 4,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.23324",
+          "https://arxiv.org/abs/2612.22997",
+          "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
           "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
           "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
           "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
           "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 72
+        "quiet_days": 0
       },
       {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд ускорялся; сегодня Google, Meta и Galileo дали новые продуктовые сигналы о переносе агентов на рабочий стол и межплатформенную память. (Оценка модели 60: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "momentum": 45,
+        "category": "accelerating",
+        "rationale": "Сигнал стал сильнее: OpenAI добивается разблокировки сайтов для ChatGPT-агентов, Anthropic и Arm выходят к устройствам, а The Verge описывает курс OpenAI на упрощение агентов.",
         "levels": [
           5,
+          6,
           3,
-          6
+          4
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+          "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+          "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
           "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
           "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
           "https://www.theverge.com/games/1056824/meta-muse-windows-app",
           "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 60
+        "quiet_days": 0
       },
       {
         "id": "ai-capex",
         "name": "AI-CapEx и инфраструктура",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был в ускорении; сегодня Oracle, TSMC, банкиры Asia и Stonepeak показали, что инфраструктурные затраты пересчитываются через чиповые правила и площадки. (Оценка модели 55: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "momentum": 45,
+        "category": "accelerating",
+        "rationale": "По сравнению с утром тренд усилился: FT оценила AI-строительство как более чем вдвое дороже телеком-пузыря, Meta рискует не выполнить цель мощности, а Bloomberg дал оценку роста потребности в финансировании.",
         "levels": [
           9,
-          4,
-          2
+          2,
+          4
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
+          "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+          "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+          "https://www.bloomberg.com/news/videos/2026-12-16/strategist-amoroso-sees-market-pressures-persisting-video",
           "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
           "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas",
           "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
           "https://www.bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 55
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -39,
+        "category": "decelerating",
+        "rationale": "Негативный импульс сохранился и усилился: Nvidia упала на 50% от пика с потерей $2,9 трлн оценки, а FT отдельно поставила вопрос о возможной ранней развязке AI-бума.",
+        "levels": [
+          9
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-plunges-50-from-high-on-huang-scrutiny-video",
+          "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+          "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "После утреннего уровня тренд укрепился за счёт Industrial Verification Protocol, evidence-constrained mechanical design и судебного вопроса о конфиденциальных доказательствах в ChatGPT.",
+        "levels": [
+          6,
+          8,
+          5,
+          7
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.23011",
+          "https://arxiv.org/abs/2612.22966",
+          "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "chip-export-control",
@@ -9472,37 +9518,39 @@
         "raw_momentum": 50
       },
       {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 39,
+        "id": "physical-ai",
+        "name": "Физический AI и робототехника",
+        "momentum": 35,
         "category": "emerging",
-        "rationale": "Вчера тренд был на верхней границе становления; сегодня Nvidia добавила сигнал через первую open-weight decision model, но независимых запусков было мало.",
+        "rationale": "Тренд получил новый слой стандартизации: Anthropic и Arm работают над стандартом для AI-управления устройствами, а Utility Dive описал расширение зарядных узлов для robotaxi.",
         "levels": [
-          6,
           4,
-          7
+          5,
+          2,
+          6
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 2,
         "signal_urls": [
-          "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+          "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+          "https://www.utilitydive.com/news/robotaxi-charging-depots-proliferate-across-the-us/877368/"
         ],
         "quiet_days": 0
       },
       {
         "id": "ai-talent-market",
         "name": "Рынок AI-талантов",
-        "momentum": 39,
+        "momentum": 34,
         "category": "emerging",
-        "rationale": "Вчера тренд был сильным, но сегодня сигналы сместились от массового найма к точечным формам: клоны врачей, AI-обучение для госсектора и найм Nevis.",
+        "rationale": "Тренд обновился не через найм, а через измерение: администрация США запустила трекер влияния AI на рабочие места и утверждает, что AI пока меняет задачи, а не уничтожает занятость.",
         "levels": [
           3,
-          7,
-          5
+          8
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxObjlSUVNRS250X1lyVThxaWVId1JvWnRFUzBoNHdDVmJsTHc5R29CeWVKNERieUJHM2xMZ1A3QU1xMURiX3VNS0xTS0d4Mm9fVi15RzRnR29ZdHVxdW1EVVlSdnBNeEdIeTI0bmVsNW9oVnBjR2dZN29HWF9reFlnVTJ4NFhHRm8xUUhGd1BVVnhpWmdkTjVTSGlkNVo?oc=5",
           "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
           "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWN1MERBREk3eG5zQUNnWE0xazdZZk5SUXQzU2ZJeHFudWxrcGJzUmx4RnY0RWdoUEdld1BVbW5IcnQ2Tm9aZ0o0VHE4V2trUTR5X2VxODRIMlpQc0lOUU9Ga0pIU3dONG9NaG5Ta0ZZR0JtWjk3VGFlVW1iNkhwSE8tbERRMldJU3NjV0R3alp3RzFHdzZKY0VCdEtGSVJtNjlz?oc=5",
           "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcFIyYkJFSmtfemYwTmJrZHZPV3haaDJDeF90ajdaNi04ZGJVNU5NR3A2cXFpaGpEVzNIYUZtc1ZWa05TQktfNmhkTG1iMEZWbjNPWkowcTY4NF91Vk9LRGI4WUs0dlR6U1VkbUktN01BSHN4MkNYM0ZYSDE2di03MzZKWDBCYnF2RXpycDZBbTllcmRwSlhQUlFwNkpuWDhScWV1QTI2SEx5TXR0UGl0TWZIcUJTNnRZeXdIenBJYVRfenFNX0tQSWVTNjFoa2p1cWVtNUstZnFTRjJ5LXFBSVVKbDk5YS1YNmRUTlppU2RQVEUyem1fcVZ4NWw4cmhyYkJEQlhxXzNFWmdLN3c?oc=5"
@@ -9510,21 +9558,21 @@
         "quiet_days": 0
       },
       {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -34,
-        "category": "decelerating",
-        "rationale": "Вчера тренд был отрицательным; сегодня давление усилилось через сокращение оценки SmartNews, ожидание замедления сделок по ЦОД и предупреждение FT о раннем пересмотре AI-бума.",
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 32,
+        "category": "emerging",
+        "rationale": "Сигнал умеренный: Wired описал попытку Mira Murati построить open-weight AI-компанию, но новых фактических релизов модели во входных данных нет.",
         "levels": [
-          9,
-          5,
-          2
+          7,
+          6,
+          9
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai",
-          "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1"
+          "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+          "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
         ],
         "quiet_days": 0
       },
@@ -9566,6 +9614,25 @@
         "quiet_days": 0
       },
       {
+        "id": "ai-content-boundaries",
+        "name": "Границы допуска AI-контента",
+        "momentum": 26,
+        "category": "emerging",
+        "rationale": "Вечерний сигнал конкретный: Adobe вводит отключение generative AI в Photoshop и Lightroom после запросов креаторов на контроль и прозрачность.",
+        "levels": [
+          5,
+          7,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        ],
+        "quiet_days": 0
+      },
+      {
         "id": "classic-saas",
         "name": "Классический SaaS под давлением AI",
         "momentum": 25,
@@ -9601,23 +9668,6 @@
         "carried": true
       },
       {
-        "id": "ai-audit-trust",
-        "name": "Доверие и аудит AI-результатов",
-        "momentum": 31,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
-        "levels": [
-          6,
-          7,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
         "id": "closed-api-models",
         "name": "Закрытые API-модели",
         "momentum": 31,
@@ -9635,23 +9685,6 @@
         "carried": true
       },
       {
-        "id": "physical-ai",
-        "name": "Физический AI и робототехника",
-        "momentum": 30,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 38.",
-        "levels": [
-          6,
-          4,
-          9
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
         "id": "ai-in-government",
         "name": "AI в госсекторе",
         "momentum": 24,
@@ -9661,23 +9694,6 @@
           8,
           7,
           3
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 2,
-        "carried": true
-      },
-      {
-        "id": "ai-content-boundaries",
-        "name": "Границы допуска AI-контента",
-        "momentum": 19,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 24.",
-        "levels": [
-          7,
-          8,
-          5
         ],
         "is_new": false,
         "signal_count": 0,
