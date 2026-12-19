@@ -9960,22 +9960,25 @@
   },
   {
     "date": "2026-12-19",
-    "generated_at": "2026-12-19T05:03:27.308Z",
+    "generated_at": "2026-12-19T17:03:21.716Z",
     "trends": [
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 60,
+        "momentum": 65,
         "category": "accelerating",
-        "rationale": "Вчера тренд уже был сильным; сегодня он усилился за счёт иска к Google, позиции FTC и DOJ по acquihire, решения по Tesla, рамки Нью-Джерси и 90-дневной паузы Портленда.",
+        "rationale": "Вчера тренд уже был сильным; сегодня он усилился за счёт призыва Ван И к международным гарантиям, тайваньской проверки фирм по AI-чипам и правил Nvidia для отслеживания арендаторов GPU.",
         "levels": [
           8,
           5,
-          6
+          4
         ],
         "is_new": false,
         "signal_count": 4,
         "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+          "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+          "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
           "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
           "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
           "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
@@ -9987,22 +9990,118 @@
       {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 43,
+        "momentum": 46,
         "category": "accelerating",
-        "rationale": "Вчера тренд был в ускорении; сегодня Skydive расширился на Windows, Robinhood допускает Grok в торговлю, а FrontierCutBench формализует полный цикл работы видеомонтажного агента.",
+        "rationale": "Вчера тренд уже ускорялся; сегодня его поддержали сюжеты о Claude как агенте для онлайн-форм, AI shopping agents, SmolSwarm и премии разработчикам, умеющим работать с AI-агентами.",
         "levels": [
           5,
           6,
           3
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 5,
         "signal_urls": [
+          "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxWDNjQzA2VlNCYmc4SUlreUZMbjhZUXlVbnNrMEh2T2dmU29Rc3k5Um9EQkFVb1NfVDlTQjByTXVPUzlKcm43eFdjUzlMQnpvT2lCQlg5WTB6S3RCZ2hCNNIBXEFVX3lxTE0zVzFWZWYxTDFwZHB4MXNYRzZGMnhYQzFWOVdXamRGWVBtMWIwSEUzbWx0QW5lY2ktbmMwZ20zd0JhMHhNZkZsYXlLTTRoRmhsclpMcGotYzdtT19t?oc=5",
+          "https://huggingface.co/blog/smolswarm",
+          "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
           "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
           "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
           "https://arxiv.org/abs/2612.29424v1"
         ],
         "quiet_days": 0
+      },
+      {
+        "id": "agent-security",
+        "name": "Безопасность AI-агентов",
+        "momentum": 45,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был на верхней границе emerging; сегодня он усилился, потому что Anthropic расширила safeguards Claude, OpenAI признала трудности понимания решений агентов, а Fortune описал группы внешнего контроля лабораторий.",
+        "levels": [
+          6,
+          7,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVlrb2h4X3Z0U3dzT3c3LUh2UGpJSjEyU2FuLTlQT3BMVXZTdy05cVREQS10djhNcFNRdWNITDNOWkcwb2lzcC1uRFlSUmh4cm1BREZjSDNPaHZMWHhJRzdhb1QxTk9ORW9mYVZ1ZURFZEhQeEVyc0VWY1I0NGx1YWMwQWZLNDRiZ1F1dFZBcTVBMEtIcUp4ZWQzUEtydlAwSWdoY21lTUhOa2d5THNSRktBLWdNX25KYjlvVy1pM01zQVFiRDl4M2VR?oc=5",
+          "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk1HVXV6N1MxQ01JZHhlMVJ6aTh0M3VMM0NGRGx6MnFDQ3lNOG1VU2RNdkxrcUc1dmFMdGpIZloxZVA4eEI2aFBGXzJXck9GMHRJc2NhVVlfSXlieEVCMHV0WmJqRUpNN2pUaTlPSWM5c3ZFSTVEdW5CRDdwVnR0WjZMS1VKT0NmTFJGRjBhSFhJN1ktT091X2NTZUtQYUx1?oc=5",
+          "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "https://arxiv.org/abs/2612.29395v1",
+          "https://arxiv.org/abs/2612.29399v1"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 43,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был emerging; сегодня появились свежие методические сигналы: карта экосистемы оценки, Curse of Corpus о дефектах AUROC и заявление OpenAI о трудности понимания решений агентов.",
+        "levels": [
+          6,
+          7,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "https://arxiv.org/abs/2612.29403v1",
+          "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5",
+          "https://arxiv.org/abs/2612.29410v1",
+          "https://arxiv.org/abs/2612.29416v1",
+          "https://arxiv.org/abs/2612.29399v1"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "physical-ai",
+        "name": "Физический AI и робототехника",
+        "momentum": 42,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был emerging; сегодня добавились Flint для embodied intelligence, ATOM для 3D-представлений и демонстрация Ash на реальной роботизированной руке с 8 GB Jetson.",
+        "levels": [
+          6,
+          4,
+          2
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.29393v1",
+          "https://arxiv.org/abs/2612.29421v1",
+          "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "https://arxiv.org/abs/2612.29411v1",
+          "https://arxiv.org/abs/2612.29444v1"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-energy",
+        "name": "Энергетика для AI",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера тренд был emerging; сегодня его усилили одобрение газовых станций Entergy для кампуса Meta, правило Georgia PSC для крупных нагрузок и edge compute на площадках 2–5 МВт. (Оценка модели 45: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "levels": [
+          2,
+          1,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+          "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+          "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
+          "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+          "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 45
       },
       {
         "id": "ai-capex",
@@ -10026,25 +10125,6 @@
         "raw_momentum": 47
       },
       {
-        "id": "ai-energy",
-        "name": "Энергетика для AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был выше, но сегодня только два сильных сигнала: Amazon планирует поддержать реакторы Vistra, а газопровод для дата-центра Oracle и OpenAI задержан.",
-        "levels": [
-          1,
-          2,
-          9
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
-          "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months"
-        ],
-        "quiet_days": 0
-      },
-      {
         "id": "closed-api-models",
         "name": "Закрытые API-модели",
         "momentum": 39,
@@ -10066,67 +10146,44 @@
         "raw_momentum": 44
       },
       {
-        "id": "agent-security",
-        "name": "Безопасность AI-агентов",
-        "momentum": 39,
+        "id": "chip-export-control",
+        "name": "Экспортный контроль чипов",
+        "momentum": 38,
         "category": "emerging",
-        "rationale": "Вчера тренд был на границе ускорения; сегодня он усилился судебным спором о Gemini и препринтами о причинной проверке ответственности и корректности оценки рассуждений. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера тренд был умеренно сильным; сегодня добавились два точных сигнала: расследование Тайваня по фирмам из списка США и требование Nvidia к AI-облакам отслеживать фактических арендаторов GPU.",
         "levels": [
-          6,
           8,
+          4,
           5
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
-          "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-          "https://arxiv.org/abs/2612.29395v1",
-          "https://arxiv.org/abs/2612.29399v1"
+          "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+          "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 42
+        "quiet_days": 0
       },
       {
-        "id": "ai-audit-trust",
-        "name": "Доверие и аудит AI-результатов",
-        "momentum": 39,
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 35,
         "category": "emerging",
-        "rationale": "Вчера тренд был умеренным; сегодня появились независимые сигналы по проверке поддержки источниками, интерпретируемости SAE-фич и валидности интервенционных оценок рассуждений. (Оценка модели 40: независимых источников 1, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера тренд был emerging; сегодня его поддержали технические публикации вокруг открытой инфраструктуры Hugging Face: Molmo 3 в vLLM, Granite Switch, SmolSwarm и tokenizers v1.0.0.",
         "levels": [
           6,
-          8,
-          7
+          7,
+          5
         ],
         "is_new": false,
         "signal_count": 1,
         "signal_urls": [
-          "https://arxiv.org/abs/2612.29410v1",
-          "https://arxiv.org/abs/2612.29416v1",
-          "https://arxiv.org/abs/2612.29399v1"
+          "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "https://huggingface.co/blog/smolswarm",
+          "https://huggingface.co/blog/tokenizers-v1-release"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 40
-      },
-      {
-        "id": "physical-ai",
-        "name": "Физический AI и робототехника",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд уже ускорялся; сегодня его поддержали закупка Greyshark-дронов, метод FOCUS для роботоданных и DARC для ускорения видео-моделей мира. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          4,
-          6,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "https://arxiv.org/abs/2612.29411v1",
-          "https://arxiv.org/abs/2612.29444v1"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 43
+        "quiet_days": 0
       },
       {
         "id": "ai-in-government",
@@ -10170,54 +10227,41 @@
       {
         "id": "ai-talent-market",
         "name": "Рынок AI-талантов",
-        "momentum": 26,
+        "momentum": 31,
         "category": "emerging",
-        "rationale": "Вчера тренд был умеренным; сегодня новые сигналы пришли от планируемой забастовки медсестёр Kaiser из-за AI и скачка темы AI coding agents на 448% в Tech Topic Index.",
+        "rationale": "Вчера тренд был умеренным; сегодня появились два кадровых сигнала: FT указала премию для разработчиков с навыками AI-агентов, а ABC7 сообщил об уходе инженера Google Neel Nanda из-за AI-опасений.",
         "levels": [
           3,
-          8,
-          6
+          6,
+          7
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 2,
         "signal_urls": [
+          "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
           "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmk3QnJ6NWUwaVViVU1vakw5NlNmUEtQcnVKRGlzaWdaR2FrQlliYXloWnlkZXRwVTQ4Si01MTBFTjBhUm9DSGJ3djRtTjlQUzBSc2R2M3BHZWFQVEpjb3dEWmYtazhQVTFOLVo3cHhJbi1kUkp5Yko2V0F3R3RXV2ZyVnhCQQ?oc=5",
           "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHZHVVFOTlZDcVVVZkh3V3dFWEpPeGN3YTNXaGdYdUhpSUNvaDlVSzZtdDBQODhmVWJ4Mk9RaU5jY1JsQ2xpZWdiZW5Xc3ZPTWlwUEhwZHQ1anZlSHFWOUhsbTZ5bTB1bE9HeE42U3MxV2pXLUlVX3M5MEFFMjBVY3ZSbDJDWV82UTlhbXdDY0xpdF94dERHWnNLbFl3WXlVV2RQTWE1YTg5dENzZ05ScXpDQm5CcVBTSW9WR3Q4ZXpTaUx5Q3F4Q1lSc3hIQQ?oc=5"
         ],
         "quiet_days": 0
       },
       {
-        "id": "chip-export-control",
-        "name": "Экспортный контроль чипов",
-        "momentum": 35,
+        "id": "ai-content-boundaries",
+        "name": "Границы допуска AI-контента",
+        "momentum": 20,
         "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 44.",
+        "rationale": "Вчера тренд был слабым emerging; сегодня его поддержал новый сигнал от игровой индустрии: Futurism пишет о тревоге из-за клонирования крупнейших игр vibe-кодерами.",
         "levels": [
-          8,
-          4,
-          5
+          7,
+          5,
+          8
         ],
         "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 27,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 34.",
-        "levels": [
-          6,
-          7
+        "signal_count": 1,
+        "signal_urls": [
+          "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbllUOV9XLVI5VmYyRHlSa2w1ZGFsNUpDOGozTW1YYmxBNno2SEVaRnVWakp3cWJzcV8wZjA3MmVneXFwaXE2UmZkVTJabHhuR19nLVU0ZmRFaGF5Z3JIWWJWZkRvcWZ1QVppQ3dQaVVZdXlaWDJjamhhYm1BRUtKamNncTNlQnc?oc=5"
         ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
+        "quiet_days": 0
       },
       {
         "id": "ai-health-science-agents",
@@ -10280,23 +10324,6 @@
           8,
           2,
           1
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 3,
-        "carried": true
-      },
-      {
-        "id": "ai-content-boundaries",
-        "name": "Границы допуска AI-контента",
-        "momentum": 14,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 3); значение плавно снижается, вчера было 17.",
-        "levels": [
-          5,
-          7,
-          8
         ],
         "is_new": false,
         "signal_count": 0,
