@@ -10225,22 +10225,26 @@
   },
   {
     "date": "2026-12-20",
-    "generated_at": "2026-12-20T05:03:11.450Z",
+    "generated_at": "2026-12-20T17:03:02.844Z",
     "trends": [
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 68,
+        "momentum": 72,
         "category": "accelerating",
-        "rationale": "Вчера тренд был высоким; сегодня сигналы усилились через FAA, иск к Google по Gemini, export controls, судебный спор о ChatGPT и scrutiny AI-сканеров Hertz.",
+        "rationale": "Утром тренд уже был высоким; вечером сигналы усилились за счёт соглашения Google с FTC, школьных AI-политик в Англии, европейского налогового предупреждения и опроса о страхе AI-кризиса.",
         "levels": [
           8,
-          6,
+          7,
           3
         ],
         "is_new": false,
-        "signal_count": 4,
+        "signal_count": 5,
         "signal_urls": [
+          "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1",
+          "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjhucWNWM0N1N3N4OW04ci0za3lSdVozOUxEdXpCRk14dXRzSm0waE8zU2NXMVV3OEpMSEt5RFU2X19zaWZncDZtV1h0UWU3eEMweV9ERk8zcDJrb0NRWnQ4TWZTTE5KdmozcFpycERiMUMtWlFsVVNndDlTdDgybHpTVzR0SmZSWDJJdUVrd3MxbmtWcWFleFhIRUhvekFvZ3VFVk1ubzBtN2lacExQcEJBMnI5Yms?oc=5",
           "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
           "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
           "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
@@ -10250,25 +10254,73 @@
         "quiet_days": 0
       },
       {
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 44,
+        "category": "accelerating",
+        "rationale": "Утром тренд был на границе ускорения; вечером его поддержали FT о более жёстких условиях для OpenAI, Washington Post о неопределённости триллионной ставки и Bloomberg о критике темпов расходов.",
+        "levels": [
+          9,
+          2,
+          5,
+          1
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHkwMVd0SlJpZlNJNmZma0xKdG53S0duaFJmbldJcXFfVWxZSWlHVGdWVElqQ09tOXR6UVl5WFdhUnN6QXBBWUlENzJwNXdRTW5Gb3M3eE5Gc3I4VHhTMWJJZ1d1YVZUa19Ja2Y1QVdmYThtWmFsVlNtMHhyT19CMS1qTURNaEdoN2t0S0xWMDN0ZVQwcTJPZGU5YXNSd1pfaTdRdThMZEw5bW9M?oc=5",
+          "https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity",
+          "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+          "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+          "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/"
+        ],
+        "quiet_days": 0
+      },
+      {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "После вчерашних сигналов по агентам сегодня добавились Qwen4-адаптер для agentic coding, FrontierCutBench для полного цикла видеоагента и causal verification ответственности. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "momentum": 42,
+        "category": "accelerating",
+        "rationale": "После утреннего уровня 39 появились новые агентные сигналы: тест Skydive на iPhone, годовая фиксация перехода от чат-ботов к агентам и эксперимент Casado с постоянным AI-миром.",
         "levels": [
           6,
           5,
-          3
+          3,
+          7
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 5,
         "signal_urls": [
+          "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+          "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
           "https://huggingface.co/blog/qwen4-harness-adapters",
           "https://arxiv.org/abs/2612.29424v1",
           "https://arxiv.org/abs/2612.29395v1"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 50
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "От утреннего значения тренд усилился: заявка OpenAI на математический прорыв требует проверки, боты стали большинством интернета, а EFF выпустил инструмент против AI-обзоров поиска.",
+        "levels": [
+          6,
+          7,
+          8,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbThObWZIZXVtN2RnN0tWRnRBT19fbTRMZGo5Z2VaSG9SR0JVNVpHb19vWmVoeF9oUkg1LW5IV3VONVZic0wxRU52UWwtQlFzMmZpMm1PVEg5bmlzdFp1U0RmeUlCdkRFWkdBajNWNHo3cEdGOVR1czU3VHhjd1NCUldsSEZHdi0xZXM3YmFtdXJBazVBaS02SEdSN1RpdEh6QUZNSmR1MUNIMXZteWdMNDFicnJ0YXNuNUdDX3ZMYkJrSUJ2OW04QW9NcVlpd3lQSTNGbzRfV1RHZnFpcDZtaXYxTW5qWklJSk5pTDRnZlpOSzJtekdZU1U3dTFGQnB0Z2Q3aTAydTJ4UXRWemNfczlLcmdrMWp4ZkdNZmF4akdKRmRRaURFMDBHMnBYb2lMTTZrVS1wU2ZvVDRHRVc4M1FqSmlkWk9ESE9lVnVKdw?oc=5"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "agent-security",
@@ -10315,27 +10367,6 @@
         "raw_momentum": 44
       },
       {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был на границе ускорения; сегодня Bloomberg добавил финансовый scrutiny, а Broadwing и BAAJA показали, что капитальные затраты упираются в энергетику и подключение. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          9,
-          2,
-          1
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
-          "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-          "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 42
-      },
-      {
         "id": "closed-api-models",
         "name": "Закрытые API-модели",
         "momentum": 39,
@@ -10355,44 +10386,6 @@
         ],
         "quiet_days": 0,
         "raw_momentum": 41
-      },
-      {
-        "id": "physical-ai",
-        "name": "Физический AI и робототехника",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "После вчерашней робототехники сегодня добавились Greyshark-дроны, DARC для видео-моделей мира на периферии и FOCUS для качества роботизированных демонстраций. (Оценка модели 44: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          4,
-          6,
-          2
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "https://arxiv.org/abs/2612.29444v1",
-          "https://arxiv.org/abs/2612.29411v1"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 44
-      },
-      {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -39,
-        "category": "decelerating",
-        "rationale": "Негативный тренд получил новый сигнал: Bloomberg вынес сомнения в пике AI-earnings cycle и scrutiny финансирования инфраструктуры, но дополнительных независимых источников сегодня мало.",
-        "levels": [
-          9,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video"
-        ],
-        "quiet_days": 0
       },
       {
         "id": "open-weight-models",
@@ -10417,20 +10410,44 @@
       {
         "id": "ai-talent-market",
         "name": "Рынок AI-талантов",
-        "momentum": 36,
+        "momentum": 37,
         "category": "emerging",
-        "rationale": "Вместо зарплатных сигналов сегодня появились сигналы статуса и роли: Perceptyx фиксирует страх потери признания из-за AI, FAA меняет обязанности диспетчеров, Acemoğlu связывает AI с вытеснением работников.",
+        "rationale": "После утреннего значения 36 тренд получил новый тип сигнала: врачи получают оплату за создание AI-клонов, а европейские эксперты предупреждают о фискальных последствиях автоматизации труда.",
         "levels": [
           3,
+          5,
           8,
-          5
+          9
+        ],
+        "is_new": false,
+        "signal_count": 5,
+        "signal_urls": [
+          "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+          "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+          "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3ozdlBLRm9zUElIYnZjQlNRNWFNTktOdFFFQzRoZHpOck9DeXd2b2F5WEdFalM4RUJCcXN5ckJkZG1xRG5NbmZDcnFnVjNsVENzWHllZkRXcldCaUQzVHVSQnJIbmIxZ1hHaE9pVjdUeDF1c09NSGV6VnZXWDNfNTZ2NWRxRXg1UzdXdkZJYmlyYkw0YzVhbktOMHBKa1RHTENudHJXUjRadjFmNzZNbTFqTXBqQnozZENTaGRUVFc4bUt2SlZpNlFZa0M?oc=5",
+          "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "physical-ai",
+        "name": "Физический AI и робототехника",
+        "momentum": 35,
+        "category": "emerging",
+        "rationale": "Утром тренд был поддержан аппаратными и робототехническими сигналами; вечером он слабее, но сохраняется через материал MIT Technology Review о необходимости учить роботов движению на собственном теле.",
+        "levels": [
+          6,
+          4,
+          3
         ],
         "is_new": false,
         "signal_count": 3,
         "signal_urls": [
-          "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
-          "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU3ozdlBLRm9zUElIYnZjQlNRNWFNTktOdFFFQzRoZHpOck9DeXd2b2F5WEdFalM4RUJCcXN5ckJkZG1xRG5NbmZDcnFnVjNsVENzWHllZkRXcldCaUQzVHVSQnJIbmIxZ1hHaE9pVjdUeDF1c09NSGV6VnZXWDNfNTZ2NWRxRXg1UzdXdkZJYmlyYkw0YzVhbktOMHBKa1RHTENudHJXUjRadjFmNzZNbTFqTXBqQnozZENTaGRUVFc4bUt2SlZpNlFZa0M?oc=5",
-          "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+          "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "https://arxiv.org/abs/2612.29444v1",
+          "https://arxiv.org/abs/2612.29411v1"
         ],
         "quiet_days": 0
       },
@@ -10453,38 +10470,60 @@
         "quiet_days": 0
       },
       {
-        "id": "ai-audit-trust",
-        "name": "Доверие и аудит AI-результатов",
-        "momentum": 34,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 43.",
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -34,
+        "category": "decelerating",
+        "rationale": "Утром тренд был отрицательным; вечером он стал менее резким, но остаётся в минусе из-за более жёстких условий кредиторов для OpenAI и сомнений вокруг общей триллионной ставки.",
         "levels": [
-          6,
-          7,
-          8
+          9,
+          5
         ],
         "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHkwMVd0SlJpZlNJNmZma0xKdG53S0duaFJmbldJcXFfVWxZSWlHVGdWVElqQ09tOXR6UVl5WFdhUnN6QXBBWUlENzJwNXdRTW5Gb3M3eE5Gc3I4VHhTMWJJZ1d1YVZUa19Ja2Y1QVdmYThtWmFsVlNtMHhyT19CMS1qTURNaEdoN2t0S0xWMDN0ZVQwcTJPZGU5YXNSd1pfaTdRdThMZEw5bW9M?oc=5",
+          "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "ai-in-government",
         "name": "AI в госсекторе",
-        "momentum": 27,
+        "momentum": 32,
         "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 34.",
+        "rationale": "От утреннего значения тренд вырос умеренно: Минобороны Британии привлекает Valarian для уроков Украины, а взлом Home Affairs Австралии подчёркивает уязвимость цифрового контура государства.",
         "levels": [
           8,
-          3,
-          5
+          5,
+          2
         ],
         "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
+          "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "post-quantum-migration",
+        "name": "Переход к постквантовой криптографии",
+        "momentum": 14,
+        "category": "emerging",
+        "rationale": "От утреннего умеренного значения тренд получил один свежий корпоративный сигнал: MIT Technology Review связал AI-доступ к данным с предстоящими постквантовыми требованиями.",
+        "levels": [
+          5,
+          8,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "ai-health-science-agents",
@@ -10552,23 +10591,6 @@
         "signal_count": 0,
         "signal_urls": [],
         "quiet_days": 2,
-        "carried": true
-      },
-      {
-        "id": "post-quantum-migration",
-        "name": "Переход к постквантовой криптографии",
-        "momentum": 12,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 4); значение плавно снижается, вчера было 15.",
-        "levels": [
-          8,
-          2,
-          1
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 4,
         "carried": true
       }
     ]
