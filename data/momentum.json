@@ -1,224 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "generated_at": "2026-11-21T17:04:28.576Z",
-    "trends": [
-      {
-        "id": "agent-security",
-        "name": "Безопасность AI-агентов",
-        "momentum": 91,
-        "category": "accelerating",
-        "rationale": "Вчера тренд был предельно сильным; сегодня он остаётся высоким благодаря киберсигналам Wired и FT, а также новым методикам MM-SystemOneBias и Verify the Verifier.",
-        "levels": [
-          8,
-          6,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 3,
-        "signal_urls": [
-          "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-          "https://www.ft.com/content/3cf882c6-0be6-43f5-b01e-b6f765686c8b?syn-25a6b1a6=1",
-          "https://arxiv.org/abs/2611.26557v1",
-          "https://arxiv.org/abs/2611.26588v1"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "ai-regulation",
-        "name": "Регулирование AI",
-        "momentum": 84,
-        "category": "accelerating",
-        "rationale": "Вчера тренд был очень высоким; сегодня он немного ослаб по интенсивности, но получил новые сигналы: Китай стандартизирует токены, ООН не добилась обязательных правил, а США обсуждают разрешительную реформу.",
-        "levels": [
-          8,
-          1,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 3,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-11-21/china-plans-to-strengthen-ai-token-standards-in-computing-push",
-          "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlBHNDRGajl6SXlUeFNSVW15c1JpVEFJQ3RhVzRRZmhkWXdHSE8zTDJkSFk1MFRLZG51RURoSUZ1QTVKMEQ1QUVGOFNrZFQ3NzVoMGZ3aW54N0Y3Tk50UTMwNE90NnRzVlJ2ckdHdVU4NjBvWnNhTDh0Y1JXSmx5SUdmOWEyRjBJcGNZVXNjUGFlM0FXWXpWeDh3TkhwaXpiSzdDcmJpVlczRGFlMnVDZUFGeGg1MjVkWmY4N3JkWDRmVDBGNXFGdUxmQXN3eG8?oc=5",
-          "https://www.utilitydive.com/news/senate-passes-baaja-permitting-bill/875334/"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "agentic-platforms",
-        "name": "Агентные AI-платформы",
-        "momentum": 75,
-        "category": "accelerating",
-        "rationale": "После вчерашнего пика сигнал стал более исследовательским: PlayCraft использует агентный игровой опыт, O2LaF извлекает скрытые действия из видео, а PGX разделяет управление гуманоидом. (Оценка модели 78: независимых источников 1, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
-        "levels": [
-          6,
-          4,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://arxiv.org/abs/2611.26624v1",
-          "https://arxiv.org/abs/2611.26617v1",
-          "https://arxiv.org/abs/2611.26596v1"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 78
-      },
-      {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -66,
-        "category": "collapsing",
-        "rationale": "Вчера тренд уже был резко отрицательным; сегодня сигналы усилились, потому что Bloomberg связал рынок с опасениями по AI-расходам, а Тайвань ввёл меры после падения на AI-опасениях.",
-        "levels": [
-          9,
-          8,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/videos/2026-11-21/wall-street-confronts-ai-reality-check-video",
-          "https://www.bloomberg.com/news/articles/2026-11-21/taiwan-bans-short-sales-of-stocks-in-new-move-to-calm-markets"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
-        "momentum": 55,
-        "category": "accelerating",
-        "rationale": "По сравнению со вчерашним высоким уровнем сигнал остаётся сильным, но более проверочным: Bloomberg указал опасения по AI-расходам, а PJM и Utility Dive показывают давление дата-центров на мощность. (Оценка модели 58: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
-        "levels": [
-          9,
-          2,
-          1
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/videos/2026-11-21/wall-street-confronts-ai-reality-check-video",
-          "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/",
-          "https://www.utilitydive.com/news/the-grid-will-fall-short-of-ais-power-needs-6-resources-close-the-gap/874125/"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 58
-      },
-      {
-        "id": "chip-export-control",
-        "name": "Экспортный контроль чипов",
-        "momentum": 45,
-        "category": "accelerating",
-        "rationale": "Сегодня есть один сильный сигнал: FT пишет, что по мере AI-соперничества США и Китая фокус смещается к цепочкам поставок, что расширяет поле контроля за пределы отдельных чипов. (Оценка модели 31: снижение за день ограничено −15.)",
-        "levels": [
-          5,
-          4,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.ft.com/content/cd4ecaf3-0ded-4830-94a8-4d9c24098c07?syn-25a6b1a6=1"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 31
-      },
-      {
-        "id": "ai-energy",
-        "name": "Энергетика для AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был сильным; сегодня он укрепился конкретными инфраструктурными фактами: 50-МВт PPA Google, спор PJM по дата-центрам и правила ride-through для сетевой надёжности. (Оценка модели 63: независимых источников 1, для «ускоряется» нужно от 3.)",
-        "levels": [
-          1,
-          2,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.utilitydive.com/news/google-signs-50-mw-superhot-geothermal-ppa-with-quaise-energy/875217/",
-          "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/",
-          "https://www.utilitydive.com/news/grid-operators-data-center-ride-through-rules-ercot-nerc/873466/"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 63
-      },
-      {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был умеренным; сегодня он слегка усилился, потому что Hugging Face и OpenRouter связали open-weight модели с более простым запуском через сервисный слой.",
-        "levels": [
-          5,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://huggingface.co/blog/openrouter"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "ai-talent-market",
-        "name": "Рынок AI-талантов",
-        "momentum": 36,
-        "category": "emerging",
-        "rationale": "По сравнению со вчерашним уровнем сигнал слабее: HR Dive дал общий кадровый факт о карьерном развитии, а TechCrunch показал новую форму лицензирования внешности актёра для AI-контента.",
-        "levels": [
-          3,
-          5,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://www.hrdive.com/news/career-development-top-reason-people-apply-for-and-leave-jobs/875351/",
-          "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "synthetic-data",
-        "name": "Синтетические данные",
-        "momentum": 24,
-        "category": "emerging",
-        "rationale": "Тренд получил точечный сигнал: статья Bio-PM исследует синтетические IMU-данные для задач распознавания активности, где сбор и разметка реальных данных дороги.",
-        "levels": [
-          6,
-          5,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://arxiv.org/abs/2611.26607v1"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "closed-api-models",
-        "name": "Закрытые API-модели",
-        "momentum": 34,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 42.",
-        "levels": [
-          7,
-          8,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      }
-    ]
-  },
-  {
     "date": "2026-11-22",
     "generated_at": "2026-11-22T17:04:57.548Z",
     "trends": [
@@ -10591,6 +10372,359 @@
         "signal_count": 0,
         "signal_urls": [],
         "quiet_days": 2,
+        "carried": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "generated_at": "2026-12-21T05:03:04.417Z",
+    "trends": [
+      {
+        "id": "ai-regulation",
+        "name": "Регулирование AI",
+        "momentum": 76,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был уже сильным; сегодня его поддержали принятие Сенатом новых ограничений на экспорт ИИ-чипов, иск против Google из-за Gemini и правило Georgia PSC для крупных нагрузок.",
+        "levels": [
+          8,
+          4,
+          2
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-talent-market",
+        "name": "Рынок AI-талантов",
+        "momentum": 42,
+        "category": "accelerating",
+        "rationale": "Сигналы сегодня относятся не к найму, а к статусу труда: работники опасаются потери признания из-за ИИ, врачи монетизируют экспертные клоны, Anthropic ищет учёных для проверки гипотез Claude.",
+        "levels": [
+          3,
+          7,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+          "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "chip-export-control",
+        "name": "Экспортный контроль чипов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "После вчерашних сигналов тренд усилился, но остаётся ограниченным двумя основными линиями: новый законопроект США и расследование Сингапура вокруг Megaspeed.",
+        "levels": [
+          8,
+          4,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
+          "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY3F4cDlSY1JvcFR1cXRIRzFQeTJ3Y1pnUnR0NGpqTmtjRDNoVWxEZXdzcWgxT20xRWZWbmhUd19rdkxCckNLekZHdkZCSmlncVdXZTJicWl6RlZJY3kzVkhYQ0ZtbmFub2dZeE1Uakp4UlEzVmRGaHpXUEtKenZtbnNzSTV6WnhPUkE?oc=5"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "agent-security",
+        "name": "Безопасность AI-агентов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера тренд был на границе ускорения; сегодня его резко усилили инцидент EIM1, Certified Taps для агентных цепочек и PolyClone как угроза извлечения LLM. (Оценка модели 47: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "levels": [
+          6,
+          8,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "https://arxiv.org/abs/2612.31144v1",
+          "https://arxiv.org/abs/2612.31139v1"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 47
+      },
+      {
+        "id": "agentic-platforms",
+        "name": "Агентные AI-платформы",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Сигналы стали разнообразнее: Thaw моделирует совместную работу во времени, ИИ-переговорщики тестируются на eBay, а Decision Certificates формализуют решения агентов с инструментами. (Оценка модели 49: независимых источников 1, для «ускоряется» нужно от 3.)",
+        "levels": [
+          6,
+          5,
+          3
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.31169v1",
+          "https://arxiv.org/abs/2612.31168v1",
+          "https://arxiv.org/abs/2612.31172v1"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 49
+      },
+      {
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "По сравнению со вчерашним уровнем сигнал усилили одобрение 5,2 ГВт генерации для кампуса Meta, edge-вычисления Highland и рост корейского экспорта полупроводников. (Оценка модели 49: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "levels": [
+          2,
+          4,
+          9
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172",
+          "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071",
+          "https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 49
+      },
+      {
+        "id": "ai-energy",
+        "name": "Энергетика для AI",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Тренд перешёл из общего фона в конкретные правила и площадки: Луизиана одобрила газовые станции для Meta, Georgia PSC изменила распределение топливных расходов, Highland ищет вычисления на малых подключениях. (Оценка модели 45: независимых источников 1, для «ускоряется» нужно от 3.)",
+        "levels": [
+          1,
+          2,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172",
+          "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+          "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 45
+      },
+      {
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера тренд был близок к ускорению; сегодня его поддержали Villanova-2B, материалы по Qwen4-адаптерам и Granite Switch как элементы открытого обмена модельными артефактами. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "levels": [
+          7,
+          6,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.31152v1",
+          "https://huggingface.co/blog/qwen4-harness-adapters",
+          "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 42
+      },
+      {
+        "id": "closed-api-models",
+        "name": "Закрытые API-модели",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Сигналы смешанные: Gemini Helium снижает токеновую стоимость закрытой модели, но инцидент EIM1 и иск к Google усиливают требования к контролю закрытых систем. (Оценка модели 40: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "levels": [
+          6,
+          8,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+          "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 40
+      },
+      {
+        "id": "physical-ai",
+        "name": "Физический AI и робототехника",
+        "momentum": 38,
+        "category": "emerging",
+        "rationale": "Вчерашний сигнал о роботах получил инфраструктурное продолжение: Greyshark-дроны применяются для подводной защиты, Voltera расширяет депо роботакси, а Highland переносит edge-вычисления на физические площадки.",
+        "levels": [
+          4,
+          2,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "https://www.utilitydive.com/news/robotaxi-charging-depots-proliferate-across-the-us/877368/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-health-science-agents",
+        "name": "AI-агенты в медицине и науке о здоровье",
+        "momentum": 29,
+        "category": "emerging",
+        "rationale": "После вчерашнего умеренного сигнала тренд усилился: Anthropic предлагает до $100 млн на биологические гипотезы Claude, PhotoMechBench проверяет научных агентов, а врачи становятся источником ИИ-клонов.",
+        "levels": [
+          7,
+          6,
+          3
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "https://arxiv.org/abs/2612.31142v1",
+          "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -25,
+        "category": "decelerating",
+        "rationale": "Вчера отрицательный тренд был сильнее; сегодня подтверждений меньше, но FT описывает ухудшение настроений в китайской ИИ-индустрии, а OpenAI отложила устройство и ищет деловое применение.",
+        "levels": [
+          5,
+          9,
+          4
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+          "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 31,
+        "category": "emerging",
+        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
+        "levels": [
+          6,
+          7,
+          8,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 0,
+        "signal_urls": [],
+        "quiet_days": 1,
+        "carried": true
+      },
+      {
+        "id": "ai-in-government",
+        "name": "AI в госсекторе",
+        "momentum": 26,
+        "category": "emerging",
+        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 32.",
+        "levels": [
+          8,
+          5,
+          2
+        ],
+        "is_new": false,
+        "signal_count": 0,
+        "signal_urls": [],
+        "quiet_days": 1,
+        "carried": true
+      },
+      {
+        "id": "sovereign-ai",
+        "name": "Суверенный AI (национальные модели)",
+        "momentum": 14,
+        "category": "emerging",
+        "rationale": "Новых сигналов нет (дней подряд: 4); значение плавно снижается, вчера было 18.",
+        "levels": [
+          8,
+          7,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 0,
+        "signal_urls": [],
+        "quiet_days": 4,
+        "carried": true
+      },
+      {
+        "id": "ai-content-boundaries",
+        "name": "Границы допуска AI-контента",
+        "momentum": 13,
+        "category": "emerging",
+        "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 16.",
+        "levels": [
+          7,
+          5,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 0,
+        "signal_urls": [],
+        "quiet_days": 2,
+        "carried": true
+      },
+      {
+        "id": "classic-saas",
+        "name": "Классический SaaS под давлением AI",
+        "momentum": 13,
+        "category": "emerging",
+        "rationale": "Новых сигналов нет (дней подряд: 3); значение плавно снижается, вчера было 16.",
+        "levels": [
+          5,
+          3,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 0,
+        "signal_urls": [],
+        "quiet_days": 3,
+        "carried": true
+      },
+      {
+        "id": "post-quantum-migration",
+        "name": "Переход к постквантовой криптографии",
+        "momentum": 11,
+        "category": "emerging",
+        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 14.",
+        "levels": [
+          5,
+          8,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 0,
+        "signal_urls": [],
+        "quiet_days": 1,
         "carried": true
       }
     ]
