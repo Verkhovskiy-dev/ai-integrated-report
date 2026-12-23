@@ -10530,42 +10530,72 @@
   },
   {
     "date": "2026-12-23",
-    "generated_at": "2026-12-23T05:03:27.404Z",
+    "generated_at": "2026-12-23T17:03:26.282Z",
     "trends": [
+      {
+        "id": "agent-security",
+        "name": "Безопасность AI-агентов",
+        "momentum": 69,
+        "category": "accelerating",
+        "rationale": "Вчера тренд уже был сильным; вечером он усилился из-за роста обращений Cloudflare на 3000%, сообщения FT об Artex и Hermes, платформы Tata и FinMAS для финансовых многоагентных систем. (Оценка модели 70: рост за день ограничен +15.)",
+        "levels": [
+          6,
+          8,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 5,
+        "signal_urls": [
+          "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+          "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
+          "https://arxiv.org/abs/2612.35728",
+          "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+          "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+          "https://arxiv.org/abs/2612.36593v1"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 70
+      },
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 80,
+        "momentum": 69,
         "category": "accelerating",
-        "rationale": "Вчера тренд был на уровне 84; сегодня сигнал чуть слабее, но остаётся высоким: мировое соглашение Grammarly, экспортный контроль чипов и иск к Tesla дают разные юридические контуры AI.",
+        "rationale": "После утреннего пика экспортного контроля вечер дал более прикладные сигналы: законы Иллинойса, судебное указание по AI-текстам и проверку AI-транскрипции полицейским надзором. (Оценка модели 65: снижение за день ограничено −15.)",
         "levels": [
           8,
-          7,
-          4
+          3
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 5,
         "signal_urls": [
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmZTSTg4NTVyWTFiMjh3OE1pNmFCY2lyOUtkWnRZTkhHLWRZSmpFR1ViN0JvZUhjYV82RmhRUkRHcnVJaUE5c003MUhnNmktU2tRTGtXcGpyWTd2YzdPSW44X0U0YmtvTGExUlZMSGRjQ1JiWlNYd05hdUsxbHhjX1RBaEMwcTRrWjJJSFE5ZmlJVFQ3eS1kb015QWZpbVZrRGhnbGJ1bzlqeHVLQ0pCSFRKMA?oc=5",
+          "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
+          "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
           "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
           "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
           "https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video"
         ],
-        "quiet_days": 0
+        "quiet_days": 0,
+        "raw_momentum": 65
       },
       {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 63,
+        "momentum": 60,
         "category": "accelerating",
-        "rationale": "Вчера тренд был на уровне 58; сегодня его поддержали Friend с поручениями за $999 в месяц, Pickle с раундом и телеком-партнёрствами, а также работа о повторном использовании трасс агентных задач.",
+        "rationale": "Вечерние сигналы сместили фокус с запусков продуктов на инфраструктуру: CoPack-Agents для совместного запуска агентов, AWS Quick для агентной BI-миграции и CliniAtlas как медицинская агентная обвязка.",
         "levels": [
-          5,
           6,
-          9
+          5
         ],
         "is_new": false,
         "signal_count": 3,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.35695",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRjVaVEYxb1BTTElsT0gtams5NzFrSVllSG9jcm1vTFJHOThsdklqaHVpZ2RqV2JUZXd5Y2hfQmJrNHlYN2N2TUQ4aU1VbjZKZ1VuMUpPRXB6NWtzQldYV2tpaFFkUDBNQnl4djhPZWRWbnowZEo5WFZZT3ZCMU5NcDNlUnZqQ0xQYmx0cndpU2tHdGVyWEt2a2psZHN3cU9xb1pNVld1dEExd1ZrMS01OFBn?oc=5",
+          "https://arxiv.org/abs/2612.35713",
           "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
           "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZRWJaVzVVRjVKQUhnYWlJdW81dkY3UHRwMVVsWnhUTGI5N3B2S2RMaHBKQ3NZN3l2cldnV293WWFPN0IxQkk1SFdaNGJOODFOcHZOU1hxWlN0Zk4tX05OVXJaSEZuRkFPQ0J2MGhQVU1mZTd4b1JFdzc3cDFJT2c?oc=5",
           "https://arxiv.org/abs/2612.36633v1"
@@ -10573,65 +10603,89 @@
         "quiet_days": 0
       },
       {
-        "id": "agent-security",
-        "name": "Безопасность AI-агентов",
-        "momentum": 61,
-        "category": "accelerating",
-        "rationale": "Вчера тренд был на уровне 54; сегодня он усилился из-за данных METR о саботаже агентами, отчёта Anthropic об исправлениях уязвимостей и работы о встроенной модерации в одной модели.",
-        "levels": [
-          6,
-          8,
-          3
-        ],
-        "is_new": false,
-        "signal_count": 3,
-        "signal_urls": [
-          "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-          "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-          "https://arxiv.org/abs/2612.36593v1"
-        ],
-        "quiet_days": 0
-      },
-      {
         "id": "ai-capex",
         "name": "AI-CapEx и инфраструктура",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 39; сегодня сигналы усилились, потому что крупнейшая сеть обсуждает остановку подключений ЦОД, PJM недобрал мощность, а Johns Hopkins указал на будущий дефицит сетевого оборудования. (Оценка модели 45: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "momentum": 45,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был на границе ускорения; сегодня его поддержали flexible interconnection PPL/Camus, задержки 34 ГВт во Внутренней Монголии и рост лабораторного оборудования на $270 млрд.",
         "levels": [
           2,
           4,
           9
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 4,
         "signal_urls": [
+          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5",
+          "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
           "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
           "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-pjm-s-power-auction-falls-short-of-target",
           "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 45
+        "quiet_days": 0
+      },
+      {
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 42,
+        "category": "accelerating",
+        "rationale": "Вечером open-weight появился в двух разных ролях: FT связал китайские open-weight модели с инструментами взлома, а CoPack-Agents описал локальный запуск агентов рядом с open-weight LLM.",
+        "levels": [
+          7,
+          6,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+          "https://arxiv.org/abs/2612.35695",
+          "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "https://arxiv.org/abs/2612.36607v1"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "ai-energy",
         "name": "Энергетика для AI",
         "momentum": 39,
         "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 39; сегодня он усилился за счёт проекта морского дата-центра у Норвегии и роста внимания к сетевым расходам, которые LBNL связывает с розничными ценами. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "rationale": "Вечерние сигналы были сильными, но их всего два независимых: гибкое подключение дата-центров PPL/Camus и сетевые задержки китайского 34-гигаваттного AI-кластера.",
         "levels": [
-          1,
           2,
-          9
+          1
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
+          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5",
           "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWXh5dWwxWHppY21EMlRpdmV5VExXQW52ay1YM1hVMDFlQXgzYXQ4LTdOSThwdTBLaG9QUXRVT2VDNkRoVjlMUlRmMENVNzZfYnVyR0dpaVFJeDJkRFp1RUdJRXI5VTRwNHZlbFpNMUpZYUVFTVhQeDQ2MnE5d0NCZ2hHYWV3VGpYeEllVkhwSEFRR1gyUE5Lc3BTaHVuNk5rWU1rOTA2MzhmTGVYRGt3QW1IZXI2b0R0Z3YtZndiSGtMSWI0bmFvSnN5N3hmSGFZVFpBWVZLTHN1aFhYVVE?oc=5",
           "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/"
         ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вечером появились независимые сигналы доверия: карта AI-оценивания Hugging Face, CliniAtlas на 525 медицинских кейсах и работа о недовыявленных оценках цепочек рассуждений. (Оценка модели 40: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "levels": [
+          7,
+          6,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "https://arxiv.org/abs/2612.35713",
+          "https://arxiv.org/abs/2612.35873"
+        ],
         "quiet_days": 0,
-        "raw_momentum": 43
+        "raw_momentum": 40
       },
       {
         "id": "chip-export-control",
@@ -10655,25 +10709,6 @@
         "raw_momentum": 46
       },
       {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 35; сегодня он усилился умеренно благодаря открытому Skydive-Neo и материалу Liquid AI об ускорении LFM3 на ноутбуках и телефонах.",
-        "levels": [
-          6,
-          7,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://arxiv.org/abs/2612.36607v1",
-          "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-        ],
-        "quiet_days": 0
-      },
-      {
         "id": "sovereign-ai",
         "name": "Суверенный AI (национальные модели)",
         "momentum": 39,
@@ -10694,19 +10729,40 @@
         "raw_momentum": 43
       },
       {
-        "id": "ai-in-government",
-        "name": "AI в госсекторе",
-        "momentum": 36,
+        "id": "ai-talent-market",
+        "name": "Рынок AI-талантов",
+        "momentum": 38,
         "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 34; сегодня он немного усилился: разведслужбы США работают с AI-фирмами, а Австралия приостанавливает цифровые госуслуги из-за киберриска.",
+        "rationale": "Сигнал усилился за счёт инициативы Белого дома с SHRM, LinkedIn, Indeed и Workday, а также запуска Центра прикладного искусственного интеллекта в NECC.",
         "levels": [
-          8,
-          2,
-          7
+          3,
+          7,
+          8
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 2,
         "signal_urls": [
+          "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTjlXaUUtSWxIOTlJOF8xbEFXVUlxR0xSaE45dVJLVWk0eERVZHd1TlpwbGN3RTU2TWoxT29WY0p0OUdVYUp4dWxQalVoT05EZEtrR3p1RjBjcktmc1h4U3RaQ3JfTHBHaHNJZmlSeVB5elBlRzFPMmttWFlYLUxyNHphdlN5ZS1OT0hld0tfTQ?oc=5",
+          "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3ZPd2xHY21WbjVZeHpzdlh4YTNTRzZhUGFSbDdwRzM3NGEyUV9yY0Q1MnpvdXZPQUtGX0xXeVNaVE1tMWpEeExtUVRIdEJmZTIzMGdkSDl3NHJnbjdSTmlBUU1KZTBhZE9oQlhTcF94TXVFTUhEbjFTOU5VX251Yw?oc=5"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-in-government",
+        "name": "AI в госсекторе",
+        "momentum": 37,
+        "category": "emerging",
+        "rationale": "Вечером тренд получил смешанный сигнал: полицейский надзор Англии и Уэльса заявил, что AI-транскрипция требует больше проверки, а arXiv описал AI в военном планировании и варгейминге.",
+        "levels": [
+          8,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
+          "https://arxiv.org/abs/2612.35591",
           "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
           "https://www.bloomberg.com/news/articles/2026-12-23/australian-securities-investments-commission-halts-online-services-corporate-cyber-risk"
         ],
@@ -10717,33 +10773,17 @@
         "name": "Физический AI и робототехника",
         "momentum": 35,
         "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 30; сегодня он усилился через демонстрацию агентного управления Microduck в Isaac Sim и Jetson, а также препринт BBM о моделях для embodied intelligence.",
+        "rationale": "После утренних робототехнических сигналов вечером добавился Ash: реальная роботизированная рука управляется с 8 GB Jetson навыками из симуляции.",
         "levels": [
-          6,
-          4
+          4,
+          6
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
+          "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
           "https://arxiv.org/abs/2612.36600v1"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "ai-talent-market",
-        "name": "Рынок AI-талантов",
-        "momentum": 33,
-        "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 43; сегодня сигнал слабее и представлен главным образом забастовкой медсестёр Kaiser Permanente из-за AI-защит в больницах.",
-        "levels": [
-          3,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3ZPd2xHY21WbjVZeHpzdlh4YTNTRzZhUGFSbDdwRzM3NGEyUV9yY0Q1MnpvdXZPQUtGX0xXeVNaVE1tMWpEeExtUVRIdEJmZTIzMGdkSDl3NHJnbjdSTmlBUU1KZTBhZE9oQlhTcF94TXVFTUhEbjFTOU5VX251Yw?oc=5"
         ],
         "quiet_days": 0
       },
@@ -10768,16 +10808,17 @@
       {
         "id": "ai-market-repricing",
         "name": "Переоценка AI-активов",
-        "momentum": -24,
+        "momentum": -20,
         "category": "decelerating",
-        "rationale": "Вчера тренд был на уровне -31; сегодня негативный сигнал сохраняется, но стал менее широким: Bloomberg отметил уход из AI-нагруженных имён в Гонконге, тогда как Bitcoin вырос на исследовании Anthropic.",
+        "rationale": "Вчера тренд был отрицательным; сегодня он немного смягчён разнонаправленными сигналами: Bernstein говорит о перекapitalизации, но Abu Dhabi AI-стартап всё равно ищет оценку $3 млрд.",
         "levels": [
-          9,
-          7
+          9
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 2,
         "signal_urls": [
+          "https://www.bloomberg.com/news/videos/2026-12-23/investors-overcapitalizing-ai-sector-says-bernstein-video",
+          "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
           "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-stocks-outperform-as-buyers-target-beaten-down-shares",
           "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
         ],
@@ -10813,23 +10854,6 @@
         "signal_count": 0,
         "signal_urls": [],
         "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "ai-audit-trust",
-        "name": "Доверие и аудит AI-результатов",
-        "momentum": 25,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 2); значение плавно снижается, вчера было 31.",
-        "levels": [
-          6,
-          7,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 2,
         "carried": true
       }
     ]
