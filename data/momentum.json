@@ -10547,23 +10547,26 @@
   },
   {
     "date": "2026-12-24",
-    "generated_at": "2026-12-24T05:03:07.051Z",
+    "generated_at": "2026-12-24T17:03:24.495Z",
     "trends": [
       {
         "id": "agent-security",
         "name": "Безопасность AI-агентов",
-        "momentum": 78,
+        "momentum": 83,
         "category": "accelerating",
-        "rationale": "Вчера тренд уже был сильным; сегодня его усилили OpenAI с возвратом экспериментальной модели под ограничениями, отчёты METR, Agentic Sentinel, AWS guardrails и сделка Palo Alto Networks.",
+        "rationale": "Вчера тренд уже был сильным; сегодня его усилили препринты о нечестности моделей, цепочке доказательств безопасности, социальной манипуляции агентов и предупреждения о AI-кибератаках.",
         "levels": [
           6,
-          7,
-          5,
-          8
+          8,
+          5
         ],
         "is_new": false,
         "signal_count": 5,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.37768",
+          "https://arxiv.org/abs/2612.37840",
+          "https://arxiv.org/abs/2612.38043",
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUh6X0QtRC1Zejd4eFlZZ1ZfdVB1VUZWM1N5RmtFblU4a1QyTUJuNEU0Y1AzbzlSaVJLV1dTQWQzVHRvWXF4em9WVDVzY1MtMzk2LXRZVy1sakpQRlF6UDE2TXdGcXRNOFpBeHdlb2taSlQtbnF2UEVLcC1udXNPN0JYdEl3bXhkdWlwbldXeE1QVjB4MktMdzVYYVbSAaIBQVVfeXFMT2lKNHhYNHJHR3pmRG5mSzVocHZWM181ZTJUd1BzRDAxSUd5UzFDS2xQdlBfRjRzUU9YNHF3NGRFZzR2bGlYbFF2dU1Pc3c5NEhhREktOFltNU9vT2RXcHltd1pwRXRQamltY2dqQ1lrcHdlcjJFWEQ2VVR4cjlsZVFNbkdWNGxhc0Q1eHhMQm9XdVYxSk9rRkhCeVFyVWRaTG9B?oc=5",
           "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
           "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
           "https://arxiv.org/abs/2612.38804v1",
@@ -10575,84 +10578,117 @@
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 54,
+        "momentum": 59,
         "category": "accelerating",
-        "rationale": "Вчера регулирование уже ускорялось; сегодня добавились предложение федерального агентства, предупреждение о защите информаторов, правила IDHR для работодателей и вмешательство SEC в терминологию IPO Anthropic. (Оценка модели 76: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+        "rationale": "Вчера регулирование уже ускорялось; сегодня добавились судебный запрет Meta Smart Glasses, раскрытые материалы иска Entrepreneur к Meta и правила Техаса для крупных нагрузок.",
         "levels": [
           8,
-          3,
-          9
+          2,
+          7
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 4,
         "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+          "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
           "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
           "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHN3cnp5QWFjU01wME9YZFFYd1QybzIyTUdwY1ZGR3RzcXVnVWhkWmZNdlNvdEk3Z1RUOC1aR2dGZ1hMbUlERmFyUHlPOUhzT1pQY09wWFotZ0s4QS1DejV5YTZWNC1ULWtkRjU3VEhIRWVpcHR5Sk5OQmNxb29ZRDYtS1JMRzl4bkxsSmRucGViM0wwaXhSSmJ2UlByX3YxbFNV?oc=5",
           "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNJaXNFMU1RVWV1WV91U1dUWTZzQjgwRHlFaE5NNjlELW85OVI1UmNQMlM4bHhUOEIxZzNXenA3RXFTWWRFdFNRTEVTOUw0Q2FsaUdjWXBSdHNVbkRjbkxXQmN3YTQ4enpPSEhJT0ZhNEFRaXhodlBPc0RZR1ZEUUtXU1hZMzlJ?oc=5",
           "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 76
+        "quiet_days": 0
       },
       {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 45,
+        "momentum": 52,
         "category": "accelerating",
-        "rationale": "Вчера агентные платформы были в ускорении; сегодня Anthropic описана как организация с десятками тысяч агентов, AWS расширила AgentCore, а ITR и PREACT уточнили методы работы агентных систем. (Оценка модели 67: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+        "rationale": "Вчера тренд ускорялся; сегодня добавились Things с ChatGPT и Claude, PEB для производственных агентов, 8B-операционный агент и сообщение о социальных связях между AI-агентами.",
         "levels": [
-          3,
           5,
-          6
+          6,
+          3
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
+          "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "https://arxiv.org/abs/2612.37838",
+          "https://arxiv.org/abs/2612.38017",
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHhUaGRZSXZnLWd2R3RCS0M5SU0zSDBkTDZkYXZURVBOdVBHbVhsZ3dhV1lWa0ItNnFQWDRSazkyTHZtWm9VdzJvbmpDUXZ3dS1CcE9EekRzU1FkcnNDbDd3dG5RYVlfd0kxYzgtVW4yMWwzRU1RNDlMUHFVXzdqSU5DUDZCb2VEemNCOExoR1JSaFJpYURvLTkybERQd05SMlhZaUowNU9DQ05fbV9PdV9tOA?oc=5",
           "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
           "https://arxiv.org/abs/2612.38798v1",
           "https://arxiv.org/abs/2612.38783v1"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 67
-      },
-      {
-        "id": "physical-ai",
-        "name": "Физический AI и робототехника",
-        "momentum": 45,
-        "category": "accelerating",
-        "rationale": "Вчера тренд был развивающимся; сегодня его усилили китайская ставка на робототехнику, демонстрация Microduck на Jetson, работа о world models для внешних сил и TacDuo для тактильного восприятия.",
-        "levels": [
-          4,
-          6,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 3,
-        "signal_urls": [
-          "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
-          "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-          "https://arxiv.org/abs/2612.38820v1",
-          "https://arxiv.org/abs/2612.38778v1"
-        ],
         "quiet_days": 0
       },
       {
-        "id": "ai-talent-market",
-        "name": "Рынок AI-талантов",
-        "momentum": 42,
-        "category": "accelerating",
-        "rationale": "Вчера рынок талантов развивался; сегодня сигналы сместились от найма к статусу ролей: агенты внутри Anthropic, забастовка медсестёр из-за AI и активный HR-найм в AI-связанных компаниях.",
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера тренд был на границе ускорения; сегодня его усилили вопросы Bloomberg об отдаче AI-CapEx, ставка Google на AI-чипы и сетевые ограничения для крупных нагрузок. (Оценка модели 44: независимых источников 2, для «ускоряется» нужно от 3.)",
         "levels": [
-          3,
-          5,
-          8
+          9,
+          2,
+          4
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 2,
         "signal_urls": [
-          "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-          "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelMxLXEta2lHMnM1TUlZNkRCQ01fVXN5QmRMM3RMQ3JvTl93OHBTTVFmSEJjcnRUeHRrNFdmODBURmJHSkdpZ3pmM1E4WEJOWnVja2NqUE42SWZmWHJwTkZtSDFEQ2JOTk14S21TSW9yV3dpMnUtTllrdkNISnltck1ST05ydzhKU0w5Y0tnd0prMmYzMTdIdldkaEVNdVFOT0RweXBDSWdHa0VldnVDbnF1YmFKQzNCUEE?oc=5",
-          "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/"
+          "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
+          "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+          "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
+          "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+          "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568",
+          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 44
+      },
+      {
+        "id": "ai-energy",
+        "name": "Энергетика для AI",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера тренд держался как инфраструктурный; сегодня независимые сигналы о передаче, дефиците трансформаторов, техасской оплате крупных нагрузок и батарее Dominion усилили нижний контур. (Оценка модели 47: независимых источников 1, для «ускоряется» нужно от 3.)",
+        "levels": [
+          2,
+          1,
+          9
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+          "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+          "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
+          "https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588/",
+          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568",
+          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 47
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера тренд был умеренным; сегодня его усилили MathStack-DE, ReasonBench, диагностика скрытых состояний, Reveal Policies и MAS-Babel как новые способы проверять результаты моделей.",
+        "levels": [
+          6,
+          7
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.37875",
+          "https://arxiv.org/abs/2612.37882",
+          "https://arxiv.org/abs/2612.37899",
+          "https://arxiv.org/abs/2612.37904",
+          "https://arxiv.org/abs/2612.38051"
         ],
         "quiet_days": 0
       },
@@ -10678,47 +10714,6 @@
         "raw_momentum": 47
       },
       {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера сигнал был инфраструктурным; сегодня SK Hynix добавила фонд на $10 млрд, Amazon и Vistra обсуждают 960 МВт SMR, а PJM сообщил дефицит надёжности 16 ГВт. (Оценка модели 52: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          9,
-          1,
-          2,
-          4
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568",
-          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 52
-      },
-      {
-        "id": "ai-energy",
-        "name": "Энергетика для AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был развивающимся; сегодня есть два сильных, но не массовых сигнала: проект Vistra и Amazon на SMR и дефицит надёжности PJM, поэтому импульс удержан без резкого скачка.",
-        "levels": [
-          1,
-          2,
-          9
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568",
-          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
-        ],
-        "quiet_days": 0
-      },
-      {
         "id": "open-weight-models",
         "name": "Open-weight модели",
         "momentum": 39,
@@ -10737,6 +10732,48 @@
         ],
         "quiet_days": 0,
         "raw_momentum": 43
+      },
+      {
+        "id": "physical-ai",
+        "name": "Физический AI и робототехника",
+        "momentum": 38,
+        "category": "emerging",
+        "rationale": "Вчера тренд ускорялся сильнее; сегодня новый независимый сигнал один — партнёрство Renesas и Atom по чипам для гуманоидных роботов, поэтому импульс ниже порога ускорения.",
+        "levels": [
+          4,
+          5,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+          "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+          "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "https://arxiv.org/abs/2612.38820v1",
+          "https://arxiv.org/abs/2612.38778v1"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-talent-market",
+        "name": "Рынок AI-талантов",
+        "momentum": 35,
+        "category": "emerging",
+        "rationale": "Вчера тренд был сильнее из-за конкретных кадровых событий; сегодня остался в основном макросигнал FT о снижении ценности человеческого капитала под давлением роботов.",
+        "levels": [
+          3,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1",
+          "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelMxLXEta2lHMnM1TUlZNkRCQ01fVXN5QmRMM3RMQ3JvTl93OHBTTVFmSEJjcnRUeHRrNFdmODBURmJHSkdpZ3pmM1E4WEJOWnVja2NqUE42SWZmWHJwTkZtSDFEQ2JOTk14S21TSW9yV3dpMnUtTllrdkNISnltck1ST05ydzhKU0w5Y0tnd0prMmYzMTdIdldkaEVNdVFOT0RweXBDSWdHa0VldnVDbnF1YmFKQzNCUEE?oc=5",
+          "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "ai-health-science-agents",
@@ -10758,39 +10795,40 @@
         "quiet_days": 0
       },
       {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -24,
-        "category": "decelerating",
-        "rationale": "Вчера тренд был отрицательным; сегодня его поддерживают опасения пузыря в китайской робототехнике и учёт AI главой Банка Японии при выборе темпа ставок, но новых массовых рыночных данных нет.",
+        "id": "classic-saas",
+        "name": "Классический SaaS под давлением AI",
+        "momentum": 25,
+        "category": "emerging",
+        "rationale": "Вчера тренд был слабее; сегодня Things показал типовой путь, при котором SaaS-приложение отдаёт создание задач и управление расписанием внешним AI-ассистентам.",
         "levels": [
-          9,
-          4
+          5,
+          3
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 1,
         "signal_urls": [
-          "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
-          "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5"
+          "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
         ],
         "quiet_days": 0
       },
       {
-        "id": "ai-audit-trust",
-        "name": "Доверие и аудит AI-результатов",
-        "momentum": 31,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -18,
+        "category": "decelerating",
+        "rationale": "Вчера тренд был отрицательным; сегодня негатив смягчён словами Jeanne Sun о чрезмерных страхах, но Bloomberg-сигнал Gayeski сохраняет вопрос возвратности AI-CapEx.",
         "levels": [
-          7,
-          6,
-          8
+          9
         ],
         "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
+          "https://www.bloomberg.com/news/videos/2026-12-24/fears-have-eased-expectations-on-ai-trade-jeanne-sun-video",
+          "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "sovereign-ai",
@@ -10839,23 +10877,6 @@
         "signal_count": 0,
         "signal_urls": [],
         "quiet_days": 2,
-        "carried": true
-      },
-      {
-        "id": "classic-saas",
-        "name": "Классический SaaS под давлением AI",
-        "momentum": 19,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 24.",
-        "levels": [
-          5,
-          7,
-          9
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
         "carried": true
       }
     ]
