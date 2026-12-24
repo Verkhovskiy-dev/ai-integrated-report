@@ -105,3 +105,27 @@ export async function isNewsSharePageReady(url: string, fetcher: typeof fetch = 
 export function shouldUseNativeFacebookShare(userAgent: string, platform: string, maxTouchPoints: number) {
   return /iPad|iPhone|iPod/i.test(userAgent) || (/Mac/i.test(platform) && maxTouchPoints > 1);
 }
+
+export type NativeSharePayload = { title: string; text: string; url: string };
+export type NativeShareOutcome = "shared" | "cancelled" | "failed" | "unavailable";
+
+// iOS Safari drops the click gesture across an await. Call navigator.share
+// before this function returns, and do not start the news-card HEAD first.
+export function shareFacebookWithNativeSheet(
+  payload: NativeSharePayload,
+  share: ((data: NativeSharePayload) => Promise<void>) | undefined,
+): Promise<NativeShareOutcome> {
+  if (!share) return Promise.resolve("unavailable");
+  let pending: Promise<void>;
+  try {
+    pending = share(payload);
+  } catch (error) {
+    return Promise.resolve(nativeShareFailure(error));
+  }
+  return pending.then(() => "shared", (error) => nativeShareFailure(error));
+}
+
+function nativeShareFailure(error: unknown): NativeShareOutcome {
+  if (error instanceof DOMException && error.name === "AbortError") return "cancelled";
+  return "failed";
+}

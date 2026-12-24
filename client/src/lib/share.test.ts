@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { buildFacebookShareUrl, buildShareId, buildShareUrl, buildTelegramShareUrl, FACEBOOK_SHARE_HANDOFF_FEATURES, isNewsSharePageReady, openFacebookSharePopup, SHARE_POPUP_FEATURES, shouldUseNativeFacebookShare } from "./share";
+import { buildFacebookShareUrl, buildShareId, buildShareUrl, buildTelegramShareUrl, FACEBOOK_SHARE_HANDOFF_FEATURES, isNewsSharePageReady, openFacebookSharePopup, SHARE_POPUP_FEATURES, shareFacebookWithNativeSheet, shouldUseNativeFacebookShare } from "./share";
 
 describe("dashboard sharing", () => {
   it("builds a section URL while preserving existing filters", () => {
@@ -161,5 +161,54 @@ describe("dashboard sharing", () => {
     expect(fetcher).not.toHaveBeenCalled();
     expect(popup.location.replace).toHaveBeenCalledWith(buildFacebookShareUrl(pageUrl));
     expect(popup.close).not.toHaveBeenCalled();
+  });
+
+  it("starts the iOS share sheet with the news URL before any readiness fetch", async () => {
+    const pageUrl = "https://verkhovskiy.ai/share/v3/news/abc/";
+    const fetcher = vi.fn();
+    let resolveShare: () => void = () => {};
+    const share = vi.fn(() => new Promise<void>((resolve) => {
+      resolveShare = resolve;
+    }));
+
+    const pending = shareFacebookWithNativeSheet(
+      { title: "Новость", text: "Новость\n\nОписание", url: pageUrl },
+      share,
+    );
+
+    expect(share).toHaveBeenCalledTimes(1);
+    expect(share).toHaveBeenCalledWith({
+      title: "Новость",
+      text: "Новость\n\nОписание",
+      url: pageUrl,
+    });
+    expect(fetcher).not.toHaveBeenCalled();
+
+    resolveShare();
+    await expect(pending).resolves.toBe("shared");
+    expect(fetcher).not.toHaveBeenCalled();
+  });
+
+  it("treats a cancelled iOS share sheet as finished and does not need a fallback", async () => {
+    const share = vi.fn().mockRejectedValue(new DOMException("Share cancelled", "AbortError"));
+    await expect(shareFacebookWithNativeSheet(
+      { title: "Новость", text: "Новость", url: "https://verkhovskiy.ai/share/v3/news/abc/" },
+      share,
+    )).resolves.toBe("cancelled");
+  });
+
+  it("reports a failed iOS share sheet so the Facebook fallback can run", async () => {
+    const share = vi.fn().mockRejectedValue(new DOMException("Gesture lost", "NotAllowedError"));
+    await expect(shareFacebookWithNativeSheet(
+      { title: "Новость", text: "Новость", url: "https://verkhovskiy.ai/share/v3/news/abc/" },
+      share,
+    )).resolves.toBe("failed");
+  });
+
+  it("reports an unavailable share sheet without calling share", async () => {
+    await expect(shareFacebookWithNativeSheet(
+      { title: "Новость", text: "Новость", url: "https://verkhovskiy.ai/?share=insights#insights" },
+      undefined,
+    )).resolves.toBe("unavailable");
   });
 });

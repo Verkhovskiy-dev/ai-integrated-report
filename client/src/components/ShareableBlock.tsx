@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
 import { toast } from "sonner";
-import { buildFacebookShareUrl, buildShareUrl, buildTelegramShareUrl, isNewsSharePageReady, openFacebookSharePopup, SHARE_POPUP_FEATURES, shouldUseNativeFacebookShare } from "@/lib/share";
+import { buildFacebookShareUrl, buildShareUrl, buildTelegramShareUrl, openFacebookSharePopup, SHARE_POPUP_FEATURES, shareFacebookWithNativeSheet, shouldUseNativeFacebookShare } from "@/lib/share";
 
 type ShareTarget = "telegram" | "facebook" | "instagram" | "copy";
 
@@ -87,11 +87,22 @@ export function ShareButton({ id, title, text, compact = false, className }: Sha
     // directly to the installed Facebook app.
     if (target === "facebook"
       && shouldUseNativeFacebookShare(navigator.userAgent, navigator.platform, navigator.maxTouchPoints)) {
-      if (!await isNewsSharePageReady(url)) {
-        showFacebookNotReady();
+      // Start the share sheet inside the click. Awaiting the card HEAD first
+      // makes iOS reject navigator.share and then block the fallback window.
+      if (!navigator.share) {
+        track(target);
+        window.open(buildFacebookShareUrl(url), "_blank", SHARE_POPUP_FEATURES);
         return;
       }
-      if (await shareNatively(target)) return;
+      const outcome = await shareFacebookWithNativeSheet(
+        { title, text: shareText, url },
+        (data) => navigator.share(data),
+      );
+      if (outcome === "shared") {
+        track(target);
+        return;
+      }
+      if (outcome === "cancelled") return;
       track(target);
       window.open(buildFacebookShareUrl(url), "_blank", SHARE_POPUP_FEATURES);
       return;
