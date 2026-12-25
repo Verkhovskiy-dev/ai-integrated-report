@@ -10577,44 +10577,52 @@
   },
   {
     "date": "2026-12-25",
-    "generated_at": "2026-12-25T05:03:12.303Z",
+    "generated_at": "2026-12-25T17:03:09.741Z",
     "trends": [
       {
         "id": "agent-security",
         "name": "Безопасность AI-агентов",
         "momentum": 68,
         "category": "accelerating",
-        "rationale": "Вчера тренд был на 83; сегодня сигналы усилились за счёт OpenAI EIM-1 с более строгими условиями тестирования и работ о композиционных атаках, памяти и policy leases. (Оценка модели 88: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+        "rationale": "Вчера тренд был на 68; сегодня поток по безопасности остаётся сильным, но больше исследовательский: PARF, Iris Safety, манипуляция вниманием и перенос activation-based monitors усиливают проверку, а не дают новый политический скачок. (Оценка модели 66: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
         "levels": [
           6,
-          8,
-          5
+          7,
+          8
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.39937",
+          "https://arxiv.org/abs/2612.40053",
+          "https://arxiv.org/abs/2612.39943",
+          "https://arxiv.org/abs/2612.40172",
           "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
           "https://arxiv.org/abs/2612.41397v1",
           "https://arxiv.org/abs/2612.41406v1",
           "https://arxiv.org/abs/2612.41317v1"
         ],
         "quiet_days": 0,
-        "raw_momentum": 88
+        "raw_momentum": 66
       },
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 64,
+        "momentum": 57,
         "category": "accelerating",
-        "rationale": "Вчера было 59; сегодня добавились экспортный контроль чипов, иск к Google из-за Gemini, призыв Altman к федеральному агентству и слушание по AI в финансах.",
+        "rationale": "Вчера было 64; вечерние сигналы сместились от жёсткого экспортного контроля к более мягким и моральным рамкам: Ars Technica о регулировании США, DOE по сетевому оборудованию и обращения Pope Leo и King Charles.",
         "levels": [
           8,
-          9,
-          6
+          2,
+          7
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 4,
         "signal_urls": [
+          "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+          "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3NxSlZIOE00M2liUEFQZHRjc2JIU3RiZjJsTTFOTXE5LW5QT21KNU1PM3VqQ2pNUzd2QkphckdfVWxYNnpteFJUOVNaZ3NQeHk5UmpqU3AyRktTUEpyeHB4TlpjS2lXM1BqaXJ1MjlwRzE0dy1UTUdCY2NlTmFvWjVrVUE2elJXYUJUZFYyQnNBTlBvMXU1OE9pT3FNNktGSEYxdzNhTmU?oc=5",
+          "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWDUyVUhKdVhYbWF3Zkp1bGlkTjE1REJGUjZDckF6NnhZTWtLUTdIb2M1WThGY1VfUEF5c0VTN1k1a3lDbkJ0eG1IcmZlYUhjLVNCcnlTUmpZRjBqc3lyeGhEMXJTMTlmcFo5dmZVWGljWDJDZVpzM2Joal9ObmlQZks1RmZvQjQzeVY5bXhabjRrdw?oc=5",
           "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
           "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
           "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVRwbjE5clU1SWE2cXlkNWdMS3NkWmtvY2loVnBoQWtXc1BtUi1vSkJ3djdCTG5MRlNxSmNUYUtxd0JqWWlGYTVJNENGaUVPRnZlMEhrdDNkclNkY0R0VndnUjRBR254SVNYZUE4Q2pHbVhUZW5fSjE0MUFUZld0TWttRHRTcm1COGJGMFJJeERzOVdTVEV4QmlTXzlPNHRsUFc5d1huX0xYU1pNcktZdm1ralMyRlN1MEp3LUc2NjNhMHFQQi1JT3RRZ0o2Y1JURHB2U0dDbDFtWjVUTmJGMGZpUWpla2xFVXprZ2VESQ?oc=5",
@@ -10625,17 +10633,20 @@
       {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 57,
+        "momentum": 55,
         "category": "accelerating",
-        "rationale": "Вчера было 52; сегодня появились Rabbit OS3, RSI-Galaxy и адаптеры Qwen4 для агентного кодирования, что укрепляет слой оболочек и оркестрации вокруг моделей.",
+        "rationale": "Вчера было 57; сегодня агенты проявились в Amazon-Instinct, GeoTENET и работе об агентном AI в управлении проектами, но без нового массового запуска продукта уровня утренних событий.",
         "levels": [
+          3,
           5,
-          6,
-          3
+          6
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 4,
         "signal_urls": [
+          "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+          "https://arxiv.org/abs/2612.39907",
+          "https://arxiv.org/abs/2612.40131",
           "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "https://arxiv.org/abs/2612.41368v1",
           "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -10667,17 +10678,20 @@
       {
         "id": "ai-capex",
         "name": "AI-CapEx и инфраструктура",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера было 39; сегодня японский бюджет поддержал капитальный контур, но локальные отказы от дата-центров показывают ограничение размещения, поэтому ускорения нет.",
+        "momentum": 43,
+        "category": "accelerating",
+        "rationale": "Вчера было 39; вечерние сигналы усилились через конкретные ограничения инфраструктуры: гибкое подключение дата-центров, дефицит PJM и правила DOE по оборудованию сети.",
         "levels": [
-          9,
           2,
-          4
+          8,
+          9
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
+          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+          "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
           "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
           "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
         ],
@@ -10688,34 +10702,40 @@
         "name": "Энергетика для AI",
         "momentum": 39,
         "category": "emerging",
-        "rationale": "Вчера было 39; сегодня новых прямых энергетических сделок для AI нет, но роботизация солнечных ферм и сопротивление дата-центрам поддерживают инфраструктурную связку энергии и вычислений.",
+        "rationale": "Вчера было 39; вечерние события усилили тренд: Vistra и Amazon рассматривают 960 МВт SMR, Техас одобрил nuclear co-location, PPL и Camus делают гибкое подключение дата-центров. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3.)",
         "levels": [
           1,
           2,
-          4
+          8
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 2,
         "signal_urls": [
+          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+          "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
           "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
           "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
         ],
-        "quiet_days": 0
+        "quiet_days": 0,
+        "raw_momentum": 50
       },
       {
         "id": "open-weight-models",
         "name": "Open-weight модели",
         "momentum": 39,
         "category": "emerging",
-        "rationale": "Вчера было 39; серия публикаций Hugging Face по LFM3, Qwen4, Molmo 3 и tokenizers усилила открытый контур обмена методами инференса и адаптации моделей. (Оценка модели 42: независимых источников 1, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера было 39; сегодня open-weight получил двойной сигнал: угроза манипуляции вниманием при доступе к внутренним вычислениям и open-core BV-SALA для измерения затрат LLM-приложений. (Оценка модели 42: независимых источников 2, для «ускоряется» нужно от 3.)",
         "levels": [
-          7,
           6,
-          5
+          7
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 2,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.39943",
+          "https://arxiv.org/abs/2612.39856",
           "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
           "https://huggingface.co/blog/qwen4-harness-adapters",
           "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -10723,6 +10743,29 @@
         ],
         "quiet_days": 0,
         "raw_momentum": 42
+      },
+      {
+        "id": "ai-audit-trust",
+        "name": "Доверие и аудит AI-результатов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера было 31; сегодня тренд усилился через несколько измерительных работ: BV-SALA по экономии, ISE по отказам, GeoTENET по плану и исполнению, а также открытые данные MIT Technology Review. (Оценка модели 43: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "levels": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.39856",
+          "https://arxiv.org/abs/2612.40053",
+          "https://arxiv.org/abs/2612.39907",
+          "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": 43
       },
       {
         "id": "physical-ai",
@@ -10747,25 +10790,6 @@
         "raw_momentum": 45
       },
       {
-        "id": "ai-talent-market",
-        "name": "Рынок AI-талантов",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера было 35; сегодня White House workforce initiative привлекла SHRM, LinkedIn и Indeed, а HR Dive отметил лидерство AI-связанных компаний в найме HR-профессионалов.",
-        "levels": [
-          3,
-          7,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
-          "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/"
-        ],
-        "quiet_days": 0
-      },
-      {
         "id": "sovereign-ai",
         "name": "Суверенный AI (национальные модели)",
         "momentum": 34,
@@ -10781,6 +10805,64 @@
         "signal_urls": [
           "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
           "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-talent-market",
+        "name": "Рынок AI-талантов",
+        "momentum": 32,
+        "category": "emerging",
+        "rationale": "Вчера было 39; вечерний сигнал слабее утреннего: новый препринт про управление проектами описал сдвиг роли PM к надзору за ограниченным автономным исполнением, но без новых данных по найму.",
+        "levels": [
+          3,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.40131",
+          "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+          "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-health-science-agents",
+        "name": "AI-агенты в медицине и науке о здоровье",
+        "momentum": 30,
+        "category": "emerging",
+        "rationale": "Вчера было 27; сегодня появились новые, но исследовательские сигналы: малые медицинские foundation models, анализ биологических моделей по весам и Safe Automated Research для выравнивания.",
+        "levels": [
+          6,
+          7
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.39824",
+          "https://arxiv.org/abs/2612.39780",
+          "https://arxiv.org/abs/2612.39815"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "consumer-ai-backlash",
+        "name": "Потребительское сопротивление AI",
+        "momentum": 28,
+        "category": "emerging",
+        "rationale": "Новый тренд подтверждён несколькими вечерними сигналами: The Hill пишет о стене для Gen Z, FT — о раздражении клиентов AI-промо малого бизнеса, Wired — о нежелании аудиторий видеть AI в Голливуде.",
+        "levels": [
+          3,
+          5,
+          8
+        ],
+        "is_new": true,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VTBxbFloQXRnUU5Kc3JFRkZzQzZzLTRORHY5Yi1BWGlOZElZbnlZcFdOZ0ZYd2VBcGdfS0RaNGdNWGxiRFVlbE5weWZHVTVwdTFzeHFFa3Q0MFRxTzBrNVRjUW03UldfT2Q5c20xMmx2NHkxRlpjQTcxaERkaG_SAYQBQVVfeXFMUGJhTklhalU1TWhYMGhlNnJ0aFc5VVpqdDhpa1RqVS12OHpoMl9TQVNZbWRDb1dEcXZjal9kZmtieVppR0xBUE00LS1ONHgxTExJU2RJYWpXM1pNdFpxdVpvNUpLLVNneU9VdGtralJHNnhsbXhsUDBWUGtVaGVLSnY1ZUtC?oc=5",
+          "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e?syn-25a6b1a6=1",
+          "https://www.wired.com/story/expired-tired-wired-hollywood-ai/"
         ],
         "quiet_days": 0
       },
@@ -10818,39 +10900,6 @@
           "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
         ],
         "quiet_days": 0
-      },
-      {
-        "id": "ai-audit-trust",
-        "name": "Доверие и аудит AI-результатов",
-        "momentum": 31,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 39.",
-        "levels": [
-          6,
-          7
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "ai-health-science-agents",
-        "name": "AI-агенты в медицине и науке о здоровье",
-        "momentum": 27,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 34.",
-        "levels": [
-          3,
-          6,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
       },
       {
         "id": "ai-in-government",
