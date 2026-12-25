@@ -18,7 +18,7 @@ export function prepareSeo(site) {
     if (!html.includes('href="/favicon.png"')) html = html.replace('</head>', '<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">\n</head>');
     html = html.replace('</head>', `<meta name="description" content="${escape(description)}">\n<link rel="canonical" href="${base}${route}">\n</head>`);
     // Ordinary, visible crawlable navigation, independent of React/data requests.
-    html = html.replace('</body>', '<nav id="seo-navigation" aria-label="Разделы сайта" style="padding:24px;text-align:center;font:14px system-ui"><a href="/">Дашборд</a> · <a href="/reports/">Архив ежедневных отчётов</a> · <a href="/programs/">Программы</a></nav>\n</body>');
+    html = html.replace('</body>', '<nav id="seo-navigation" aria-label="Разделы сайта" style="padding:24px;text-align:center;font:14px system-ui"><a href="/">Дашборд</a> · <a href="/reports/">Архив ежедневных отчётов</a> · <a href="/programs/">Программы</a> · <a href="/report-2026/">Годовой отчёт 2026</a></nav>\n</body>');
     const output = path.join(site, route, 'index.html');
     fs.mkdirSync(path.dirname(output), { recursive: true });
     fs.writeFileSync(output, html);
