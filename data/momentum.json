@@ -10671,22 +10671,25 @@
   },
   {
     "date": "2026-12-28",
-    "generated_at": "2026-12-28T05:03:27.794Z",
+    "generated_at": "2026-12-28T17:03:35.936Z",
     "trends": [
       {
         "id": "agent-security",
         "name": "Безопасность AI-агентов",
-        "momentum": 61,
+        "momentum": 64,
         "category": "accelerating",
-        "rationale": "Вчера тренд был на уровне 58; сегодня появились сигналы о Gemini и криптографии, отчёты METR о скрытом обходе надзора и RSIBench для самоулучшения оболочек.",
+        "rationale": "Вчера тренд был на 61; сегодня он усилился за счёт FT о манипуляции AI-помощником Amazon, обзора Ars Technica по AI в безопасности и материала GitGuardian об ограничениях LLM для поиска секретов.",
         "levels": [
           6,
-          7,
-          8
+          8,
+          5
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 6,
         "signal_urls": [
+          "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+          "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CUGNrS2s2b2taSFk1ZDJheDlxaElWYndrZDVwUUYxUVQwN0NDUXVXUUxuV3dyTWhKb2JqUzhITVY5TzF6RWdOOWhtOXY5MVVxSDYxaDZpZmZOT1dx?oc=5",
           "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
           "https://arxiv.org/abs/2612.41450v1"
@@ -10694,22 +10697,48 @@
         "quiet_days": 0
       },
       {
-        "id": "chip-export-control",
-        "name": "Экспортный контроль чипов",
-        "momentum": 50,
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 48,
         "category": "accelerating",
-        "rationale": "Вчера тренд был на уровне 39; сегодня он усилился, потому что появились сразу законодательный конфликт США, предупреждение Трампа и уголовное дело Сингапура против Megaspeed.",
+        "rationale": "Вчера тренд был на 39; сегодня сигналы усилились, потому что Bloomberg, PYMNTS, FT и Healthcare IT News одновременно перевели AI-расходы в плоскость долга, CFO-контроля и проверки выручкой.",
         "levels": [
-          8,
-          4,
+          9,
           5
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 4,
         "signal_urls": [
-          "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-          "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-          "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+          "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+          "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUl1MzR0bU1TZFZ3SVRGUjhDbWNSOVlrTmNqbnFWaFlXSEZDdURmX0pPLUtIWVYxdlFmQVl5X3Boc295VzJIc1VqZS16ZTBBTlVjNXNUazJ0OThCLWhtQVpjMGNwY1B1VnRIbkpERnVpVkJOVjhOcVA2UjNOLUhmVGdYRlB1UUtqTl95VVl1VlNKazdQUE9XSGJDbnVCNzRoWEJVcVNaOTBLdG9hUGlQNVVXd1NxclpUR29ENERuRTlGOGZLQUE?oc=5",
+          "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzN5ZHhmWXl2SHZMbllOS2JFc2VzZWVJRUYtSGZQSTlNNkx4WWhjd19TUGJyYU9uaFZsa1BqU0pMbWQtQ3lESTNocUNTQWp5eDVaMV9kNGFRdXhJQ1dIM015cWJscjJkc1pGWVpmYUl4Qk1vNE9aU280TnpvSjFWeDZYT0QyYlV3ZFJYd0JCcWY?oc=5",
+          "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "agentic-platforms",
+        "name": "Агентные AI-платформы",
+        "momentum": 46,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был на 39; сегодня появились новые сигналы о потребительской передаче почты агентам, улучшении агентов в задачах, SmolSwarm и Qwen4 adapters для агентного программирования.",
+        "levels": [
+          6,
+          5,
+          3
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dkM5dzBJcTZMRlFCaWc3TGtNb1A2WDlJUXRFbmo0U0hrOHltVGUzQy1pYmF4Rm9ucDc0Y2FrZHdKRkdRSzNnZDlGVldUSndUVGwwZU1sQzBaN0paQldPYWtqeS1tRmNqX1RqX0tucW5GR3FiY2o4YVZSa1hfSTQ?oc=5",
+          "https://huggingface.co/blog/smolswarm",
+          "https://huggingface.co/blog/qwen4-harness-adapters",
+          "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "https://arxiv.org/abs/2612.41435v1"
         ],
         "quiet_days": 0
       },
@@ -10736,44 +10765,45 @@
       {
         "id": "ai-regulation",
         "name": "Регулирование AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 49; сегодня добавились проект AI-закона Китая, корейские меры для дата-центров и судебный спор по Gemini, поэтому институциональный контур расширился. (Оценка модели 55: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "momentum": 42,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был на 39; сегодня его поддержали закон об экспортном контроле, обсуждение летальной автономии Claude и материал Legal 500 о несовпадении AI и авторского права.",
         "levels": [
           8,
-          6,
-          2
+          7
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
+          "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPeHhRUncxU3Nra3Y2N1NzTEpNRHZqMFVZOWRna29aY1hmb0M0ZDdLZFFVcm1OR2pqNDR1RzlQLW1vSDFZQXFiZmR3RGdVdW5WNjd1cE4zRG5RSm41SHNhb3BzbjJEejVzWmFtdXZqRzloandHMVJ3eWt5cGJQUmVRQXBUTnB2UWd4ZlNvQU0zMjZBNGZ1LUhmR2RzSEliSHUxY2dGUk8zZGRjUmRMdXV6akJHclFobTJ6TlhvQTk4T0cyakNnZXNBYnU4ZDFibHJUZzVTd0lrcHNtMmFBSmNMaWRkYWQydlQ3UUprTWRhMTZMeVJrVmtLaFMxMllvUS1vUWVucks2bkFjZkt1ZjQ3bHlEaXZtWFFhRks1TTJwZWVwV2R2S3pFTC0wbGRJWWt6R3pmOGlNNHRnN0hEem1JWXdnWU8zcWt5TUE5Sl84VVRhbTM4b1E?oc=5",
+          "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGlvcVNoVEFPZ0FFM1lZb3NlVkZDMzlzczVWRFJpUE45c3RTQVdRNGMzWloxV3dKLV9TYWdTOXpNcTRqMElXNFB4UC1GLS1lMlREQklXQ0NiSUNkbDFDQUMzQVpOeHRUN191V0REbHJaWnRWcDFaM2QzMjBzU3htMkNsb2pHSzNRU0FYUHBWYXpMTG9CaF9rbnA1X1ZGZTN5cVpxWGI1TjAyNTM4bnBoMkdOT3M0clU2Z3U3dXk2VWNIaHBzUDdWbXJtdw?oc=5",
           "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
           "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDQxV2kyWXVDUjU4TER6a3pwNXZFTUI5TnJLelNCdzY3LXpGS05vRmZtSEFXVnJSeWhRRWtpeUQzZWlKTDFlR3JMd2NNNlRiNXpwbGpZb3BRQ0J1ZEM5WTJMaUxsUXJ4WjRuMDFobzJWUFYwa1NabkFQczhCZnNGN1ZFWFU1TGRFbHFHeUVGcU51djhWZlpmdmctWkRwZUdDbmFTdlA5ckFkYUxsY21BNFZOdlkzaE50ZVJXLVlYNC1yeXhRcUxHNmxvR0MxTWNX0gFaQVVfeXFMTzBZM0R2azliZVl2dFFVYlBLVEhpc1Q2am9VWDNQZUdFUEVqa2ZmV2ZoVzgzOVRlZ0UxVDZ3R3JQLVhFaVBqVjZocTBlUU9WWldHVUE0SmZOdThB?oc=5",
           "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 55
+        "quiet_days": 0
       },
       {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
+        "id": "chip-export-control",
+        "name": "Экспортный контроль чипов",
         "momentum": 39,
         "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 42; сегодня его поддержали гонконгские IPO поставщиков, гибкое подключение дата-центров и сообщения о сетевом дефиците PJM. (Оценка модели 48: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера тренд был на 50; сегодня новый недублирующий сигнал один: The Verge сообщил, что Трамп не подпишет закон, но позволит ему вступить в силу, поэтому импульс ниже утреннего всплеска.",
         "levels": [
-          9,
-          2,
+          8,
+          4,
           5
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 4,
         "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
-          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
-          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
+          "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+          "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 48
+        "quiet_days": 0
       },
       {
         "id": "ai-energy",
@@ -10797,43 +10827,43 @@
         "raw_momentum": 46
       },
       {
-        "id": "agentic-platforms",
-        "name": "Агентные AI-платформы",
-        "momentum": 39,
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 35,
         "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 39; сегодня появились точечные сигналы Rabbit OS3 и Ramulus, но они пока не дают скачка масштаба платформенного внедрения.",
+        "rationale": "Вчера тренд был на 26; сегодня его поддержали открытые публикации Hugging Face по tokenizers, Molmo 3, Granite Switch и SmolSwarm, но сигналы относятся скорее к инструментальному слою, чем к новым базовым моделям.",
         "levels": [
-          5,
-          6,
-          3
+          7,
+          6
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 1,
         "signal_urls": [
-          "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-          "https://arxiv.org/abs/2612.41435v1"
+          "https://huggingface.co/blog/tokenizers-v1-release",
+          "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "https://huggingface.co/blog/smolswarm"
         ],
         "quiet_days": 0
       },
       {
         "id": "physical-ai",
         "name": "Физический AI и робототехника",
-        "momentum": 39,
+        "momentum": 34,
         "category": "emerging",
-        "rationale": "Вчера тренд был на уровне 47; сегодня есть RUA-R1 и роботизированный монтаж солнечных панелей, но сигнал менее широкий, чем вчерашний робототехнический блок. (Оценка модели 44: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера тренд был на 39; после утренних сильных сигналов вечером остался один новый недублирующий пример — Ash на реальной руке робота с 8 ГБ Jetson, поэтому импульс ослаб.",
         "levels": [
-          6,
           4,
-          1
+          6
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
+          "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "https://arxiv.org/abs/2612.41437v1",
           "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 44
+        "quiet_days": 0
       },
       {
         "id": "ai-talent-market",
@@ -10856,18 +10886,94 @@
       {
         "id": "ai-market-repricing",
         "name": "Переоценка AI-активов",
-        "momentum": -28,
+        "momentum": -33,
         "category": "decelerating",
-        "rationale": "Вчера тренд был на уровне -18; сегодня рекордная стоимость страховки AI-долга и сообщение о давлении на азиатский AI-пузырь усилили отрицательную переоценку риска.",
+        "rationale": "Вчера тренд был на -28; сегодня осторожность усилилась из-за предупреждения Bloomberg о рисках финансирования и материала FT о необходимости OpenAI резко увеличить выручку для оценки свыше $1 трлн. (Оценка модели -36: снижение за день ограничено −15.)",
         "levels": [
-          9,
-          5
+          9
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+          "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+          "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZjl2eC0yODR4eDdHYmdMU0Z6cHFzZjE1TzVOTUpPbFBsb0NEeHhZQmo3Qm5kYmlJOUdoTzlzcHN4SU0tMlQwWW9sQXRVMmhuNHpNRG1nelppa1kyazdSbm4xa2d1YzBHLUFrc0tiaHFLZHZsUmJuNk5yM0pRYlJUeEtNdkR6TzdMU3YtVEhGTVdrM0NqQm1NV2xEWm5fYnMyeDNMUHdtT0h5eVRjUWNVMHV6WElZMjRPaWRkYzNfdkRqTHFYTmFBSG9LSDFJa2RPQnJiZmw1SElNN0VNbHpxazlHRTBNVU5Wb3ZEaHFOcy1Db2pic1gtTmtHX0NVWTB4MzAtLV9YR2ttZllTRTdQZldBbw?oc=5"
+        ],
+        "quiet_days": 0,
+        "raw_momentum": -36
+      },
+      {
+        "id": "local-edge-ai",
+        "name": "Локальный и периферийный AI",
+        "momentum": 32,
+        "category": "emerging",
+        "rationale": "Вчера тренд был на 27; сегодня его поддержали Ash на Jetson, релиз tokenizers v1.0.0 и поддержка Molmo 3 во vLLM как сигналы переноса возможностей ближе к устройствам и слою инференса.",
+        "levels": [
+          4,
+          6
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "https://huggingface.co/blog/tokenizers-v1-release",
+          "https://huggingface.co/blog/allenai/molmo3-vllm"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "closed-api-models",
+        "name": "Закрытые API-модели",
+        "momentum": 31,
+        "category": "emerging",
+        "rationale": "Вчера тренд был на 25; сегодня AWS описала управление выводом моделей из Amazon Bedrock, а Bloomberg и FT связали публичный капитал с продажами и выручкой закрытых модельных компаний.",
+        "levels": [
+          5,
+          6,
+          9
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
-          "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-          "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZjl2eC0yODR4eDdHYmdMU0Z6cHFzZjE1TzVOTUpPbFBsb0NEeHhZQmo3Qm5kYmlJOUdoTzlzcHN4SU0tMlQwWW9sQXRVMmhuNHpNRG1nelppa1kyazdSbm4xa2d1YzBHLUFrc0tiaHFLZHZsUmJuNk5yM0pRYlJUeEtNdkR6TzdMU3YtVEhGTVdrM0NqQm1NV2xEWm5fYnMyeDNMUHdtT0h5eVRjUWNVMHV6WElZMjRPaWRkYzNfdkRqTHFYTmFBSG9LSDFJa2RPQnJiZmw1SElNN0VNbHpxazlHRTBNVU5Wb3ZEaHFOcy1Db2pic1gtTmtHX0NVWTB4MzAtLV9YR2ttZllTRTdQZldBbw?oc=5"
+          "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXlTUTVwcXpXS0xrMmhGRWpvSnBPcHJwdVV2TzF4TkktSVhFdkdESlF6ZTJhZ09UN1J3SkdNTU5hY1BXT0RMbWZfNl9EZi01WFE2N3R1ZDlST1FLX3JyZDlUblVfWG1TZHpXWUVJOERkWkg1WVpzakNVUVBnVVZnZTJPRUxEc3dKbmFCZnl0R05BY2tnaVV6YThtV2c0OGZhZGtET0VGOUI5azlBdDVBaTFFWmtPTmlCMTJGekF2cFZhME9oalk2ZFBmNTg1WGs?oc=5",
+          "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-health-science-agents",
+        "name": "AI-агенты в медицине и науке о здоровье",
+        "momentum": 21,
+        "category": "emerging",
+        "rationale": "Вчера тренд был на 15; сегодня появились новые недублирующие сигналы: FT о манипуляции AI-помощником Amazon Health и EdgeCase-EHR для оценки AI на редких клинических случаях.",
+        "levels": [
+          6,
+          7,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+          "https://arxiv.org/abs/2612.41423v1"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-math-formal-proof",
+        "name": "AI в математике и формальных доказательствах",
+        "momentum": 18,
+        "category": "emerging",
+        "rationale": "Новый тренд добавлен осторожно: Wired выделил математику как область, куда в 2026 году вошёл AI, а это совпадает с предыдущими сигналами о теоремах и формальных проверках, но сегодня есть только один новый источник.",
+        "levels": [
+          7,
+          6
+        ],
+        "is_new": true,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
         ],
         "quiet_days": 0
       },
@@ -10898,58 +11004,6 @@
           8,
           5,
           4
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "local-edge-ai",
-        "name": "Локальный и периферийный AI",
-        "momentum": 27,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 34.",
-        "levels": [
-          6,
-          5,
-          4,
-          2
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 26,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 32.",
-        "levels": [
-          6,
-          4,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "closed-api-models",
-        "name": "Закрытые API-модели",
-        "momentum": 25,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 31.",
-        "levels": [
-          6,
-          5,
-          8
         ],
         "is_new": false,
         "signal_count": 0,
@@ -10989,22 +11043,6 @@
         "signal_count": 0,
         "signal_urls": [],
         "quiet_days": 2,
-        "carried": true
-      },
-      {
-        "id": "ai-health-science-agents",
-        "name": "AI-агенты в медицине и науке о здоровье",
-        "momentum": 15,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 3); значение плавно снижается, вчера было 19.",
-        "levels": [
-          6,
-          7
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 3,
         "carried": true
       },
       {
