@@ -1,92 +1,91 @@
 {
   "contractVersion": "2.0",
-  "generated_at": "2026-12-21T07:01:44.081Z",
-  "period": "2026-12-08 — 2026-12-21",
-  "insights_count": 6,
+  "generated_at": "2026-12-28T07:01:02.388Z",
+  "period": "2026-12-15 — 2026-12-28",
+  "insights_count": 5,
   "quality": {
     "status": "passed",
     "validatorVersion": "2.0",
     "sourceReportCount": 14,
-    "sourceEventCount": 207,
-    "groundedInsightCount": 6
+    "sourceEventCount": 196,
+    "groundedInsightCount": 5
   },
   "insights": [
     {
       "id": 1,
-      "insightKey": "ai-infrastructure-financial-and-energy-constraints",
-      "title": "AI-инфраструктура под давлением финансов и энергии",
-      "subtitle": "Финансирование и энергоресурсы ограничивают рост AI-ЦОД",
-      "icon": "Building",
+      "insightKey": "ai-capex-financialization-and-infrastructure-risk",
+      "title": "AI-CapEx становится финансовым и инфраструктурным узлом",
+      "subtitle": "Рост затрат и кредитные риски влияют на AI-инфраструктуру",
+      "icon": "TrendingUp",
       "accentColor": "#f97316",
-      "summary": "Капиталоёмкие проекты AI-ЦОД сталкиваются с финансовыми ограничениями и необходимостью обеспечения энергоснабжения. Многие дата-центры в Техасе и других регионах не имеют реальных заказчиков, что повышает риски для инвесторов и операторов.",
+      "summary": "В 2026 году расходы на AI-инфраструктуру достигли рекордных уровней, но инвесторы и кредиторы начинают требовать доказательств отдачи и устойчивости. Падение акций Nvidia и рост стоимости страхования AI-долга указывают на усиление финансовой осторожности. Одновременно инфраструктурные ограничения, такие как дефицит сетевого оборудования и дефицит мощности в PJM, создают реальные барьеры для масштабирования AI-дата-центров.",
       "evidence": [
-        "Nscale приостанавливает строительство дата-центра для Anthropic из-за экономии Nvidia (2026-12-10-l2-e43)",
-        "Две трети проектов дата-центров в Техасе не имеют клиентов (2026-12-11-l2-e27, 2026-12-13-l2-e22, 2026-12-15-l2-e40)",
-        "Луизиана одобрила семь газовых станций для кампуса Meta (2026-12-19-l2-e31, 2026-12-21-l2-e29)",
-        "Google поддерживает строительство газовой станции с улавливанием CO2 в Иллинойсе (2026-12-18-l1-e32, 2026-12-20-l1-e27)",
-        "Сокращение выкупов акций AI-компаниями на фоне роста CapEx (2026-12-18-l9-e01)"
+        "Nvidia дала Amazon отсрочку оплаты AI-чипов (2026-12-15-l9-e01)",
+        "Акции Nvidia упали на 50%, стерев $2,9 трлн оценки (2026-12-16-l9-e01)",
+        "Bloomberg: AI-компании сокращают выкупы акций, направляя деньги в дата-центры (2026-12-18-l9-e01)",
+        "Barclays: инвесторы ждут пика AI-CapEx к 2028 году (2026-12-22-l9-e01)",
+        "PJM сообщил о дефиците надёжности на 16 ГВт (2026-12-28-l2-e29)"
       ],
       "evidenceSourceIds": [
-        "2026-12-10-l2-e43",
-        "2026-12-11-l2-e27",
-        "2026-12-13-l2-e22",
-        "2026-12-15-l2-e40",
-        "2026-12-19-l2-e31"
+        "2026-12-15-l9-e01",
+        "2026-12-16-l9-e01",
+        "2026-12-18-l9-e01",
+        "2026-12-22-l9-e01",
+        "2026-12-28-l2-e29"
       ],
       "sourceEvents": [
         {
-          "eventId": "2026-12-10-l2-e43",
-          "date": "2026-12-10",
-          "title": "Nscale поставила на паузу дата-центр Anthropic",
-          "srtLevel": 2,
-          "urls": [
-            "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-          ]
-        },
-        {
-          "eventId": "2026-12-11-l2-e27",
-          "date": "2026-12-11",
-          "title": "У двух третей заявленных ЦОД в Техасе нет клиентов",
-          "srtLevel": 2,
-          "urls": [
-            "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
-            "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1"
-          ]
-        },
-        {
-          "eventId": "2026-12-13-l2-e22",
-          "date": "2026-12-13",
-          "title": "ERCOT: у большинства планируемых ЦОД в Техасе нет заказчика",
-          "srtLevel": 2,
-          "urls": [
-            "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
-          ]
-        },
-        {
-          "eventId": "2026-12-15-l2-e40",
+          "eventId": "2026-12-15-l9-e01",
           "date": "2026-12-15",
-          "title": "ERCOT: большинство дата-центров в Texas не имеют заказчика",
-          "srtLevel": 2,
+          "title": "Nvidia дала Amazon отсрочку оплаты AI-чипов",
+          "srtLevel": 9,
           "urls": [
-            "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+            "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1"
           ]
         },
         {
-          "eventId": "2026-12-19-l2-e31",
-          "date": "2026-12-19",
-          "title": "Луизиана одобрила 7 газовых станций Entergy для кампуса Meta",
+          "eventId": "2026-12-16-l9-e01",
+          "date": "2026-12-16",
+          "title": "Nvidia упала на 50% от пика и потеряла $2,9 трлн оценки",
+          "srtLevel": 9,
+          "urls": [
+            "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-plunges-50-from-high-on-huang-scrutiny-video"
+          ]
+        },
+        {
+          "eventId": "2026-12-18-l9-e01",
+          "date": "2026-12-18",
+          "title": "Bloomberg: AI-компании урезают выкупы акций из-за CapEx",
+          "srtLevel": 9,
+          "urls": [
+            "https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour"
+          ]
+        },
+        {
+          "eventId": "2026-12-22-l9-e01",
+          "date": "2026-12-22",
+          "title": "Barclays: инвесторы ждут пика AI-CapEx к 2028 году",
+          "srtLevel": 9,
+          "urls": [
+            "https://www.bloomberg.com/news/articles/2026-12-22/investors-see-ai-capex-peaking-by-2028-barclays-survey-shows"
+          ]
+        },
+        {
+          "eventId": "2026-12-28-l2-e29",
+          "date": "2026-12-28",
+          "title": "PJM сообщил о серьёзном дефиците надёжности на 16 ГВт",
           "srtLevel": 2,
           "urls": [
-            "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/"
+            "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
           ]
         }
       ],
       "confidence": "low",
-      "nonObviousConclusion": "Финансовые и энергетические ограничения становятся ключевыми факторами, определяющими темпы и географию развития AI-инфраструктуры, что может привести к концентрации мощностей в регионах с благоприятными условиями.",
-      "educationImplication": "Необходимо развивать компетенции в области финансового анализа инфраструктурных проектов и энергетического менеджмента для AI.",
+      "nonObviousConclusion": "Финансовые рынки и инфраструктурные ограничения формируют новый контур, где AI-инвестиции должны быть не только масштабными, но и доказуемо эффективными и управляемыми с точки зрения энергоснабжения и сетевой надёжности.",
+      "educationImplication": "Развивать компетенции в финансовом анализе AI-проектов и понимании энергетической инфраструктуры для AI-развёртываний.",
       "relevantPrograms": [
-        "dataDriven",
-        "aiShift"
+        "aiShift",
+        "dataDriven"
       ],
       "srtLevels": [
         2,
@@ -96,220 +95,94 @@
       "roleRecommendations": {
         "entrepreneur": {
           "relevance": 80,
-          "action": "Оценить финансовую устойчивость и энергопотребление AI-инфраструктуры",
-          "expectedArtifact": "Отчет по рискам и ресурсам",
-          "estimatedMinutes": 90
+          "action": "Оценить финансовые и инфраструктурные риски AI-проектов",
+          "expectedArtifact": "Отчёт по рискам и стратегиям финансирования",
+          "estimatedMinutes": 120
         },
         "ceo": {
-          "relevance": 85,
-          "action": "Разработать стратегию финансирования и энергоподдержки AI-проектов",
-          "expectedArtifact": "Стратегический план",
-          "estimatedMinutes": 120
+          "relevance": 90,
+          "action": "Внедрить контроль отдачи инвестиций в AI-CapEx",
+          "expectedArtifact": "Политика управления инвестициями",
+          "estimatedMinutes": 90
         },
         "manager": {
           "relevance": 70,
-          "action": "Контролировать исполнение бюджета и энергопотребления AI-подразделений",
-          "expectedArtifact": "Мониторинговый отчет",
+          "action": "Мониторить инфраструктурные ограничения и планировать нагрузку",
+          "expectedArtifact": "План управления ресурсами",
           "estimatedMinutes": 60
         },
         "cto": {
-          "relevance": 75,
-          "action": "Оптимизировать архитектуру AI-инфраструктуры с учетом энергоресурсов",
-          "expectedArtifact": "Техническое предложение",
+          "relevance": 85,
+          "action": "Оптимизировать архитектуру AI-инфраструктуры с учётом ограничений",
+          "expectedArtifact": "Технический план оптимизации",
           "estimatedMinutes": 90
         },
         "product": {
           "relevance": 60,
-          "action": "Включить требования по энергоэффективности в продуктовую стратегию",
-          "expectedArtifact": "Обоснование требований",
+          "action": "Учитывать инфраструктурные риски в дорожной карте продукта",
+          "expectedArtifact": "Обоснование продуктовых решений",
           "estimatedMinutes": 60
         },
         "hr": {
           "relevance": 40,
-          "action": "Обучать сотрудников особенностям работы с энергоемкими AI-системами",
+          "action": "Обучать сотрудников пониманию финансовых и инфраструктурных аспектов AI",
           "expectedArtifact": "Программа обучения",
           "estimatedMinutes": 60
         },
         "cdo": {
-          "relevance": 70,
-          "action": "Анализировать данные по энергопотреблению и финансированию AI-инфраструктуры",
-          "expectedArtifact": "Аналитический отчет",
+          "relevance": 75,
+          "action": "Анализировать данные по эффективности AI-инфраструктуры",
+          "expectedArtifact": "Аналитический отчёт",
           "estimatedMinutes": 90
         }
       },
       "ekenBrief": {
-        "objective": "Сформировать понимание финансовых и энергетических рисков AI-инфраструктуры",
-        "firstAction": "Собрать данные о текущих проектах и их обеспеченности ресурсами",
-        "expectedArtifact": "Комплексный отчет с рекомендациями",
-        "acceptanceCriterion": "Отчет содержит анализ ключевых рисков и предложений по управлению",
-        "estimatedMinutes": 120
+        "objective": "Создать комплексный план управления AI-CapEx с учётом финансовых и инфраструктурных рисков",
+        "firstAction": "Провести аудит текущих AI-инвестиционных проектов и инфраструктуры",
+        "expectedArtifact": "Документ с анализом рисков и рекомендациями",
+        "acceptanceCriterion": "План утверждён руководством и интегрирован в стратегию",
+        "estimatedMinutes": 180
       }
     },
     {
       "id": 2,
-      "insightKey": "ai-agent-integration-and-regulation",
-      "title": "AI-агенты выходят в рабочие процессы и требуют регулирования",
-      "subtitle": "Агенты получают задачи, каналы связи и становятся объектом контроля",
-      "icon": "Bot",
-      "accentColor": "#22d3ee",
-      "summary": "AI-агенты интегрируются в корпоративные и бытовые процессы, получают собственные каналы связи и становятся предметом регулирования и кибербезопасности. Появляются инструменты оценки памяти и поведения агентов.",
-      "evidence": [
-        "Google расширяет Gemini Agent и вводит Minis для рабочих задач (2026-12-09-l5-e19)",
-        "AgentPhone привлекла $4,5 млн для телефонных номеров AI-агентов (2026-12-09-l5-e20)",
-        "AWS вывела Claude Managed Agents в Bedrock (2026-12-11-l5-e20)",
-        "Instinct запускает собственное приложение после ухода из WhatsApp (2026-12-11-l5-e21)",
-        "OpenAI Skydive даёт голосовое управление компьютером (2026-12-17-l5-e26)"
-      ],
-      "evidenceSourceIds": [
-        "2026-12-09-l5-e19",
-        "2026-12-09-l5-e20",
-        "2026-12-11-l5-e20",
-        "2026-12-11-l5-e21",
-        "2026-12-17-l5-e26"
-      ],
-      "sourceEvents": [
-        {
-          "eventId": "2026-12-09-l5-e19",
-          "date": "2026-12-09",
-          "title": "Google расширяет Gemini Agent и готовит Minis для рабочих задач",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-            "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-          ]
-        },
-        {
-          "eventId": "2026-12-09-l5-e20",
-          "date": "2026-12-09",
-          "title": "AgentPhone привлекла $4,5 млн для телефонных номеров AI-агентов",
-          "srtLevel": 5,
-          "urls": [
-            "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-          ]
-        },
-        {
-          "eventId": "2026-12-11-l5-e20",
-          "date": "2026-12-11",
-          "title": "AWS вывела Claude Managed Agents в Bedrock",
-          "srtLevel": 5,
-          "urls": [
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5"
-          ]
-        },
-        {
-          "eventId": "2026-12-11-l5-e21",
-          "date": "2026-12-11",
-          "title": "Instinct выпустил свое приложение перед уходом из WhatsApp",
-          "srtLevel": 5,
-          "urls": [
-            "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-          ]
-        },
-        {
-          "eventId": "2026-12-17-l5-e26",
-          "date": "2026-12-17",
-          "title": "OpenAI Skydive даёт ChatGPT голосовое управление компьютером",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-            "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1"
-          ]
-        }
-      ],
-      "confidence": "low",
-      "nonObviousConclusion": "AI-агенты становятся самостоятельными участниками цифровых и физических процессов, что требует новых правил доступа, безопасности и ответственности в корпоративной и публичной среде.",
-      "educationImplication": "Развивать навыки проектирования, оценки и управления AI-агентами в бизнес-процессах и IT-инфраструктуре.",
-      "relevantPrograms": [
-        "intensiveAgents",
-        "aiShift",
-        "dataDriven"
-      ],
-      "srtLevels": [
-        3
-      ],
-      "trendDirection": "strengthening",
-      "roleRecommendations": {
-        "entrepreneur": {
-          "relevance": 70,
-          "action": "Разработать концепцию AI-агента для автоматизации ключевых задач",
-          "expectedArtifact": "Прототип AI-агента",
-          "estimatedMinutes": 120
-        },
-        "ceo": {
-          "relevance": 80,
-          "action": "Определить политику использования AI-агентов и их контроля",
-          "expectedArtifact": "Корпоративная политика",
-          "estimatedMinutes": 90
-        },
-        "manager": {
-          "relevance": 75,
-          "action": "Внедрить AI-агентов в рабочие процессы с учетом безопасности",
-          "expectedArtifact": "Отчет о внедрении",
-          "estimatedMinutes": 90
-        },
-        "cto": {
-          "relevance": 85,
-          "action": "Обеспечить техническую интеграцию и защиту AI-агентов",
-          "expectedArtifact": "Техническая документация",
-          "estimatedMinutes": 120
-        },
-        "product": {
-          "relevance": 80,
-          "action": "Разработать продукты с поддержкой AI-агентов и их памяти",
-          "expectedArtifact": "Дорожная карта продукта",
-          "estimatedMinutes": 90
-        },
-        "hr": {
-          "relevance": 50,
-          "action": "Обучить сотрудников взаимодействию с AI-агентами",
-          "expectedArtifact": "Обучающая программа",
-          "estimatedMinutes": 60
-        },
-        "cdo": {
-          "relevance": 70,
-          "action": "Анализировать данные об эффективности и безопасности AI-агентов",
-          "expectedArtifact": "Аналитический отчет",
-          "estimatedMinutes": 90
-        }
-      },
-      "ekenBrief": {
-        "objective": "Внедрить и контролировать AI-агентов в бизнес-процессах",
-        "firstAction": "Определить ключевые задачи для автоматизации AI-агентами",
-        "expectedArtifact": "План внедрения AI-агентов",
-        "acceptanceCriterion": "AI-агенты успешно выполняют назначенные задачи с контролем безопасности",
-        "estimatedMinutes": 120
-      }
-    },
-    {
-      "id": 3,
-      "insightKey": "ai-regulation-fragmentation-and-responsibility",
-      "title": "Фрагментация AI-регулирования и усиление ответственности",
-      "subtitle": "Разные юрисдикции и отрасли вводят собственные правила и законы",
+      "insightKey": "ai-agent-verification-and-regulation",
+      "title": "Проверка и регулирование AI-агентов становятся критичными",
+      "subtitle": "От демонстраций к проверяемым и регулируемым действиям",
       "icon": "ShieldAlert",
       "accentColor": "#ef4444",
-      "summary": "AI-регулирование становится фрагментированным: Австралия, США, ЕС, Китай и другие страны вводят разные требования, включая обязательные тесты, ответственность за нарушения и человеческий контроль. Законопроекты и судебные иски усиливают давление на разработчиков и пользователей AI.",
+      "summary": "AI-агенты переходят от экспериментальных прототипов к системам, требующим строгой проверки и контроля. Появляются стандарты управления устройствами (Anthropic и Arm), обязательные тесты (NIST), а также технические решения для безопасного исполнения действий (NVIDIA-Labs NOCA). Ограничения доступа к передовым моделям и судебные иски усиливают институциональный контроль.",
       "evidence": [
-        "Австралия обещает закон об AI с человеческим контролем к 2027 году (2026-12-14-l8-e05)",
-        "Сенаторы США добиваются финансирования NIST и обязательных AI-тестов (2026-12-18-l8-e06)",
-        "Четыре штата США подали иск против крупных AI-компаний за 'высокорисковые' модели (2026-12-16-l8-e06)",
-        "Законопроект Clear Liability for Artificial Intelligence Misconduct Act внесён в Сенат США (2026-12-12-l8-e07)",
-        "Meta расследуют из-за блокировки AI-соперников в WhatsApp (2026-12-09-l8-e08)"
+        "Anthropic и Arm создают стандарт управления устройствами через AI (2026-12-16-l5-e25)",
+        "OpenAI добивается доступа сайтов для ChatGPT-агентов (2026-12-16-l5-e26)",
+        "NIST получает поддержку сенаторов для обязательных AI-тестов (2026-12-18-l8-e06)",
+        "NVIDIA-Labs NOCA проверяет безопасность агентов работы за компьютером (2026-12-21-l6-e12)",
+        "Anthropic ограничила внешние исследования с передовыми Claude (2026-12-21-l7-e09)"
       ],
       "evidenceSourceIds": [
-        "2026-12-14-l8-e05",
+        "2026-12-16-l5-e25",
+        "2026-12-16-l5-e26",
         "2026-12-18-l8-e06",
-        "2026-12-16-l8-e06",
-        "2026-12-12-l8-e07",
-        "2026-12-09-l8-e08"
+        "2026-12-21-l6-e12",
+        "2026-12-21-l7-e09"
       ],
       "sourceEvents": [
         {
-          "eventId": "2026-12-14-l8-e05",
-          "date": "2026-12-14",
-          "title": "Австралия пообещала закон об AI к 2027 году с контролем человека",
-          "srtLevel": 8,
+          "eventId": "2026-12-16-l5-e25",
+          "date": "2026-12-16",
+          "title": "Anthropic и Arm создают стандарт управления устройствами через AI",
+          "srtLevel": 5,
           "urls": [
-            "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3ZVRjJiLXJUQm9vb0gyV0FEcVVteWNrRTZ2RWJqR1dNSjAyMXFIR2RGLVJSeW5aUDJxU1VKZHE0cUpfZFA0Y1Ffd25fbi14UEx0N0NteENaVlJoU0Q2b1Uza0h5SkdmNEVtVThhZmJhb3FqelVTN3UyRktQWlJRTlNNREtEQUtqUklQM0c1enE4Q0dU?oc=5"
+            "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices"
+          ]
+        },
+        {
+          "eventId": "2026-12-16-l5-e26",
+          "date": "2026-12-16",
+          "title": "OpenAI: всё больше сайтов открывают доступ ChatGPT-агентам",
+          "srtLevel": 5,
+          "urls": [
+            "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents"
           ]
         },
         {
@@ -322,39 +195,162 @@
           ]
         },
         {
-          "eventId": "2026-12-16-l8-e06",
-          "date": "2026-12-16",
-          "title": "Четыре штата США требуют остановить «высокорисковые» AI-модели",
-          "srtLevel": 8,
+          "eventId": "2026-12-21-l6-e12",
+          "date": "2026-12-21",
+          "title": "NVIDIA-Labs NOCA проверяет безопасность агентов работы за компьютером",
+          "srtLevel": 6,
           "urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
+            "https://arxiv.org/abs/2612.29645"
           ]
         },
         {
-          "eventId": "2026-12-12-l8-e07",
-          "date": "2026-12-12",
-          "title": "Blumenthal внес законопроект об ответственности за AI-нарушения",
-          "srtLevel": 8,
+          "eventId": "2026-12-21-l7-e09",
+          "date": "2026-12-21",
+          "title": "Anthropic ограничила внешние исследования с передовыми Claude",
+          "srtLevel": 7,
           "urls": [
-            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEpPMXc2SHZ4VlVsaGVhRE1WUTJOdG5WWFJaaWdoMFNjZmVKZVU3RmppQnp2UnJZelRnZGlrMnpmeXVGQzA5d0ZQbThxQU9JczRyOUdhd1JnZ2R3T2N4RXdmRnRkSmNmOVNzam9HeTZBa09BZUdkWk54YVlNeVlpb2JvZkEySmh1Y1kyZWxQV2hSVjJMSzFzU295ZWVUTUlOWDJwNldPYm80bVdxOUJxcHk5Qk5jRVd1U1VISDQ1M0h6Sy05cndseVJSOFh0WHhXbkFOVk9kaw?oc=5"
-          ]
-        },
-        {
-          "eventId": "2026-12-09-l8-e08",
-          "date": "2026-12-09",
-          "title": "Meta проверяют из-за блокировки AI-соперников в WhatsApp",
-          "srtLevel": 8,
-          "urls": [
-            "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access"
+            "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source"
           ]
         }
       ],
       "confidence": "low",
-      "nonObviousConclusion": "Разнообразие национальных и отраслевых правил создаёт сложную среду для AI-компаний, требующую адаптации к множеству режимов допуска, ответственности и контроля.",
-      "educationImplication": "Развивать знания в области международного права, комплаенса и этики AI.",
+      "nonObviousConclusion": "Проверяемость и контроль исполнения AI-агентов становятся неотъемлемой частью их коммерческого и социального внедрения, что требует новых компетенций и инфраструктур оценки.",
+      "educationImplication": "Развивать навыки тестирования, аудита и нормативного соответствия AI-агентов.",
       "relevantPrograms": [
-        "aiShift",
+        "intensiveAgents",
+        "aiShift"
+      ],
+      "srtLevels": [
+        2,
+        3
+      ],
+      "trendDirection": "strengthening",
+      "roleRecommendations": {
+        "entrepreneur": {
+          "relevance": 75,
+          "action": "Внедрить процедуры проверки и контроля AI-агентов в продуктах",
+          "expectedArtifact": "Документированные процедуры и тесты",
+          "estimatedMinutes": 120
+        },
+        "ceo": {
+          "relevance": 85,
+          "action": "Обеспечить соответствие AI-агентов нормативным требованиям",
+          "expectedArtifact": "Политика комплаенса",
+          "estimatedMinutes": 90
+        },
+        "manager": {
+          "relevance": 70,
+          "action": "Организовать обучение команды по безопасности AI-агентов",
+          "expectedArtifact": "Программа обучения",
+          "estimatedMinutes": 60
+        },
+        "cto": {
+          "relevance": 90,
+          "action": "Разработать архитектуру с встроенными механизмами контроля агентов",
+          "expectedArtifact": "Техническая документация",
+          "estimatedMinutes": 120
+        },
+        "product": {
+          "relevance": 65,
+          "action": "Учитывать требования безопасности и проверки в дорожной карте",
+          "expectedArtifact": "Обоснование продуктовых решений",
+          "estimatedMinutes": 60
+        },
+        "hr": {
+          "relevance": 50,
+          "action": "Поддерживать культуру безопасности и ответственности в командах",
+          "expectedArtifact": "HR-инициативы",
+          "estimatedMinutes": 60
+        },
+        "cdo": {
+          "relevance": 70,
+          "action": "Анализировать данные по инцидентам и безопасности агентов",
+          "expectedArtifact": "Отчёты по безопасности",
+          "estimatedMinutes": 90
+        }
+      },
+      "ekenBrief": {
+        "objective": "Создать систему проверки и контроля AI-агентов для безопасного внедрения",
+        "firstAction": "Определить ключевые риски и требования к безопасности агентов",
+        "expectedArtifact": "План безопасности и тестирования",
+        "acceptanceCriterion": "Система успешно проходит внутренние и внешние аудиты",
+        "estimatedMinutes": 180
+      }
+    },
+    {
+      "id": 3,
+      "insightKey": "ai-regulation-fragmentation-and-competition",
+      "title": "Фрагментация AI-регулирования усиливает конкуренцию юрисдикций",
+      "subtitle": "Национальные стратегии и платформенные правила расходятся",
+      "icon": "Shield",
+      "accentColor": "#8b5cf6",
+      "summary": "В 2026 году наблюдается усиление разногласий в подходах к регулированию AI. США отвергают глобальные правила, Chile смягчает AI-правила для привлечения инвестиций, а CMA регулирует доступ AI-агентов к WhatsApp. Судебные иски и федеральные инициативы в США создают сложную и разнонаправленную нормативную среду.",
+      "evidence": [
+        "Trump отверг глобальное регулирование AI и заявил о лидерстве США (2026-12-15-l8-e07)",
+        "Chile хочет смягчить AI-правила ради технологических инвестиций (2026-12-15-l8-e08)",
+        "Индийская НКО попросила блокировать Muse в WhatsApp без конкурентов (2026-12-22-l8-e03)",
+        "Сенаторы США добиваются денег для NIST и обязательных AI-тестов (2026-12-18-l8-e06)",
+        "ЕС не хочет уступать США и Китаю в гонке передового AI (2026-12-27-l8-e03)"
+      ],
+      "evidenceSourceIds": [
+        "2026-12-15-l8-e07",
+        "2026-12-15-l8-e08",
+        "2026-12-22-l8-e03",
+        "2026-12-18-l8-e06",
+        "2026-12-27-l8-e03"
+      ],
+      "sourceEvents": [
+        {
+          "eventId": "2026-12-15-l8-e07",
+          "date": "2026-12-15",
+          "title": "Trump отверг глобальное регулирование AI и заявил о лидерстве США",
+          "srtLevel": 8,
+          "urls": [
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ3AyUWpsWjRaR01NZWNXdUhVeDhIa1hnNlVlS2NLLUdiUDktM2JUZ2hRbjJrYnJsMGwxUHRlMWw1d0s4QkNFd3Nsd0JUSTRDTlVUTE1LcDhiUlA0MzFTenhIeHcydXpwVnRuay1mR0ZmMGRYcE5oTDIwajJLTWZiemFUZkNJWGRoOXN6VVRvYjJLRHA1TU5NSlF6MjJTTVdiOFY4U1dITnEwV3B3YVZhRHZjWUNsSGlpNlRTRDdxRXN0UQ?oc=5"
+          ]
+        },
+        {
+          "eventId": "2026-12-15-l8-e08",
+          "date": "2026-12-15",
+          "title": "Chile хочет смягчить AI-правила ради технологических инвестиций",
+          "srtLevel": 8,
+          "urls": [
+            "https://www.bloomberg.com/news/articles/2026-12-15/ai-proposal-would-ease-chile-tech-rules-in-bid-for-investment"
+          ]
+        },
+        {
+          "eventId": "2026-12-22-l8-e03",
+          "date": "2026-12-22",
+          "title": "Индийская НКО попросила блокировать Muse в WhatsApp без конкурентов",
+          "srtLevel": 8,
+          "urls": [
+            "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+          ]
+        },
+        {
+          "eventId": "2026-12-18-l8-e06",
+          "date": "2026-12-18",
+          "title": "Сенаторы США добиваются денег для NIST и обязательных AI-тестов",
+          "srtLevel": 8,
+          "urls": [
+            "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdU81MTJrMHRhWWkwclJzZGxzUFdnbnhLZEViTWZybXpVUWJvN1ZNZV9ha01mY0tKQUZNbzhRT056MGYxa2xZbzhRNzRuWENPblJZckNTaE9yaWo3Yy1oMjEzc3dyakVBdHZYRUR5VGJDb2hVVDdnazFUVEQtMWl6UkdXV050X1hTVl82Nk13b1B3OU5RemVMUnpHdXREbVEzcWhnTHZ5WnJ1SHVHbWpoejBib0Q?oc=5"
+          ]
+        },
+        {
+          "eventId": "2026-12-27-l8-e03",
+          "date": "2026-12-27",
+          "title": "ЕС не хочет уступать США и Китаю в гонке передового AI",
+          "srtLevel": 8,
+          "urls": [
+            "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1"
+          ]
+        }
+      ],
+      "confidence": "low",
+      "nonObviousConclusion": "Регулирование AI становится ареной конкуренции национальных и региональных юрисдикций, что ведёт к разнородным требованиям и возможным барьерам для глобальных AI-сервисов.",
+      "educationImplication": "Развивать знания в области международного права, комплаенса и платформенного регулирования AI.",
+      "relevantPrograms": [
+        "aiMarketing",
         "ubnd"
       ],
       "srtLevels": [
@@ -364,265 +360,266 @@
       "trendDirection": "strengthening",
       "roleRecommendations": {
         "entrepreneur": {
-          "relevance": 60,
-          "action": "Изучить требования AI-регулирования в ключевых юрисдикциях",
-          "expectedArtifact": "Сводка нормативных требований",
+          "relevance": 70,
+          "action": "Отслеживать изменения в AI-регулировании в ключевых юрисдикциях",
+          "expectedArtifact": "Обзор нормативных требований",
           "estimatedMinutes": 90
         },
         "ceo": {
-          "relevance": 85,
-          "action": "Обеспечить соответствие компании новым AI-правилам и стандартам",
-          "expectedArtifact": "Политика соответствия",
+          "relevance": 80,
+          "action": "Разрабатывать стратегию соответствия для разных рынков",
+          "expectedArtifact": "Международная стратегия комплаенса",
           "estimatedMinutes": 120
         },
         "manager": {
-          "relevance": 70,
-          "action": "Внедрить процессы контроля и отчетности по AI-рискам",
-          "expectedArtifact": "Отчет о рисках и контролях",
-          "estimatedMinutes": 90
+          "relevance": 60,
+          "action": "Обучать команды особенностям локального регулирования",
+          "expectedArtifact": "Обучающие материалы",
+          "estimatedMinutes": 60
         },
         "cto": {
-          "relevance": 75,
-          "action": "Обеспечить технические меры для соблюдения AI-регулирования",
-          "expectedArtifact": "Технические спецификации",
+          "relevance": 50,
+          "action": "Внедрять гибкие архитектуры для соответствия требованиям",
+          "expectedArtifact": "Технические решения",
           "estimatedMinutes": 90
         },
         "product": {
           "relevance": 65,
-          "action": "Интегрировать требования безопасности и ответственности в продукт",
-          "expectedArtifact": "Требования к продукту",
+          "action": "Учитывать региональные требования в дизайне продукта",
+          "expectedArtifact": "Региональные спецификации",
           "estimatedMinutes": 60
         },
         "hr": {
           "relevance": 40,
-          "action": "Обучить сотрудников новым нормам и этике AI",
-          "expectedArtifact": "Обучающая программа",
-          "estimatedMinutes": 60
+          "action": "Поддерживать осведомлённость о нормативных рисках",
+          "expectedArtifact": "HR-коммуникации",
+          "estimatedMinutes": 30
         },
         "cdo": {
-          "relevance": 70,
-          "action": "Мониторить изменения в AI-законодательстве и стандартах",
-          "expectedArtifact": "Регулярный обзор нормативной базы",
+          "relevance": 55,
+          "action": "Анализировать влияние регулирования на данные и модели",
+          "expectedArtifact": "Отчёты по рискам",
           "estimatedMinutes": 90
         }
       },
       "ekenBrief": {
-        "objective": "Обеспечить соответствие AI-деятельности компании новым нормативным требованиям",
-        "firstAction": "Провести аудит текущих процессов и рисков в контексте AI-регулирования",
-        "expectedArtifact": "Аудиторский отчет с рекомендациями",
-        "acceptanceCriterion": "Выявлены и устранены ключевые несоответствия требованиям",
-        "estimatedMinutes": 120
+        "objective": "Разработать адаптивную стратегию AI-комплаенса для международных рынков",
+        "firstAction": "Собрать актуальные требования и прогнозы по ключевым юрисдикциям",
+        "expectedArtifact": "Документ с анализом и рекомендациями",
+        "acceptanceCriterion": "Стратегия утверждена и внедрена в процессы",
+        "estimatedMinutes": 180
       }
     },
     {
       "id": 4,
-      "insightKey": "ai-safety-and-verification-emerging-standards",
-      "title": "Безопасность AI и проверяемость становятся приоритетом",
-      "subtitle": "Новые методы и стандарты для оценки и контроля AI-систем",
-      "icon": "Shield",
-      "accentColor": "#8b5cf6",
-      "summary": "Появляются новые подходы к проверке безопасности AI, включая альтернативные тесты, аудиты доказательств и стандарты для агентных систем. Независимые исследователи и компании предлагают инструменты для оценки памяти, поведения и риска AI.",
+      "insightKey": "ai-agents-in-commercial-and-consumer-applications",
+      "title": "AI-агенты выходят в коммерческие и потребительские сервисы",
+      "subtitle": "От голосового управления до покупок и совместной работы",
+      "icon": "Bot",
+      "accentColor": "#22d3ee",
+      "summary": "В 2026 году AI-агенты начали интегрироваться в реальные приложения: OpenAI Skydive обеспечивает голосовое управление компьютером, Amazon допускает AI-агента Instinct к просмотру товаров, а Meta разрешает Muse-агентам общаться и сотрудничать. Такие внедрения меняют пользовательские сценарии и создают новые точки взаимодействия с AI.",
       "evidence": [
-        "Бывший исследователь Anthropic создал альтернативу тестированию безопасности AI (2026-12-08-l6-e13)",
-        "Hugging Face предложил открытую отчетность для оценок EU AI Office (2026-12-12-l7-e13, 2026-12-14-l7-e13)",
-        "Работы по аудиту Lean-формализации теоремы Ферма и RAG-ссылок (2026-12-14-l6-e16, 2026-12-14-l6-e17)",
-        "WebPRM показал зависимость оценок агентов от условий сбора данных (2026-12-21-l6-e12)",
-        "Anthropic расширила safeguards Claude для предотвращения неконтролируемого AI (2026-12-19-l6-e10)"
+        "OpenAI Skydive даёт ChatGPT голосовое управление компьютером (2026-12-17-l5-e26)",
+        "Amazon допустила агента Instinct к листингам, но чек-аут оставила Alexa (2026-12-21-l5-e26)",
+        "Meta разрешила Muse-агентам общаться друг с другом (2026-12-22-l5-e22)",
+        "Things подключил ChatGPT и Claude к задачам и расписанию (2026-12-24-l5-e22)",
+        "Cognition вывела AI-кодера Devin на iPhone и iPad (2026-12-22-l5-e21)"
       ],
       "evidenceSourceIds": [
-        "2026-12-08-l6-e13",
-        "2026-12-12-l7-e13",
-        "2026-12-14-l7-e13",
-        "2026-12-14-l6-e16",
-        "2026-12-14-l6-e17"
+        "2026-12-17-l5-e26",
+        "2026-12-21-l5-e26",
+        "2026-12-22-l5-e22",
+        "2026-12-24-l5-e22",
+        "2026-12-22-l5-e21"
       ],
       "sourceEvents": [
         {
-          "eventId": "2026-12-08-l6-e13",
-          "date": "2026-12-08",
-          "title": "Бывший исследователь Anthropic строит новую проверку AI-безопасности",
-          "srtLevel": 6,
+          "eventId": "2026-12-17-l5-e26",
+          "date": "2026-12-17",
+          "title": "OpenAI Skydive даёт ChatGPT голосовое управление компьютером",
+          "srtLevel": 5,
           "urls": [
-            "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+            "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+            "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1"
           ]
         },
         {
-          "eventId": "2026-12-12-l7-e13",
-          "date": "2026-12-12",
-          "title": "Hugging Face предложил открытую отчетность для оценок AI Office ЕС",
-          "srtLevel": 7,
+          "eventId": "2026-12-21-l5-e26",
+          "date": "2026-12-21",
+          "title": "Amazon допустила агента Instinct к листингам, но чек-аут оставила Alexa",
+          "srtLevel": 5,
           "urls": [
-            "https://huggingface.co/blog/evaleval-eu-ai-office"
+            "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+            "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
           ]
         },
         {
-          "eventId": "2026-12-14-l7-e13",
-          "date": "2026-12-14",
-          "title": "Hugging Face предложил отчётность для оценок манипуляций EU AI Office",
-          "srtLevel": 7,
+          "eventId": "2026-12-22-l5-e22",
+          "date": "2026-12-22",
+          "title": "Meta разрешила Muse-агентам общаться друг с другом",
+          "srtLevel": 5,
           "urls": [
-            "https://huggingface.co/blog/evaleval-eu-ai-office"
+            "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
           ]
         },
         {
-          "eventId": "2026-12-14-l6-e16",
-          "date": "2026-12-14",
-          "title": "arXiv: аудит проверяет смысл Lean-формализации теоремы Ферма",
-          "srtLevel": 6,
+          "eventId": "2026-12-24-l5-e22",
+          "date": "2026-12-24",
+          "title": "Things подключил ChatGPT и Claude к задачам и расписанию",
+          "srtLevel": 5,
           "urls": [
-            "https://arxiv.org/abs/2612.17398"
+            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
           ]
         },
         {
-          "eventId": "2026-12-14-l6-e17",
-          "date": "2026-12-14",
-          "title": "arXiv: RAG может отвечать верно, но ошибаться в проверяемых ссылках",
-          "srtLevel": 6,
+          "eventId": "2026-12-22-l5-e21",
+          "date": "2026-12-22",
+          "title": "Cognition вывела AI-кодера Devin на iPhone и iPad",
+          "srtLevel": 5,
           "urls": [
-            "https://arxiv.org/abs/2612.17422"
+            "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
           ]
         }
       ],
       "confidence": "low",
-      "nonObviousConclusion": "Проверяемость и безопасность AI переходят от декларативных заявлений к формализованным, воспроизводимым и институционализированным процедурам, что меняет подходы к разработке и внедрению AI.",
-      "educationImplication": "Развивать компетенции в области AI-аудита, формальной верификации и этического тестирования.",
+      "nonObviousConclusion": "AI-агенты становятся неотъемлемой частью пользовательских интерфейсов и бизнес-процессов, что требует новых подходов к дизайну, безопасности и управлению взаимодействием.",
+      "educationImplication": "Развивать навыки проектирования AI-интерфейсов и интеграции агентов в продукты.",
       "relevantPrograms": [
-        "intensiveAI",
-        "dataDriven",
-        "aiShift"
+        "intensiveAgents",
+        "aiMarketing"
       ],
       "srtLevels": [
+        2,
         3
       ],
       "trendDirection": "emerging",
       "roleRecommendations": {
         "entrepreneur": {
-          "relevance": 50,
-          "action": "Изучить современные методы тестирования AI-безопасности",
-          "expectedArtifact": "Обзор технологий безопасности AI",
-          "estimatedMinutes": 60
+          "relevance": 75,
+          "action": "Интегрировать AI-агентов в клиентские сервисы",
+          "expectedArtifact": "Прототипы и пилоты с агентами",
+          "estimatedMinutes": 120
         },
         "ceo": {
-          "relevance": 70,
-          "action": "Внедрить политику независимой проверки AI-систем",
-          "expectedArtifact": "Политика безопасности AI",
+          "relevance": 80,
+          "action": "Определить стратегию внедрения AI-агентов в продукты",
+          "expectedArtifact": "Стратегический план",
           "estimatedMinutes": 90
         },
         "manager": {
-          "relevance": 65,
-          "action": "Организовать регулярные проверки и аудиты AI-продуктов",
-          "expectedArtifact": "Отчет по аудитам",
-          "estimatedMinutes": 90
+          "relevance": 70,
+          "action": "Обучать команды работе с AI-агентами и их особенностям",
+          "expectedArtifact": "Обучающие программы",
+          "estimatedMinutes": 60
         },
         "cto": {
-          "relevance": 80,
-          "action": "Интегрировать инструменты аудита и мониторинга AI",
-          "expectedArtifact": "Техническая интеграция",
+          "relevance": 85,
+          "action": "Разрабатывать архитектуру для поддержки AI-агентов",
+          "expectedArtifact": "Техническая документация",
           "estimatedMinutes": 120
         },
         "product": {
-          "relevance": 60,
-          "action": "Обеспечить прозрачность и проверяемость AI-функций",
-          "expectedArtifact": "Документация по безопасности",
-          "estimatedMinutes": 60
+          "relevance": 85,
+          "action": "Проектировать пользовательские сценарии с AI-агентами",
+          "expectedArtifact": "UX/UI решения",
+          "estimatedMinutes": 90
         },
         "hr": {
-          "relevance": 30,
-          "action": "Обучить сотрудников принципам AI-безопасности",
-          "expectedArtifact": "Обучающая программа",
-          "estimatedMinutes": 60
+          "relevance": 40,
+          "action": "Поддерживать культуру инноваций с AI-агентами",
+          "expectedArtifact": "HR-инициативы",
+          "estimatedMinutes": 30
         },
         "cdo": {
-          "relevance": 70,
-          "action": "Анализировать результаты аудитов и улучшать процессы",
-          "expectedArtifact": "Аналитический отчет",
+          "relevance": 65,
+          "action": "Анализировать данные взаимодействия с агентами",
+          "expectedArtifact": "Отчёты по использованию",
           "estimatedMinutes": 90
         }
       },
       "ekenBrief": {
-        "objective": "Внедрить стандарты и процедуры проверки безопасности AI-систем",
-        "firstAction": "Определить ключевые риски и методы их оценки в текущих AI-продуктах",
-        "expectedArtifact": "План аудита и тестирования",
-        "acceptanceCriterion": "Проведены первые проверки и выявлены уязвимости",
-        "estimatedMinutes": 120
+        "objective": "Внедрить AI-агентов в ключевые пользовательские сценарии",
+        "firstAction": "Разработать пилотный проект с голосовым или торговым агентом",
+        "expectedArtifact": "Рабочий прототип с агентом",
+        "acceptanceCriterion": "Положительная обратная связь пользователей и стабильная работа",
+        "estimatedMinutes": 180
       }
     },
     {
       "id": 5,
-      "insightKey": "ai-impact-on-labor-and-education",
-      "title": "AI меняет рынок труда и требует новых образовательных подходов",
-      "subtitle": "Фрустрация работников и новые навыки для работы с AI",
-      "icon": "GraduationCap",
+      "insightKey": "energy-and-network-as-ai-infrastructure-constraints",
+      "title": "Энергия и сеть становятся ключевыми ограничителями AI-инфраструктуры",
+      "subtitle": "Гибкое подключение и выделенная генерация для дата-центров",
+      "icon": "Building",
       "accentColor": "#10b981",
-      "summary": "AI вызывает выгорание и фрустрацию у работников, особенно у поколения Z и фронтовых сотрудников. При этом разработчики с навыками работы с AI-агентами получают более высокие зарплаты. Университеты и HR должны адаптировать обучение и поддержку персонала.",
+      "summary": "Рост AI-нагрузок требует новых подходов к энергоснабжению и сетевому подключению. Партнёрства Amazon с Vistra и Google с газовыми станциями показывают развитие выделенной генерации. Гибкое подключение дата-центров и требования к аварийному снижению нагрузки становятся стандартом. При этом дефицит сетевого оборудования и подстанций создаёт реальные барьеры для масштабирования.",
       "evidence": [
-        "Более половины линейных работников Gen Z готовы уйти из-за AI (2026-12-10-l3-e41, 2026-12-14-l3-e34)",
-        "Только 16% работников получили эффективный коучинг на фоне AI (2026-12-08-l3-e22)",
-        "Goldman Sachs планирует сократить набор младших банкиров из-за AI (2026-12-11-l3-e25)",
-        "Университет Notre Dame получил $12 млн на подготовку студентов к AI (2026-12-11-l7-e13)",
-        "Разработчики с AI-агентами получают заметно выше зарплаты (2026-12-19-l3-e28)"
+        "Amazon и Vistra рассматривают 960 МВт SMR в Пенсильвании (2026-12-28-l1-e33)",
+        "Техас одобрил co-location Amazon и Vistra с аварийным снижением нагрузки (2026-12-25-l2-e31)",
+        "Google поддерживает газовую станцию 400 МВт в Иллинойсе (2026-12-18-l1-e32)",
+        "PPL и Camus Energy делают гибкое подключение дата-центров (2026-12-23-l2-e34)",
+        "Подстанции тормозят AI-кластер Китая на 34 ГВт (2026-12-23-l2-e35)"
       ],
       "evidenceSourceIds": [
-        "2026-12-10-l3-e41",
-        "2026-12-14-l3-e34",
-        "2026-12-08-l3-e22",
-        "2026-12-11-l7-e13",
-        "2026-12-19-l3-e28"
+        "2026-12-28-l1-e33",
+        "2026-12-25-l2-e31",
+        "2026-12-18-l1-e32",
+        "2026-12-23-l2-e34",
+        "2026-12-23-l2-e35"
       ],
       "sourceEvents": [
         {
-          "eventId": "2026-12-10-l3-e41",
-          "date": "2026-12-10",
-          "title": "Более половины Gen Z на передовой готовы уйти из-за AI",
-          "srtLevel": 3,
+          "eventId": "2026-12-28-l1-e33",
+          "date": "2026-12-28",
+          "title": "Vistra и Amazon изучают 960 МВт малых реакторов X-energy в Пенсильвании",
+          "srtLevel": 1,
           "urls": [
-            "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/"
+            "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
           ]
         },
         {
-          "eventId": "2026-12-14-l3-e34",
-          "date": "2026-12-14",
-          "title": "Более половины линейных работников Gen Z готовы уйти из-за AI",
-          "srtLevel": 3,
+          "eventId": "2026-12-25-l2-e31",
+          "date": "2026-12-25",
+          "title": "Техас одобрил co-location Amazon и Vistra с аварийным снижением нагрузки",
+          "srtLevel": 2,
           "urls": [
-            "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/"
+            "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/"
           ]
         },
         {
-          "eventId": "2026-12-08-l3-e22",
-          "date": "2026-12-08",
-          "title": "Только 16% работников получили эффективный коучинг на фоне AI",
-          "srtLevel": 3,
+          "eventId": "2026-12-18-l1-e32",
+          "date": "2026-12-18",
+          "title": "В Иллинойсе строят газовую станцию 400 МВт с поддержкой Google",
+          "srtLevel": 1,
           "urls": [
-            "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/"
+            "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/"
           ]
         },
         {
-          "eventId": "2026-12-11-l7-e13",
-          "date": "2026-12-11",
-          "title": "Notre Dame получила $12 млн на подготовку студентов к AI",
-          "srtLevel": 7,
+          "eventId": "2026-12-23-l2-e34",
+          "date": "2026-12-23",
+          "title": "PPL и Camus Energy делают гибкое подключение дата-центров",
+          "srtLevel": 2,
           "urls": [
-            "https://news.google.com/rss/articles/CBMiywFBVV95cUxObndpbXc2OGFtUHpxZ3k0RWFVRFdqNVBKQjB3VnMtNDlBN1o1ZUVYeTJlaDdtLW1uQ3JqSEphanVaNHB6YWFNN1ZVVHNzU1VmXzFKLXdZU2M0cmRnMjZxT1MxaHpNdjh1LWdTdE5Oa2FCYUlmQTVHSUJsLWhCbkU4WlZrRFBOTGgxU3BrRTg4UHVkdlQtMi1nR1JlLTVBV3k5TVZ2OTN3S0pGai1Db29ibHJmNzFiUmxsRXYxQ0lnR19QNm5zRC1YYlhYbw?oc=5"
+            "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/"
           ]
         },
         {
-          "eventId": "2026-12-19-l3-e28",
-          "date": "2026-12-19",
-          "title": "FT: разработчики с AI-агентами получают заметно выше зарплаты",
-          "srtLevel": 3,
+          "eventId": "2026-12-23-l2-e35",
+          "date": "2026-12-23",
+          "title": "Подстанции тормозят AI-кластер Китая на 34 ГВт во Внутренней Монголии",
+          "srtLevel": 2,
           "urls": [
-            "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1"
+            "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5"
           ]
         }
       ],
       "confidence": "low",
-      "nonObviousConclusion": "AI не только заменяет часть рабочих функций, но и требует перестройки образовательных программ и корпоративной поддержки для удержания и развития кадров.",
-      "educationImplication": "Развивать навыки работы с AI-агентами, управление изменениями и эмоциональную устойчивость.",
+      "nonObviousConclusion": "AI-инфраструктура перестаёт быть просто нагрузкой и становится активным участником энергетической системы с требованиями к управлению, аварийному снижению и локальному согласованию.",
+      "educationImplication": "Развивать знания в энергетике, сетевом планировании и управлении нагрузками для AI-проектов.",
       "relevantPrograms": [
-        "aiShift",
-        "intensiveAI",
-        "ubnd"
+        "dataDriven",
+        "aiShift"
       ],
       "srtLevels": [
         2,
@@ -631,187 +628,54 @@
       "trendDirection": "strengthening",
       "roleRecommendations": {
         "entrepreneur": {
-          "relevance": 60,
-          "action": "Внедрить программы обучения и поддержки сотрудников по AI",
-          "expectedArtifact": "Программа обучения и коучинга",
+          "relevance": 70,
+          "action": "Включать энергетические и сетевые требования в планирование AI-инфраструктуры",
+          "expectedArtifact": "План инфраструктуры с учётом энергоснабжения",
           "estimatedMinutes": 90
         },
         "ceo": {
           "relevance": 80,
-          "action": "Разработать стратегию адаптации персонала к AI-трансформациям",
-          "expectedArtifact": "Стратегический план HR",
-          "estimatedMinutes": 120
-        },
-        "manager": {
-          "relevance": 75,
-          "action": "Обеспечить эффективный коучинг и поддержку работников",
-          "expectedArtifact": "Отчет по коучингу",
-          "estimatedMinutes": 90
-        },
-        "cto": {
-          "relevance": 50,
-          "action": "Интегрировать AI-инструменты для повышения продуктивности сотрудников",
-          "expectedArtifact": "Техническое решение",
-          "estimatedMinutes": 90
-        },
-        "product": {
-          "relevance": 60,
-          "action": "Разрабатывать продукты, учитывающие потребности пользователей и работников",
-          "expectedArtifact": "Продуктовая документация",
-          "estimatedMinutes": 60
-        },
-        "hr": {
-          "relevance": 90,
-          "action": "Организовать обучение и управление изменениями в компании",
-          "expectedArtifact": "Обучающие материалы и планы",
-          "estimatedMinutes": 120
-        },
-        "cdo": {
-          "relevance": 70,
-          "action": "Анализировать влияние AI на производительность и текучесть кадров",
-          "expectedArtifact": "Аналитический отчет",
-          "estimatedMinutes": 90
-        }
-      },
-      "ekenBrief": {
-        "objective": "Уменьшить негативное влияние AI на персонал и повысить адаптацию",
-        "firstAction": "Провести опрос и анализ потребностей сотрудников в обучении",
-        "expectedArtifact": "Отчет с рекомендациями по обучению",
-        "acceptanceCriterion": "Увеличение доли сотрудников, получающих поддержку и обучение",
-        "estimatedMinutes": 90
-      }
-    },
-    {
-      "id": 6,
-      "insightKey": "ai-chip-export-control-and-supply-chain-monitoring",
-      "title": "Экспортный контроль AI-чипов и мониторинг цепочек поставок",
-      "subtitle": "Ужесточение правил и расследования посредников",
-      "icon": "Shield",
-      "accentColor": "#ef4444",
-      "summary": "США и другие страны усиливают экспортный контроль AI-чипов, включая новые ограничения и расследования компаний, связанных с контрабандой. Производители стремятся сохранять собственность на чипы, а регуляторы требуют контроля конечных пользователей и посредников.",
-      "evidence": [
-        "Сенат США принял новые ограничения на экспорт AI-чипов (2026-12-21-l8-e03)",
-        "Расследование Megaspeed и посредников в Сингапуре (2026-12-21-l8-e02)",
-        "Nvidia приостанавливает поставки AI-чипов в Китай (2026-12-15-l5-e31)",
-        "Nvidia планирует сохранять собственность на чипы у региональных облаков (2026-12-12-l5-e24)",
-        "Тайвань проверяет фирмы из санкционного списка США по AI-чипам (2026-12-19-l8-e02)"
-      ],
-      "evidenceSourceIds": [
-        "2026-12-21-l8-e03",
-        "2026-12-21-l8-e02",
-        "2026-12-15-l5-e31",
-        "2026-12-12-l5-e24",
-        "2026-12-19-l8-e02"
-      ],
-      "sourceEvents": [
-        {
-          "eventId": "2026-12-21-l8-e03",
-          "date": "2026-12-21",
-          "title": "Сенат США принял новые ограничения на экспорт ИИ-чипов",
-          "srtLevel": 8,
-          "urls": [
-            "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
-          ]
-        },
-        {
-          "eventId": "2026-12-21-l8-e02",
-          "date": "2026-12-21",
-          "title": "Сингапур начал новое расследование Megaspeed по Nvidia-чипам",
-          "srtLevel": 8,
-          "urls": [
-            "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation"
-          ]
-        },
-        {
-          "eventId": "2026-12-15-l5-e31",
-          "date": "2026-12-15",
-          "title": "Nvidia приостановила поставки нескольких AI-чипов в China",
-          "srtLevel": 5,
-          "urls": [
-            "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-          ]
-        },
-        {
-          "eventId": "2026-12-12-l5-e24",
-          "date": "2026-12-12",
-          "title": "Nvidia хочет сохранять собственность на чипы у региональных облаков",
-          "srtLevel": 5,
-          "urls": [
-            "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video"
-          ]
-        },
-        {
-          "eventId": "2026-12-19-l8-e02",
-          "date": "2026-12-19",
-          "title": "Тайвань проверит фирмы из санкционного списка США по AI-чипам",
-          "srtLevel": 8,
-          "urls": [
-            "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion"
-          ]
-        }
-      ],
-      "confidence": "low",
-      "nonObviousConclusion": "Контроль за AI-чипами становится комплексным процессом, включающим технические, юридические и разведывательные меры, что усложняет цепочки поставок и требует новых бизнес-моделей.",
-      "educationImplication": "Развивать знания в области международного права, логистики и комплаенса в сфере высокотехнологичных компонентов.",
-      "relevantPrograms": [
-        "aiShift",
-        "ubnd"
-      ],
-      "srtLevels": [
-        2,
-        3
-      ],
-      "trendDirection": "strengthening",
-      "roleRecommendations": {
-        "entrepreneur": {
-          "relevance": 50,
-          "action": "Оценить риски и требования по экспортному контролю AI-чипов",
-          "expectedArtifact": "Отчет по рискам и требованиям",
-          "estimatedMinutes": 90
-        },
-        "ceo": {
-          "relevance": 75,
-          "action": "Обеспечить соблюдение экспортных правил и мониторинг цепочек поставок",
-          "expectedArtifact": "Политика комплаенса",
+          "action": "Обеспечить стратегическое партнёрство с энергетическими компаниями",
+          "expectedArtifact": "Соглашения и контракты",
           "estimatedMinutes": 120
         },
         "manager": {
           "relevance": 65,
-          "action": "Контролировать соответствие операций требованиям экспортного контроля",
-          "expectedArtifact": "Отчет о соответствии",
-          "estimatedMinutes": 90
+          "action": "Координировать взаимодействие с сетевыми операторами",
+          "expectedArtifact": "Отчёты о взаимодействии",
+          "estimatedMinutes": 60
         },
         "cto": {
-          "relevance": 60,
-          "action": "Внедрить технические решения для отслеживания и контроля чипов",
-          "expectedArtifact": "Техническая документация",
+          "relevance": 75,
+          "action": "Разрабатывать решения для гибкого управления нагрузкой",
+          "expectedArtifact": "Технические спецификации",
           "estimatedMinutes": 90
         },
         "product": {
-          "relevance": 40,
-          "action": "Учитывать ограничения экспортного контроля при разработке продуктов",
-          "expectedArtifact": "Обоснование требований",
+          "relevance": 50,
+          "action": "Учитывать энергопотребление в дизайне продуктов",
+          "expectedArtifact": "Технические требования",
           "estimatedMinutes": 60
         },
         "hr": {
-          "relevance": 20,
-          "action": "Обучить сотрудников требованиям экспортного контроля",
-          "expectedArtifact": "Обучающая программа",
-          "estimatedMinutes": 60
+          "relevance": 30,
+          "action": "Обучать сотрудников особенностям энергопотребления AI",
+          "expectedArtifact": "Обучающие материалы",
+          "estimatedMinutes": 30
         },
         "cdo": {
-          "relevance": 60,
-          "action": "Анализировать данные по цепочкам поставок и рискам",
-          "expectedArtifact": "Аналитический отчет",
+          "relevance": 55,
+          "action": "Анализировать данные энергопотребления и нагрузки",
+          "expectedArtifact": "Аналитические отчёты",
           "estimatedMinutes": 90
         }
       },
       "ekenBrief": {
-        "objective": "Обеспечить соответствие экспортным требованиям и контроль цепочек поставок AI-чипов",
-        "firstAction": "Провести аудит текущих поставок и идентифицировать риски",
-        "expectedArtifact": "Отчет с рекомендациями по контролю",
-        "acceptanceCriterion": "Выявлены и устранены ключевые риски несоответствия",
-        "estimatedMinutes": 120
+        "objective": "Разработать интегрированную стратегию энергоснабжения и сетевого подключения для AI-инфраструктуры",
+        "firstAction": "Провести аудит текущих энергетических и сетевых ресурсов",
+        "expectedArtifact": "Документ с рекомендациями и планом действий",
+        "acceptanceCriterion": "Утверждённый план и согласование с партнёрами",
+        "estimatedMinutes": 180
       }
     }
   ]
