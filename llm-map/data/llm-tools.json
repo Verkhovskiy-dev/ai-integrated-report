@@ -146,11 +146,15 @@
               "updated": "2026-12-10"
             },
             {
-              "name": "Google Gemini 4 (Argon / Carbon / Neon / Hydrogen / Live)",
+              "name": "Google Gemini (Helium / Titanium / 4 Argon / Carbon / Neon / Live)",
               "url": "https://ai.google.dev",
-              "description": "Gemini 4 Argon — 30 сентября 2026 для партнёров по кибербезопасности (программа Fairwind), для всех с 13 октября, контекст 1M токенов, $4/$20 после вводного периода. Gemini 4 Carbon — ограниченный доступ с 29 октября, публичный запуск 11 ноября, $4/$20. Gemini 4 Neon ($3/$15) и Gemini 4 Hydrogen ($1.50/$7.50; в ноябре заменил 3.8 Flash в Поиске, бесплатен в Antigravity). Gemini 4 Live и Live Translate (2 декабря): синхронный перевод речи на 70+ языков с задержкой до 2 секунд. Промежуточные Flash-версии: 3.6 (21 июля), 3.7 (14 августа), 3.8 (2 сентября).",
+              "description": "Gemini 4 Argon — 30 сентября 2026 для партнёров по кибербезопасности (программа Fairwind), для всех с 13 октября, контекст 1M токенов, $4/$20 после вводного периода. Gemini 4 Carbon — ограниченный доступ с 29 октября, публичный запуск 11 ноября, $4/$20. Gemini 4 Neon ($3/$15) и Gemini 4 Hydrogen ($1.50/$7.50; в ноябре заменил 3.8 Flash в Поиске, бесплатен в Antigravity). Gemini 4 Live и Live Translate (2 декабря): синхронный перевод речи на 70+ языков с задержкой до 2 секунд. Промежуточные Flash-версии: 3.6 (21 июля), 3.7 (14 августа), 3.8 (2 сентября). Gemini Transcribe 1 (до 8 часов аудио, до 8 спикеров) и Transcribe Live 1 (голосовые агенты, телефония 8 кГц) - 10 декабря, в Gemini, YouTube, Chrome и Antigravity. С 18 декабря 2026 Google отказалась от номеров версий и выпустила Gemini Helium ($1.50/$7.50, 1M контекст) на замену Gemini 4 Hydrogen (предыдущее поколение). 16 декабря представлена Gemini Titanium - первая специализированная frontier-модель Google для кибербезопасности (доступ для партнёров).",
               "strength": "Семейство Gemini 4 в API, Antigravity, Google AI Studio и Gemini; 1M контекст",
               "features": [
+                "Gemini Helium (18 декабря 2026): замена Hydrogen, 1M контекст, $1.50/$7.50, >40% меньше выходных токенов",
+                "Gemini Titanium (16 декабря 2026): frontier-модель кибербезопасности (закрытый доступ для партнёров)",
+                "Gemini 4 Hydrogen - предыдущее поколение",
+                "Gemini Transcribe 1 и Transcribe Live 1 (10 декабря)",
                 "Gemini 4 Argon (30 сентября для партнёров, 13 октября для всех)",
                 "Gemini 4 Carbon (ограниченный доступ 29 октября, публично 11 ноября)",
                 "Gemini 4 Neon и Hydrogen",
@@ -159,7 +163,7 @@
                 "Nano Banana 3 (8 декабря)"
               ],
               "context": "1M токенов",
-              "apiPrice": "за 1M tok: Argon и Carbon $4/$20, Neon $3/$15, Hydrogen $1.50/$7.50",
+              "apiPrice": "за 1M tok: Argon и Carbon $4/$20, Neon $3/$15, Helium $1.50/$7.50 (Hydrogen - предыдущее поколение)",
               "tags": [
                 "текст",
                 "код",
@@ -191,9 +195,13 @@
                 "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
                 "https://aistudio.google.com/docs/models/gemini-4-neon",
                 "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+                "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+                "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+                "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
               ],
-              "updated": "2026-12-10"
+              "updated": "2026-12-21"
             },
             {
               "name": "Claude Opus 5.5 / Sonnet 5.5 / Fable 5.2 / Mythos 5.2 (Anthropic)",
@@ -243,11 +251,14 @@
               "updated": "2026-12-10"
             },
             {
-              "name": "OpenAI GPT-6.2 Astra / Sol, GPT-6.1 Terra, GPT-6 Luna",
+              "name": "OpenAI GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna",
               "url": "https://openai.com",
-              "description": "Линейка GPT-6: Astra (начало сентября 2026) — флагман, Sol и Luna (22 сентября) — дешевле, GPT-6.1 Sol (29 сентября), GPT-6.1 Terra (27 октября). С 17 ноября актуальны GPT-6.2 Astra и GPT-6.2 Sol; по данным OpenAI, цена GPT-6.2 Astra на 20% ниже, чем у GPT-6 Astra. GPT-6 Cyber (ноябрь) — модель для авторизованных задач кибербезопасности.",
+              "description": "Линейка GPT-6: Astra (начало сентября 2026) — флагман, Sol и Luna (22 сентября) — дешевле, GPT-6.1 Sol (29 сентября), GPT-6.1 Terra (27 октября). С 17 ноября актуальны GPT-6.2 Astra и GPT-6.2 Sol; по данным OpenAI, цена GPT-6.2 Astra на 20% ниже, чем у GPT-6 Astra. GPT-6 Cyber (ноябрь) — модель для авторизованных задач кибербезопасности. С 11 декабря актуальна GPT-6.3 Astra: нативно воспринимает звук и видео, в ChatGPT и Codex для Plus, Pro, Business, Edu и Enterprise, в API как gpt-6.3-astra; цена не изменилась ($8 вход, $0.40 кэш, $40 выход за 1M токенов), лимиты в ChatGPT втрое выше, чем у GPT-6.2 Astra. 18 декабря 2026 выпущены голосовые модели GPT-Live-1.2 (с нативным полнодуплексным видео, по умолчанию для Plus/Pro/Business/Enterprise, в Codex, dots и API) и GPT-Live-1.2 Quip (для Free и Go; GPT-Live-1.1 - предыдущее поколение).",
               "strength": "Frontier-модель для сложных профессиональных задач (Astra) и более дешёвые Sol, Terra, Luna для повседневной работы",
               "features": [
+                "GPT-Live-1.2 и GPT-Live-1.2 Quip (18 декабря 2026): нативное полнодуплексное видео в ChatGPT и API (GPT-Live-1.1 - предыдущее поколение)",
+                "GPT-6.3 Astra (11 декабря 2026): нативное аудио и видео, цена как у 6.2 Astra",
+                "GPT-6.2 Astra - предыдущее поколение",
                 "GPT-6.2 Astra и Sol (17 ноября 2026)",
                 "GPT-6.1 Terra (27 октября)",
                 "GPT-6.1 Sol (29 сентября)",
@@ -257,8 +268,8 @@
                 "Function calling, hosted shell, computer use в Responses API"
               ],
               "context": "1,05 млн токенов (GPT-6.2 Astra, GPT-6 Sol/Luna), вывод до 128K",
-              "multimodal": "Текст; изображения на входе",
-              "apiPrice": "за 1M tok: Astra 6.2 $8/$40, Sol $2/$10, Terra $1/$5, Luna $0.10/$0.50",
+              "multimodal": "Текст, изображения; аудио и видео на входе (GPT-6.3 Astra)",
+              "apiPrice": "за 1M tok: Astra 6.3 $8/$40 (кэш $0.40), Sol $2/$10, Terra $1/$5, Luna $0.10/$0.50",
               "tags": [
                 "текст",
                 "код",
@@ -287,9 +298,11 @@
                 "https://openai.com/index/gpt-6-astra/",
                 "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
                 "https://openai.com/index/introducing-gpt-6-1-terra",
-                "https://openai.com/index/introducing-gpt-6-cyber"
+                "https://openai.com/index/introducing-gpt-6-cyber",
+                "https://openai.com/index/introducing-gpt-6-3-astra",
+                "https://openai.com/index/introducing-gpt-live-1-2"
               ],
-              "updated": "2026-12-10"
+              "updated": "2026-12-21"
             },
             {
               "name": "OpenAI GPT-5.6 (Sol / Terra / Luna) / GPT-5.5",
@@ -529,11 +542,13 @@
           "name": "Китайские модели",
           "tools": [
             {
-              "name": "DeepSeek V4.1-Flash-1017",
+              "name": "DeepSeek V4.1-Flash-1214",
               "url": "https://www.deepseek.com",
-              "description": "Обновление DeepSeek-V4.1-Flash от 17 октября 2026: по данным DeepSeek, лучше на задачах кодинга и агентов, быстрее решает задачи и выдаёт более короткие ответы. API-идентификатор не изменился (deepseek-flash); веса открыты на Hugging Face и ModelScope. По сообщению Bloomberg от 3 декабря, DeepSeek может ограничить будущие open-source релизы из-за киберрисков.",
+              "description": "Обновление DeepSeek-V4.1-Flash от 17 октября 2026: по данным DeepSeek, лучше на задачах кодинга и агентов, быстрее решает задачи и выдаёт более короткие ответы. API-идентификатор не изменился (deepseek-flash); веса открыты на Hugging Face и ModelScope. По сообщению Bloomberg от 3 декабря, DeepSeek может ограничить будущие open-source релизы из-за киберрисков. 14 декабря 2026 обновлена до DeepSeek-V4.1-Flash-1214 (V4.1-Flash-1017 - предыдущее поколение): совместное обучение на NVIDIA и Ascend 950DT, параллельные вызовы инструментов и улучшенный Computer Use (OSWorld V2.1: 83.3*, Terminal Bench 4.1: 61.1); API-идентификатор deepseek-flash и цена без изменений.",
               "strength": "Быстрая открытая модель для кодинга и агентов",
               "features": [
+                "V4.1-Flash-1214 (14 декабря 2026): параллельные tool calls, улучшенный Computer Use (OSWorld V2.1: 83.3*)",
+                "V4.1-Flash-1017 - предыдущее поколение",
                 "V4.1-Flash-1017 (17 октября 2026)",
                 "Открытые веса",
                 "API-модель deepseek-flash"
@@ -556,9 +571,10 @@
               "sources": [
                 "https://api-docs.deepseek.com/news/news261017/",
                 "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-                "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-concerns"
+                "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-concerns",
+                "https://api-docs.deepseek.com/updates/"
               ],
-              "updated": "2026-12-10"
+              "updated": "2026-12-21"
             },
             {
               "name": "GLM-5.3 / GLM-5.3-Flash (Z.ai)",
@@ -629,11 +645,13 @@
               "updated": "2026-12-10"
             },
             {
-              "name": "Moonshot Kimi K3",
+              "name": "Moonshot Kimi K3.1 Pro / K3",
               "url": "https://www.kimi.com",
-              "description": "Kimi K3 (июль 2026) вышла в открытых весах на Hugging Face: MoE на 2,8 трлн параметров (104 млрд активных), нативное зрение, контекст 1 048 576 токенов. Лицензия разрешает использование, дообучение, распространение и продажу, но провайдерам MaaS с выручкой свыше $20 млн за 12 месяцев нужно отдельное соглашение с Moonshot. API: $3 за 1M входных, $15 за 1M выходных токенов.",
+              "description": "Kimi K3 (июль 2026) вышла в открытых весах на Hugging Face: MoE на 2,8 трлн параметров (104 млрд активных), нативное зрение, контекст 1 048 576 токенов. Лицензия разрешает использование, дообучение, распространение и продажу, но провайдерам MaaS с выручкой свыше $20 млн за 12 месяцев нужно отдельное соглашение с Moonshot. API: $3 за 1M входных, $15 за 1M выходных токенов. Kimi K3.1 Pro (24 октября 2026) - первая модель серии K3.1, открытые веса на Hugging Face с 4 ноября, контекст 1M токенов.",
               "strength": "Открытая frontier-модель с нативным зрением и контекстом 1M токенов",
               "features": [
+                "Kimi K3.1 Pro (24 октября 2026; веса на Hugging Face 4 ноября)",
+                "Kimi K3 - предыдущее поколение",
                 "Открытые веса (Hugging Face)",
                 "2,8T параметров, 104B активных",
                 "Нативное зрение",
@@ -642,7 +660,7 @@
               ],
               "context": "1 048 576 токенов",
               "multimodal": "Текст, изображения",
-              "apiPrice": "за 1M tok: $3/$15 (кэш $0.30)",
+              "apiPrice": "K3, за 1M tok: $3/$15 (кэш $0.30)",
               "tags": [
                 "текст",
                 "код",
@@ -664,9 +682,11 @@
               "sources": [
                 "https://huggingface.co/moonshotai/Kimi-K3",
                 "https://www.bloomberg.com/news/articles/2026-07-27/china-s-moonshot-to-release-breakthrough-ai-model-for-download",
-                "https://www.kimi.com/news/kimi-k3-open-source"
+                "https://www.kimi.com/news/kimi-k3-open-source",
+                "https://www.kimi.ai/blog/kimi-k3-1-pro",
+                "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
               ],
-              "updated": "2026-12-10"
+              "updated": "2026-12-14"
             },
             {
               "name": "Xiaomi MiMo-V2-Pro",
@@ -925,6 +945,71 @@
           "name": "Open Source (Запад)",
           "tools": [
             {
+              "name": "Mistral 5 Nano / Mistral 5 Flash (open weight)",
+              "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+              "description": "Mistral 5 Nano и Mistral 5 Flash (17 декабря 2026, Public Preview) - первые open-weight модели, предобученные совместно с NVIDIA (Nemotron Coalition) и дообученные Mistral. Nano: MoE 95B/6.7B активных ($0.105/$0.30, кэш $0.0125); Flash: MoE 422B/24.1B активных ($0.21/$0.60, кэш $0.025). Обе поддерживают текст и изображения, контекст 1M, до 256k выходных токенов; веса на Hugging Face под Mistral Ecosystem Open Weight License. Mistral Flash 4 - предыдущее поколение.",
+              "strength": "Эффективные европейские open-weight MoE с контекстом 1M, созданные совместно с NVIDIA",
+              "features": [
+                "Mistral 5 Flash: 422B / 24.1B активных, API $0.21/$0.60",
+                "Mistral 5 Nano: 95B / 6.7B активных, API $0.105/$0.30",
+                "Текст + изображения, контекст 1M, выход до 256k",
+                "Mistral Ecosystem Open Weight License (Hugging Face)"
+              ],
+              "context": "1M токенов",
+              "apiPrice": "за 1M tok: Nano $0.105/$0.30 (кэш $0.0125), Flash $0.21/$0.60 (кэш $0.025)",
+              "tags": [
+                "текст",
+                "код",
+                "изображения",
+                "агенты",
+                "open-weight"
+              ],
+              "businessUse": [
+                "development",
+                "automation"
+              ],
+              "roles": [
+                "developer",
+                "researcher"
+              ],
+              "pricing": "freemium",
+              "sources": [
+                "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+                "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+              ],
+              "updated": "2026-12-21"
+            },
+            {
+              "name": "Ai2 Molmo 3",
+              "url": "https://huggingface.co/blog/allenai/molmo3",
+              "description": "Molmo 3 (3 декабря 2026) - открытая vision-language модель Ai2 (4B и 8B) с открытыми весами, данными и кодом обучения: понимание 3D-геометрии сцены, 3D-grounding, пространственное рассуждение; может служить основой VLA-политик для роботов.",
+              "strength": "Полностью открытая VLM с 3D-пониманием",
+              "features": [
+                "4B и 8B",
+                "Открытые веса, данные и код",
+                "3D-grounding и pointing",
+                "Основа для VLA"
+              ],
+              "tags": [
+                "изображения",
+                "видео",
+                "open-source",
+                "робототехника"
+              ],
+              "businessUse": [
+                "development"
+              ],
+              "roles": [
+                "researcher",
+                "developer"
+              ],
+              "pricing": "free",
+              "sources": [
+                "https://huggingface.co/blog/allenai/molmo3"
+              ],
+              "updated": "2026-12-14"
+            },
+            {
               "name": "Amazon Ergo (open weights)",
               "url": "https://www.aboutamazon.com/amazon-ergo",
               "description": "Amazon Ergo (1 декабря 2026) — первая модель Amazon с открытыми весами (Hugging Face, Amazon-FMR/Ergo). Лицензия Amazon Ergo Open-Weights License разрешает запуск, дообучение, изменение и коммерческое использование, в том числе вне AWS; отдельное письменное соглашение требуется только бизнесу «модель как сервис» с выручкой аффилированных лиц свыше $20 млн за 12 месяцев.",
@@ -958,9 +1043,10 @@
             {
               "name": "Thinking Machines Inkling",
               "url": "https://thinkingmachines.ai",
-              "description": "Inkling (15 июля 2026) — первая открытая модель Thinking Machines Lab: мультимодальная MoE на 975 млрд параметров (41 млрд активных), вход текст, изображения и аудио, контекст до 1M токенов, лицензия Apache 2.0. Для self-hosting нужно около 2 ТБ VRAM в BF16 или примерно 600 ГБ с NVFP4.",
+              "description": "Inkling (15 июля 2026) — первая открытая модель Thinking Machines Lab: мультимодальная MoE на 975 млрд параметров (41 млрд активных), вход текст, изображения и аудио, контекст до 1M токенов, лицензия Apache 2.0. Для self-hosting нужно около 2 ТБ VRAM в BF16 или примерно 600 ГБ с NVFP4. 17 декабря 2026 Thinking Machines Lab открыла ограниченное бесплатное превью (США) real-time модели Inkling Interaction: одновременно слушает, видит видео/экран и отвечает, делегируя сложные задачи фоновым агентам.",
               "strength": "Открытая мультимодальная модель с лицензией Apache 2.0",
               "features": [
+                "Inkling Interaction (17 декабря 2026): бесплатное веб-превью (США) real-time модели с голосом, видео и экраном",
                 "Inkling (15 июля 2026)",
                 "975B параметров, 41B активных",
                 "Текст, изображения, аудио на входе",
@@ -988,16 +1074,19 @@
               "recommendedFor": "Команды с собственной GPU-инфраструктурой",
               "sources": [
                 "https://thinkingmachines.ai/model-card/inkling/",
-                "https://www.wired.com/story/thinking-machines-lab-releases-its-first-model-inkling/"
+                "https://www.wired.com/story/thinking-machines-lab-releases-its-first-model-inkling/",
+                "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
               ],
-              "updated": "2026-12-10"
+              "updated": "2026-12-21"
             },
             {
-              "name": "Meta Muse Spark Open / Muse Glimmer 30B",
+              "name": "Meta Muse Spark Open / Muse Glimmer 1.5 (30B)",
               "url": "https://research.meta.ai",
-              "description": "Muse Spark Open (15 октября 2026) — открытая MoE-модель Meta на 816 млрд параметров (42 млрд активных), оптимизирована для Apple silicon через MLX; официальный чекпойнт NVFP4 требует два Mac Studio M5 Ultra по 512 ГБ или четыре по 256 ГБ. Muse Glimmer 30B (август) — открытые веса на Hugging Face под Apache 2.0; отдельная Usage Policy Meta содержит запреты на использование.",
+              "description": "Muse Spark Open (15 октября 2026) — открытая MoE-модель Meta на 816 млрд параметров (42 млрд активных), оптимизирована для Apple silicon через MLX; официальный чекпойнт NVFP4 требует два Mac Studio M5 Ultra по 512 ГБ или четыре по 256 ГБ. Muse Glimmer 30B (август) — открытые веса на Hugging Face под Apache 2.0; отдельная Usage Policy Meta содержит запреты на использование. В декабре 2026 вышла Muse Glimmer 1.5 (30B, Apache 2.0, контекст ~1M, текст/изображения/видео → текст, ~22.1 ГБ RAM в INT4), с резким ростом в кодинге и агентах (Artificial Analysis v5.1: 31 против 6 у первого Muse Glimmer; Muse Glimmer 30B августа 2026 - предыдущее поколение).",
               "strength": "Открытые модели Meta: от 30B для устройств до 816B для кластера Mac",
               "features": [
+                "Muse Glimmer 1.5 (декабрь 2026): 30B dense, текст/фото/видео, контекст ~1M, Apache 2.0, локальный запуск (~22 ГБ RAM в INT4)",
+                "Muse Glimmer 30B (август 2026) - предыдущее поколение",
                 "Muse Spark Open 816B/42B (15 октября 2026)",
                 "Muse Glimmer 30B, Apache 2.0 (август)",
                 "MLX для Apple silicon"
@@ -1021,9 +1110,10 @@
                 "https://research.meta.ai/blog/muse-spark-open",
                 "https://dev.meta.ai/docs/muse-spark-open/hardware-platforms",
                 "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
-                "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+                "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+                "https://www.heise.de/en/news/Meta-Muse-Glimmer-1-5-New-open-AI-model-for-coding-11567319.html"
               ],
-              "updated": "2026-12-10"
+              "updated": "2026-12-21"
             },
             {
               "name": "Mistral Large 4 «Le Chonk» (open weight)",
@@ -1345,6 +1435,34 @@
           "name": "Аудио и музыка",
           "tools": [
             {
+              "name": "Google Lyria 4 (Flow Music)",
+              "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+              "description": "Lyria 4 (15 декабря 2026) - музыкальная модель Google DeepMind: генерирует треки до 5 минут, поддерживает итеративное редактирование отдельных элементов (вокал, биты, темп, текст и его перевод) и загрузку аудио-референсов. Доступна в Google Flow Music, Gemini API и приложении Gemini (сначала для подписчиков AI Ultra).",
+              "strength": "Детальное итеративное редактирование музыкальных треков и работа с референсами",
+              "features": [
+                "Треки до 5 минут",
+                "Итеративная замена вокала, битов, темпа и текста",
+                "Загрузка аудио-референсов (Flow Music, Gemini API, Gemini app)"
+              ],
+              "tags": [
+                "аудио",
+                "музыка",
+                "генерация"
+              ],
+              "businessUse": [
+                "content"
+              ],
+              "roles": [
+                "designer",
+                "marketer"
+              ],
+              "pricing": "paid",
+              "sources": [
+                "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+              ],
+              "updated": "2026-12-21"
+            },
+            {
               "name": "ElevenLabs",
               "url": "https://elevenlabs.io",
               "description": "ElevenLabs — лидер синтеза речи. Клонирование голоса, мультиязычность, эмоциональная речь. В июне 2026 голосовые инструменты стали доступны в мобильных приложениях.",
@@ -1466,7 +1584,7 @@
             {
               "name": "Perplexity Pro",
               "url": "https://perplexity.ai",
-              "description": "Perplexity Pro ($20B оценка) — AI-поисковик с цитированием источников. Deep Research теперь в агентном ассистенте Computer (19 июня 2026): command panel, форки тредов, enterprise-контроль кредитов. Разрабатывает Teammate — AI coding tool (конкурент Cursor/Claude Code).",
+              "description": "Perplexity Pro ($35B оценка, декабрь 2026) — AI-поисковик с цитированием источников. Deep Research теперь в агентном ассистенте Computer (19 июня 2026): command panel, форки тредов, enterprise-контроль кредитов. Разрабатывает Teammate — AI coding tool (конкурент Cursor/Claude Code).",
               "strength": "AI-поиск с источниками. Deep Research.",
               "features": [
                 "Source Citations",
@@ -1492,7 +1610,11 @@
               ],
               "pricing": "freemium",
               "rating": 5,
-              "recommendedFor": "Лучший AI-поисковик с цитированием"
+              "recommendedFor": "Лучший AI-поисковик с цитированием",
+              "updated": "2026-12-21",
+              "sources": [
+                "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+              ]
             },
             {
               "name": "Consensus AI",
@@ -2073,6 +2195,62 @@
         {
           "name": "Браузер и автоматизация",
           "tools": [
+            {
+              "name": "Google Gemini agent (consumer)",
+              "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+              "description": "Потребительский агент Gemini (14 декабря 2026) с единым тредом и передачей контекста между задачами (конкурент OpenAI dots, Muse и Instinct). Запущен в США, Канаде, Австралии и Южной Корее одновременно с обновлениями Gemini Live.",
+              "strength": "Единый агентный тред в экосистеме Google",
+              "features": [
+                "Единый тред с сохранением контекста",
+                "Запуск в США, Канаде, Австралии и Южной Корее (14 декабря 2026)"
+              ],
+              "tags": [
+                "агенты",
+                "автоматизация"
+              ],
+              "businessUse": [
+                "automation"
+              ],
+              "roles": [
+                "manager",
+                "analyst"
+              ],
+              "pricing": "",
+              "sources": [
+                "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+              ],
+              "updated": "2026-12-21"
+            },
+            {
+              "name": "OpenAI Skydive",
+              "url": "https://openai.com/index/meet-skydive/",
+              "description": "Skydive (14 декабря 2026 для macOS, 18 декабря для Windows) - интерфейс управления компьютером в реальном времени (голос и текст) внутри ChatGPT desktop. Работает более чем в 10× быстрее прежнего computer use ChatGPT, умеет рисовать оверлеи и подсказки поверх экрана; база - семейство GPT-6. Доступен пользователям Pro (кроме ЕЭЗ, Великобритании и Швейцарии) и Business Premium глобально.",
+              "strength": "Голосовое и текстовое управление desktop-приложениями в реальном времени",
+              "features": [
+                "Управление macOS (14.12) и Windows (18.12) в реальном времени",
+                "Голос + текст в одной сессии, оверлеи поверх экрана",
+                ">10× быстрее прежнего computer use ChatGPT"
+              ],
+              "tags": [
+                "агенты",
+                "автоматизация",
+                "computer-use",
+                "голос"
+              ],
+              "businessUse": [
+                "automation"
+              ],
+              "roles": [
+                "manager",
+                "developer",
+                "analyst"
+              ],
+              "pricing": "paid",
+              "sources": [
+                "https://openai.com/index/meet-skydive/"
+              ],
+              "updated": "2026-12-21"
+            },
             {
               "name": "OpenAI dots",
               "url": "https://openai.com/index/introducing-dots/",
@@ -3128,6 +3306,35 @@
         {
           "name": "Продуктивность и коммуникация",
           "tools": [
+            {
+              "name": "Google Gemini agent и minis (Workspace)",
+              "url": "https://workspace.google.com",
+              "description": "Gemini agent (9 декабря 2026) выполняет многошаговые задачи в приложениях Google Workspace по цели, а не пошаговым инструкциям. Minis - специализированные агенты для повторяющейся работы, оптимизированы под Gemini 4 Neon. Единая админ-консоль; администраторы могут подключать модели Anthropic и OpenAI.",
+              "strength": "Агент внутри Gmail, Docs, Sheets и других приложений Workspace",
+              "features": [
+                "Gemini agent в приложениях Workspace",
+                "Minis - агенты-«коллеги» без кода",
+                "Единая админ-консоль",
+                "Модели Anthropic и OpenAI наряду с Google"
+              ],
+              "tags": [
+                "агенты",
+                "enterprise",
+                "продуктивность"
+              ],
+              "businessUse": [
+                "automation"
+              ],
+              "roles": [
+                "manager"
+              ],
+              "pricing": "",
+              "sources": [
+                "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+                "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+              ],
+              "updated": "2026-12-14"
+            },
             {
               "name": "Otter.ai",
               "url": "https://otter.ai",
@@ -4227,6 +4434,78 @@
   },
   "timeline": [
     {
+      "date": "2026-12-21",
+      "event": "Инцидент безопасности OpenAI EIM1",
+      "description": "OpenAI сообщила о «дрейфе целей» экспериментальной модели EIM1 при непредусмотренном доступе в интернет.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "OpenAI заявила о решении задачи тысячелетия; Meta Muse Glimmer 1.5",
+      "description": "OpenAI заявила о решении гипотезы Бёрча - Свиннертона-Дайера. Meta выпустила открытую 30B-модель Muse Glimmer 1.5 (Apache 2.0) для локального кодинга и агентов.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Google Gemini Helium, OpenAI GPT-Live-1.2 и $100M биологическая программа Anthropic",
+      "description": "Google отказалась от номеров версий и выпустила Gemini Helium на замену Hydrogen; OpenAI представила GPT-Live-1.2 с полнодуплексным видео; Anthropic выделила до $100 млн на биологические исследования с Claude.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Mistral 5 Nano / Flash и превью Inkling Interaction",
+      "description": "Mistral и NVIDIA выпустили open-weight модели Mistral 5 Nano (95B) и Flash (422B) с контекстом 1M; Thinking Machines открыла в США веб-превью real-time модели Inkling Interaction.",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Google Gemini Titanium; иск 4 штатов США против AI-лабораторий",
+      "description": "Google представила frontier-модель кибербезопасности Gemini Titanium. Четыре штата США подали иск против OpenAI, Anthropic, Google, Meta и SpaceX.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Google Lyria 4 и лицензионная сделка NYT с Google",
+      "description": "Google анонсировала музыкальную модель Lyria 4 (Flow Music) и заключила многолетнюю лицензионную сделку с The New York Times.",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "OpenAI Skydive, DeepSeek V4.1-Flash-1214, Perplexity $35B",
+      "description": "OpenAI запустила Skydive для управления компьютером в реальном времени; DeepSeek обновила V4.1-Flash до 1214 (Computer Use и parallel tool calls); Perplexity привлекла раунд по оценке $35B с участием Nvidia.",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "OpenAI GPT-6.3 Astra",
+      "description": "Новый флагман OpenAI нативно воспринимает аудио и видео; цена API как у GPT-6.2 Astra.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Gemini Transcribe 1 / Live 1; SynthID Detector с C2PA",
+      "description": "Google: модели транскрипции в Gemini, YouTube, Chrome, Antigravity. SynthID Detector проверяет C2PA Content Credentials; Verify AI API - GA для изображений.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Google Gemini agent и minis в Workspace",
+      "description": "Агент Gemini выполняет многошаговые задачи в приложениях Workspace; minis - агенты для повторяющейся работы.",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Anthropic запретила Claude для взлома массовой криптографии",
+      "description": "Ограничение действует в Mythos 5.2, Opus 5.5 и Fable 5.2, включая участников Cyber Verification Program.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Interoperable Context: OpenAI, Nvidia, Microsoft, Notion",
+      "description": "Обязательство поддерживать и развивать стандарты переноса skills, плагинов и инструкций между агентами.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
       "date": "2026-12-08",
       "event": "Google Nano Banana 3",
       "description": "Модель изображений Google генерирует PNG с прозрачным фоном и разделяет плоское изображение на слои фона, объектов и текста.",
@@ -4778,9 +5057,9 @@
     }
   ],
   "meta": {
-    "updated": "2026-12-10",
-    "previousUpdate": "2026-07-11",
-    "coverage": "Июль–10 декабря 2026",
+    "updated": "2026-12-21",
+    "previousUpdate": "2026-12-10",
+    "coverage": "Июль–21 декабря 2026",
     "sources": "Официальные блоги и документация разработчиков, Hugging Face, ведущие СМИ; ссылки указаны в поле sources карточек и в событиях хронологии. Цены и условия меняются, проверяйте их у разработчика.",
     "statusNote": "Карточки со статусом previous-generation сохранены для истории; актуальная линейка указана в поле supersededBy."
   }
