@@ -10802,22 +10802,24 @@
   },
   {
     "date": "2026-12-30",
-    "generated_at": "2026-12-30T05:03:47.461Z",
+    "generated_at": "2026-12-30T17:03:20.919Z",
     "trends": [
       {
         "id": "agent-security",
         "name": "Безопасность AI-агентов",
-        "momentum": 63,
+        "momentum": 65,
         "category": "accelerating",
-        "rationale": "Вчера тренд уже был сильным; сегодня его усилили расследование FBI по коду Gemini, кибератаки в Сингапуре и предупреждение о мошенничестве с AI-имитацией.",
+        "rationale": "Вчера тренд уже был сильным; сегодня он подкреплён государственными сообщениями Франции об AI-усиленной волне кибератак, предупреждением Италии и работой Aevum о проверке облачного LLM-инференса.",
         "levels": [
           6,
-          8,
-          9
+          8
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 4,
         "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country",
+          "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
+          "https://arxiv.org/abs/2612.45611",
           "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
           "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
           "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOam9ON2tzZFpNd1VNeDd3SmtLTmJGUjB5LUhGd1FaNjkxTlBMckxkT2Q5TGt6TVJLOGNvNW1PMjdmQWtHN0kxS3h2MXFQXzFyMWJ4WEJHNFE3NmFwQXRQb0VabkhIZnV1ZjBTRVk4NjNBd0NPRFdNaXctLU1NUlpUMWRxel9tYmhadlFHcm5td2hjTTlKS21obF8weUE3SHd4azdESURiUS1nZw?oc=5"
@@ -10847,17 +10849,20 @@
       {
         "id": "ai-audit-trust",
         "name": "Доверие и аудит AI-результатов",
-        "momentum": 42,
+        "momentum": 46,
         "category": "accelerating",
-        "rationale": "Вчера доверие и аудит были emerging; сегодня появились сигналы по сертификации Южной Кореи, аудитам Illinois, карте оценочной экосистемы и метрикам объяснений.",
+        "rationale": "Вчера тренд ускорялся; сегодня его усилили LLM-судьи для корпоративных агентов, Aevum для проверки инференса и ORPilot 0.2 с исполняемой проверкой решений.",
         "levels": [
           6,
-          7,
-          8
+          8,
+          5
         ],
         "is_new": false,
         "signal_count": 3,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.45506",
+          "https://arxiv.org/abs/2612.45611",
+          "https://arxiv.org/abs/2612.45556",
           "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVFYtRFVIcE43d1Q1bDBudzFOQk9vVmx3TjRfdDJpcDR6cDQ2NjFCZllsWGFrdk5SNWllMDlKSVZETnlCQ2pmdmlYQ2dUTkZnT3hsVTBZOXpoV2hidXAwUHdWNUM4MHhaRG80THk4QnJXbnlkc3ZpU2hHdEg2eDJHQXg2TGVPb0tQbnVjNC0yZmRreXhwTXVNN3NINHA3d0xiUV81YXl0RlZub0tsUE1RN2lmNlhjbnA1Z3hXXzhBbzlybVNfRGxzZlNwZzFUVEU3RUlLdENXdGhOblXSAVpBVV95cUxQZTh5SmpzaWV6V1Q4WF9uWTRmR0RYdHU5c3I0R3p2bERsdEx3dTUyYWg5d19qTE1ISk1xQVVDOG9TNzBLRXhzeXluSnlOZFlCTHVFamstMUtVRGc?oc=5",
           "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEdwdmVKSWJQVGdUSEhnTFJnbEhLN2FtZ1VnV19fRkZNZ01xb2pyMDQ4d0l6dTMwY3htcGZzRlF6SHYtdjVXa2g2VkNNSjZaclhMandkNEN4ZW1EZmFHYVlKYlVXdnY2dXVlUkF2SFJkM1FBc2l4VWN2aGgzMi13WWRYaTA4WXBaZWZDS1hCRzJuM2tCaE5DTA?oc=5",
           "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -10868,20 +10873,46 @@
       {
         "id": "agentic-platforms",
         "name": "Агентные AI-платформы",
-        "momentum": 41,
+        "momentum": 44,
         "category": "accelerating",
-        "rationale": "Вчера агентные платформы ускорялись; сегодня SPOF-Bench, правила Южной Кореи для звонков AI-агентов и SmolSwarm дали новые сигналы по агентному взаимодействию.",
+        "rationale": "Вчера тренд ускорялся; сегодня его усилили препринты о маршрутизации множества агентов, ORPilot 0.2 и многоагентной системе причинного анализа с фильтром доверия.",
         "levels": [
           6,
-          5,
-          8
+          5
         ],
         "is_new": false,
         "signal_count": 3,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.45484",
+          "https://arxiv.org/abs/2612.45556",
+          "https://arxiv.org/abs/2612.45560",
           "https://arxiv.org/abs/2612.46406v1",
           "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNE1UeldQc2FyY2FycWc1SnFXNzlhaUlGT18xcmo4ZVJiaUZfT2lMX3dtdXBod0h4TC1yc3ZTa0I2NmFPbWZsS0lZaUlYb1I0UkRKWFE0aklRUGRfMDlvZkFQdUJ0U0ZfMU9xaGtWR3FaaWRjbmRLU0V3ZkEwNjkzTF9HQUdvZDBKUVhlR2kzdU9VWjVLSE1mRFpMUXU2TWc0ZVA5eG4zNG8zREZfa3FwMmYxa19zN2Zkd3hCRkpicG50bnNsWllmaW5SRG5laUwwS0dRT3lEYWzSAVpBVV95cUxOUGF1d1NJTXB3NGlUZVExMC10c1FOdm5OdlIySDlSaDdkelRJUmd2emZYN1c3MEduekd1Y0hvSVhtSlVOVnhFVklNOHcyMVdFNjEwRG9TM2pDdWc?oc=5",
           "https://huggingface.co/blog/smolswarm"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 42,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был на границе ускорения; сегодня FT дала цифру $1,2 трлн CapEx пяти гигантов, CoreWeave готовится к новому спросу, а акции Samsung и SK Hynix реагируют на ожидания замедления.",
+        "levels": [
+          9,
+          2,
+          4
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+          "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
+          "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV2xsXzVOWWtObXhLR1FhbTV1WjRyRzhTb0hJQmxTMXR5QnN6Q3pGZ3pMemstZm9OdnZxeV9mYUlySEpMSGROQzRQWTdLdGNoeVd4azd4MjVENTRrZmFQbFJIbjRRNE9RV092RzV2Y3paeFFXX0hsWFkyUHZabFNqM3Y5MXJzVm11c28wSnZ6c3p5VEw2SHI0SzFHTEg3TDhNMWpLQzF1dENIaldRTnNDbFVfYnZPWlRMZHQ3OE40Y3A0bXF2Y3gzR3Z3R2ljUQ?oc=5",
+          "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+          "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026"
         ],
         "quiet_days": 0
       },
@@ -10890,45 +10921,62 @@
         "name": "Регулирование AI",
         "momentum": 39,
         "category": "emerging",
-        "rationale": "Вчера регулирование ускорялось; сегодня появились конкретные руководства Южной Кореи, сигнал California и обсуждение аудитов по закону Illinois. (Оценка модели 53: независимых источников 1, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера тренд был почти на уровне ускорения; сегодня он получил новые институциональные сигналы через Snap-сделку, китайский ответ на чиповые ограничения и французские заявления об AI-кибератаках. (Оценка модели 41: независимых источников 2, для «ускоряется» нужно от 3.)",
         "levels": [
           8,
-          6,
-          3
+          5
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 2,
         "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
+          "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
+          "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country",
           "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVFYtRFVIcE43d1Q1bDBudzFOQk9vVmx3TjRfdDJpcDR6cDQ2NjFCZllsWGFrdk5SNWllMDlKSVZETnlCQ2pmdmlYQ2dUTkZnT3hsVTBZOXpoV2hidXAwUHdWNUM4MHhaRG80THk4QnJXbnlkc3ZpU2hHdEg2eDJHQXg2TGVPb0tQbnVjNC0yZmRreXhwTXVNN3NINHA3d0xiUV81YXl0RlZub0tsUE1RN2lmNlhjbnA1Z3hXXzhBbzlybVNfRGxzZlNwZzFUVEU3RUlLdENXdGhOblXSAVpBVV95cUxQZTh5SmpzaWV6V1Q4WF9uWTRmR0RYdHU5c3I0R3p2bERsdEx3dTUyYWg5d19qTE1ISk1xQVVDOG9TNzBLRXhzeXluSnlOZFlCTHVFamstMUtVRGc?oc=5",
           "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNE1UeldQc2FyY2FycWc1SnFXNzlhaUlGT18xcmo4ZVJiaUZfT2lMX3dtdXBod0h4TC1yc3ZTa0I2NmFPbWZsS0lZaUlYb1I0UkRKWFE0aklRUGRfMDlvZkFQdUJ0U0ZfMU9xaGtWR3FaaWRjbmRLU0V3ZkEwNjkzTF9HQUdvZDBKUVhlR2kzdU9VWjVLSE1mRFpMUXU2TWc0ZVA5eG4zNG8zREZfa3FwMmYxa19zN2Zkd3hCRkpicG50bnNsWllmaW5SRG5laUwwS0dRT3lEYWzSAVpBVV95cUxOUGF1d1NJTXB3NGlUZVExMC10c1FOdm5OdlIySDlSaDdkelRJUmd2emZYN1c3MEduekd1Y0hvSVhtSlVOVnhFVklNOHcyMVdFNjEwRG9TM2pDdWc?oc=5",
           "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEdwdmVKSWJQVGdUSEhnTFJnbEhLN2FtZ1VnV19fRkZNZ01xb2pyMDQ4d0l6dTMwY3htcGZzRlF6SHYtdjVXa2g2VkNNSjZaclhMandkNEN4ZW1EZmFHYVlKYlVXdnY2dXVlUkF2SFJkM1FBc2l4VWN2aGgzMi13WWRYaTA4WXBaZWZDS1hCRzJuM2tCaE5DTA?oc=5",
           "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HRERHNDFENVhDY1hvZ2l0ZkFTaF9vU1N0NXNya1Y2WWpCQWN4LWlUMVVVdWJSSGRiV1FTSmlQbks4UFMtemF0MWpEOEZpZ3dZM1VJZUFDNGtfd0Q3UF83M1dmRDE0NEFxd2hF?oc=5"
         ],
         "quiet_days": 0,
-        "raw_momentum": 53
+        "raw_momentum": 41
       },
       {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
+        "id": "chip-export-control",
+        "name": "Экспортный контроль чипов",
         "momentum": 39,
         "category": "emerging",
-        "rationale": "Вчера инфраструктурный тренд был сильным; сегодня его поддержали Huawei, гибкое подключение дата-центров, дефицит PJM и азиатские IPO AI-цепочки. (Оценка модели 48: независимых источников 2, для «ускоряется» нужно от 3.)",
+        "rationale": "Вчера тренд был умеренно сильным; сегодня FT описала связь нелегальной торговли Nvidia-чипами с китайским AI-бизнесом, а Bloomberg сообщил о вероятном умеренном ответе Китая на ограничения США.",
         "levels": [
-          2,
-          4,
+          8,
           5,
-          9
+          4
         ],
         "is_new": false,
         "signal_count": 2,
         "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
-          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
-          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
-          "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026"
+          "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
+          "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
         ],
-        "quiet_days": 0,
-        "raw_momentum": 48
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-talent-market",
+        "name": "Рынок AI-талантов",
+        "momentum": 39,
+        "category": "emerging",
+        "rationale": "Вчера тренд уже был на верхней границе зарождения; сегодня Nikkei Asia добавил новый сигнал о подделке профилей и кода северокорейскими IT-работниками с помощью AI.",
+        "levels": [
+          3,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcU1QYWkxaV9ubDJTcWNRUmN0ZVBLV2RUZDc4TzcyZjJiN2Q5cVJhODVuNmxkQktzMFdGRWhwSkZ3cXQwekZHVWFNcEhsdjc4VDc5MWNvblhhWkJnc2JTZFAteUFJSXJSalJoS19iNURXVmpIU1I2X25QeW11cEZKaDNsMGE0b2h3alhxNTBBZkpIbDJkQjBPM3h2TDhidmg2blcxQmJ4ckFOVUhyanlGbTVXX09RY0l5YW50WFpuX1ZTYzFnZ2pER2dHU0JST1hUTVE?oc=5",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
+          "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "ai-energy",
@@ -10953,25 +11001,6 @@
         "raw_momentum": 43
       },
       {
-        "id": "ai-talent-market",
-        "name": "Рынок AI-талантов",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчера тренд был emerging; сегодня его поддержали заявление главы Reed о рабочих местах в Британии и скандал вокруг слов руководителя Meta AI об обществе без работы.",
-        "levels": [
-          3,
-          6,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
-          "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
-        ],
-        "quiet_days": 0
-      },
-      {
         "id": "local-edge-ai",
         "name": "Локальный и периферийный AI",
         "momentum": 39,
@@ -10993,19 +11022,57 @@
         "raw_momentum": 43
       },
       {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -34,
-        "category": "decelerating",
-        "rationale": "Вчера тренд был отрицательным; сегодня распродажа с «death cross» и ослабление импульса азиатских IPO усилили сигнал переоценки AI-активов.",
+        "id": "consumer-ai-backlash",
+        "name": "Потребительское сопротивление AI",
+        "momentum": 32,
+        "category": "emerging",
+        "rationale": "Вчера тренд был заметным; сегодня Google удаляет Camera Coach из Pixel, TechCrunch объясняет отключение AI-всплывающих окон в Google Docs, а Wired фиксирует тревогу вокруг приватности AI-агентов.",
         "levels": [
-          9,
-          8,
-          5
+          4,
+          6,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "closed-api-models",
+        "name": "Закрытые API-модели",
+        "momentum": 30,
+        "category": "emerging",
+        "rationale": "Вчера тренд был умеренным; сегодня отключение SpaceX и Tesla от Anthropic показало, что доступ к закрытой модели становится предметом контроля использования.",
+        "levels": [
+          5,
+          7
         ],
         "is_new": false,
         "signal_count": 1,
         "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -30,
+        "category": "decelerating",
+        "rationale": "Вчера тренд был отрицательным; сегодня снижение Samsung и SK Hynix на ожиданиях замедления AI-стройки показывает, что переоценка сохраняется, но FT-сигнал о $1,2 трлн CapEx ограничивает падение.",
+        "levels": [
+          9,
+          4
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV2xsXzVOWWtObXhLR1FhbTV1WjRyRzhTb0hJQmxTMXR5QnN6Q3pGZ3pMemstZm9OdnZxeV9mYUlySEpMSGROQzRQWTdLdGNoeVd4azd4MjVENTRrZmFQbFJIbjRRNE9RV092RzV2Y3paeFFXX0hsWFkyUHZabFNqM3Y5MXJzVm11c28wSnZ6c3p5VEw2SHI0SzFHTEg3TDhNMWpLQzF1dENIaldRTnNDbFVfYnZPWlRMZHQ3OE40Y3A0bXF2Y3gzR3Z3R2ljUQ?oc=5",
+          "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
           "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video",
           "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
           "https://www.bloomberg.com/news/videos/2026-12-29/cyber-risks-weigh-on-bank-stocks-for-2027-video"
@@ -11013,38 +11080,40 @@
         "quiet_days": 0
       },
       {
-        "id": "chip-export-control",
-        "name": "Экспортный контроль чипов",
-        "momentum": 34,
+        "id": "post-quantum-security",
+        "name": "Постквантовая безопасность инфраструктуры",
+        "momentum": 24,
         "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 42.",
-        "levels": [
-          8,
-          4,
-          1
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "consumer-ai-backlash",
-        "name": "Потребительское сопротивление AI",
-        "momentum": 27,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 34.",
+        "rationale": "Новый тренд поддержан двумя сигналами: Bloomberg описал ускорение замены мировой криптографии из-за предупреждений об угрозах, а MIT Technology Review связал AI-эпоху с требованиями постквантовой криптографии.",
         "levels": [
           8,
           6,
-          7
+          5
+        ],
+        "is_new": true,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography",
+          "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "classic-saas",
+        "name": "Классический SaaS под давлением AI",
+        "momentum": 23,
+        "category": "emerging",
+        "rationale": "Вчера тренд был умеренным; сегодня FT прямо описала, как поставщики программного обеспечения готовятся к AI-эре после опасений «SaaSpocalypse».",
+        "levels": [
+          5,
+          9
         ],
         "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
+        "signal_count": 1,
+        "signal_urls": [
+          "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1"
+        ],
+        "quiet_days": 0
       },
       {
         "id": "open-weight-models",
@@ -11064,23 +11133,6 @@
         "carried": true
       },
       {
-        "id": "closed-api-models",
-        "name": "Закрытые API-модели",
-        "momentum": 25,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 31.",
-        "levels": [
-          7,
-          6,
-          5
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
         "id": "sovereign-ai",
         "name": "Суверенный AI (национальные модели)",
         "momentum": 24,
@@ -11090,23 +11142,6 @@
           8,
           4,
           2
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "classic-saas",
-        "name": "Классический SaaS под давлением AI",
-        "momentum": 16,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 20.",
-        "levels": [
-          5,
-          6,
-          9
         ],
         "is_new": false,
         "signal_count": 0,
