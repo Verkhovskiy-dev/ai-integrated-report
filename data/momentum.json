@@ -10849,22 +10849,23 @@
   },
   {
     "date": "2026-12-31",
-    "generated_at": "2026-12-31T05:03:45.729Z",
+    "generated_at": "2026-12-31T17:03:42.254Z",
     "trends": [
       {
         "id": "physical-ai",
         "name": "Физический AI и робототехника",
-        "momentum": 57,
+        "momentum": 54,
         "category": "accelerating",
-        "rationale": "Вчера тренд был ускоряющимся; сегодня его подтвердили робот для установки 600 солнечных панелей в день, Microduck на Jetson, роботическая рука Ash и анализ MIT Technology Review о движении роботов.",
+        "rationale": "Вчера тренд был 57; после утренних робототехнических сигналов вечером добавились XPeng и прогноз FT по AI-устройствам, но интенсивность новых фактов ниже.",
         "levels": [
           4,
-          6,
-          1
+          5
         ],
         "is_new": false,
-        "signal_count": 3,
+        "signal_count": 5,
         "signal_urls": [
+          "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1",
           "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
           "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
           "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -10877,15 +10878,16 @@
         "name": "Безопасность AI-агентов",
         "momentum": 50,
         "category": "accelerating",
-        "rationale": "Вчера тренд уже был сильным; сегодня он усилился за счёт RelShield, MASRange, тестов устаревшего состояния, скрытых правил среды и сообщения The Hacker News об AI-помощи хакерам в атаке на HaloPSA. (Оценка модели 75: независимых источников 2, для «ускоряется» нужно от 3; снижение за день ограничено −15.)",
+        "rationale": "Вчера тренд был 50; новых сигналов меньше, но Unveil по скрытому удалению отказов и заявление Сингапура об AI-кибератаках сохраняют высокую значимость темы. (Оценка модели 48: снижение за день ограничено −15.)",
         "levels": [
           6,
-          5,
           8
         ],
         "is_new": false,
-        "signal_count": 2,
+        "signal_count": 3,
         "signal_urls": [
+          "https://arxiv.org/abs/2612.47488",
+          "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
           "https://arxiv.org/abs/2612.45692",
           "https://arxiv.org/abs/2612.45723",
           "https://arxiv.org/abs/2612.45789",
@@ -10893,7 +10895,7 @@
           "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wUjQ5VVRVc2ZVZGlOWEIxNTh6SkhxVUpBT25jYUl1bXZTQ3dNX2I4ZUpEbzRtNlE3S0VRRWNFdDJxUV9KSHVKQ0k0QVNBOEZKemUxVXc3NGRNYnQ4bzhqNWpUeEZrWVk0Ulg1Z2lCVnc3dlZkYVo2T1kwR3lqQQ?oc=5"
         ],
         "quiet_days": 0,
-        "raw_momentum": 75
+        "raw_momentum": 48
       },
       {
         "id": "chip-export-control",
@@ -10917,6 +10919,107 @@
         "quiet_days": 0
       },
       {
+        "id": "ai-energy",
+        "name": "Энергетика для AI",
+        "momentum": 45,
+        "category": "accelerating",
+        "rationale": "Вчера было 39; новый 20-летний контракт Xcel и материалы о сетевых расходах и энергетическом конфликте вокруг ЦОД усилили связь AI-нагрузок с энергоресурсами.",
+        "levels": [
+          1,
+          2,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+          "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+          "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+          "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-capex",
+        "name": "AI-CapEx и инфраструктура",
+        "momentum": 44,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был на уровне 39; вечером появились новые сигналы: контракт Xcel на питание ЦОД, выплаты местным жителям и рост сетевых расходов. Это усиливает инфраструктурную сторону AI-CapEx без резкого скачка.",
+        "levels": [
+          1,
+          2,
+          8,
+          9
+        ],
+        "is_new": false,
+        "signal_count": 4,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+          "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+          "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+          "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "agentic-platforms",
+        "name": "Агентные AI-платформы",
+        "momentum": 43,
+        "category": "accelerating",
+        "rationale": "Вчера было 39; Meta продвигает Muse, а новые препринты по материалам, онтологиям и машинному изучению показывают расширение агентных платформ в предметные задачи.",
+        "levels": [
+          5,
+          6,
+          7
+        ],
+        "is_new": false,
+        "signal_count": 3,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+          "https://arxiv.org/abs/2612.47202",
+          "https://arxiv.org/abs/2612.47254",
+          "https://arxiv.org/abs/2612.47277",
+          "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "https://arxiv.org/abs/2612.45872",
+          "https://arxiv.org/abs/2612.45895",
+          "https://arxiv.org/abs/2612.45905",
+          "https://arxiv.org/abs/2612.45869"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-regulation",
+        "name": "Регулирование AI",
+        "momentum": 42,
+        "category": "accelerating",
+        "rationale": "Вчера тренд был 39; сегодня добавились сигналы по Конгрессу США, судебному использованию AI-текстов, правилам DOE и медицинской кибербезопасности Сингапура.",
+        "levels": [
+          8,
+          2,
+          3
+        ],
+        "is_new": false,
+        "signal_count": 5,
+        "signal_urls": [
+          "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+          "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+          "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUDJGOXpoRkZNYWdiWnppdFlPWG04NmI5MTYzWU9FZERPcmpHd1ZrV0YxNm1xa0g4OHRHUTg3bzZwTkdadWhEcHZ4STdjY2RxandLNDhpT2FYR2I3eWtXb3BWNmtJV1NoN3ViZEtuNEx6WUxRcEhwWndZLXFrenhsbVE3N08ydjVHcU1rVEppOGk5SWlJNkNhTTJfTF9DMHM3NjNlZVdfdGpGRjFoYjhGU3dPSmtKUS1OUW96a09TUTdvRk9nRkZMUkZR?oc=5",
+          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVB0MEI2Y2c5ZzRHWjJQMWN2SlJXdFdBT3ZJcy1pSzFKVGQ3dkxqZTd5R0JueHcza2FKOTA3S3N4NmV5WWRTTU8tcl9iUmJ5c0ZKbVN1dHl2TzUwcjhUUm5veUNpdWMyalgyWXVTV0d1NkQ0OGxnTjdhYlUyLVRYRVZ3WVFNRHpEYWZwcWEwM2JXSG13MTN1WE01eHhfMnRNSTd3Y3VSMF9kbmpRa21oR0p4eEVGMUtLWUtZVlB6Y0pKTGNOV1pILWdlNWtENXd6TS1KRzkwVQ?oc=5",
+          "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTGZfWXkteUptSEpWSmUxWTJ3SkFQcFJ1LUxzZWxPOEo0WEZBTlg4bUpJNEl6bzdaSFRiNDltSGxQVnJLVV9Va2pqN3Z4SldlU01RYkZVMW1tSVVfVnB1Ny1HTUVmbnlGSjNfSWc3Tml2ZXhXVWRqOUtYMjQ5V0Z1U0JwVHE2LWhTczFhb3RsRDFhdDNucFR1TWg0UkJ5T1JkeFJCaTZ6eFZ4Y09BNjBHMUVFbHZ4NHl1Tlc0NU0tZHlIX1NIRnRPVU9JejNGcEY3ZlBVbXdTUXRzejNTck4wbEpITThaRE1GcWdjSGtSMk1VN2F4SmM4M253?oc=5",
+          "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+        ],
+        "quiet_days": 0
+      },
+      {
         "id": "consumer-ai-backlash",
         "name": "Потребительское сопротивление AI",
         "momentum": 40,
@@ -10933,114 +11036,6 @@
           "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
           "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
           "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5"
-        ],
-        "quiet_days": 0
-      },
-      {
-        "id": "agentic-platforms",
-        "name": "Агентные AI-платформы",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "После вчерашнего ускорения появились новые прикладные контуры: Claude-документы, CoEMA для адаптации моделей, ClaimPilot для расследований и CreaThink для научной идеации. (Оценка модели 54: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          5,
-          6,
-          7
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-          "https://arxiv.org/abs/2612.45872",
-          "https://arxiv.org/abs/2612.45895",
-          "https://arxiv.org/abs/2612.45905",
-          "https://arxiv.org/abs/2612.45869"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 54
-      },
-      {
-        "id": "ai-capex",
-        "name": "AI-CapEx и инфраструктура",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Вчерашний инфраструктурный тренд получил новые сигналы: Domyn подала заявку на AI-дата-центр ЕС, PPL и Camus работают над подключением, Amazon и Vistra связали проекты с атомной генерацией. (Оценка модели 52: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          2,
-          5,
-          9
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
-          "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
-          "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
-          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 52
-      },
-      {
-        "id": "ai-energy",
-        "name": "Энергетика для AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "По сравнению со вчерашним уровнем сигнал стал более конкретным: условия ERCOT, проект 960 МВт малых реакторов, дефицит PJM и нехватка сетевого оборудования описывают реальные ограничения энергии для AI. (Оценка модели 54: независимых источников 1, для «ускоряется» нужно от 3.)",
-        "levels": [
-          1,
-          2,
-          9
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
-          "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
-          "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
-          "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 54
-      },
-      {
-        "id": "ai-regulation",
-        "name": "Регулирование AI",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Сигналы усилились относительно вчера: ожидаются слушания глав Big Tech в Палате представителей, Калифорния обновляет правила по AI и наблюдению, а польско-европейский контур обсуждает облачно-независимый автомобильный AI. (Оценка модели 50: независимых источников 2, для «ускоряется» нужно от 3.)",
-        "levels": [
-          8,
-          5,
-          3
-        ],
-        "is_new": false,
-        "signal_count": 2,
-        "signal_urls": [
-          "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUDJGOXpoRkZNYWdiWnppdFlPWG04NmI5MTYzWU9FZERPcmpHd1ZrV0YxNm1xa0g4OHRHUTg3bzZwTkdadWhEcHZ4STdjY2RxandLNDhpT2FYR2I3eWtXb3BWNmtJV1NoN3ViZEtuNEx6WUxRcEhwWndZLXFrenhsbVE3N08ydjVHcU1rVEppOGk5SWlJNkNhTTJfTF9DMHM3NjNlZVdfdGpGRjFoYjhGU3dPSmtKUS1OUW96a09TUTdvRk9nRkZMUkZR?oc=5",
-          "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVB0MEI2Y2c5ZzRHWjJQMWN2SlJXdFdBT3ZJcy1pSzFKVGQ3dkxqZTd5R0JueHcza2FKOTA3S3N4NmV5WWRTTU8tcl9iUmJ5c0ZKbVN1dHl2TzUwcjhUUm5veUNpdWMyalgyWXVTV0d1NkQ0OGxnTjdhYlUyLVRYRVZ3WVFNRHpEYWZwcWEwM2JXSG13MTN1WE01eHhfMnRNSTd3Y3VSMF9kbmpRa21oR0p4eEVGMUtLWUtZVlB6Y0pKTGNOV1pILWdlNWtENXd6TS1KRzkwVQ?oc=5",
-          "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTGZfWXkteUptSEpWSmUxWTJ3SkFQcFJ1LUxzZWxPOEo0WEZBTlg4bUpJNEl6bzdaSFRiNDltSGxQVnJLVV9Va2pqN3Z4SldlU01RYkZVMW1tSVVfVnB1Ny1HTUVmbnlGSjNfSWc3Tml2ZXhXVWRqOUtYMjQ5V0Z1U0JwVHE2LWhTczFhb3RsRDFhdDNucFR1TWg0UkJ5T1JkeFJCaTZ6eFZ4Y09BNjBHMUVFbHZ4NHl1Tlc0NU0tZHlIX1NIRnRPVU9JejNGcEY3ZlBVbXdTUXRzejNTck4wbEpITThaRE1GcWdjSGtSMk1VN2F4SmM4M253?oc=5",
-          "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
-        ],
-        "quiet_days": 0,
-        "raw_momentum": 50
-      },
-      {
-        "id": "ai-talent-market",
-        "name": "Рынок AI-талантов",
-        "momentum": 39,
-        "category": "emerging",
-        "rationale": "Сегодня сигнал не усилился выше вчерашнего: есть инициатива Белого дома с SHRM, LinkedIn и Indeed, а также заметка HR Dive о лидерстве AI-компаний в найме HR-руководителей.",
-        "levels": [
-          3,
-          5,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 1,
-        "signal_urls": [
-          "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
-          "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/"
         ],
         "quiet_days": 0
       },
@@ -11066,21 +11061,43 @@
         "raw_momentum": 48
       },
       {
-        "id": "open-weight-models",
-        "name": "Open-weight модели",
-        "momentum": 34,
+        "id": "ai-talent-market",
+        "name": "Рынок AI-талантов",
+        "momentum": 36,
         "category": "emerging",
-        "rationale": "Сегодня сигнал умеренный: публикации Hugging Face по LFM3, Qwen4, vLLM для Molmo 3 и tokenizers показывают развитие открытой инструментальной базы, но источники в основном из одной экосистемы.",
+        "rationale": "Вчера было 39; вечерние сигналы касаются не массового найма, а уязвимости HR-платформ, сохранения роли кредитных аналитиков и роста спроса на киберзащиту.",
         "levels": [
-          6,
-          7,
-          4
+          3,
+          5,
+          8
         ],
         "is_new": false,
-        "signal_count": 1,
+        "signal_count": 3,
         "signal_urls": [
-          "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/",
+          "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
+          "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+          "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "open-weight-models",
+        "name": "Open-weight модели",
+        "momentum": 33,
+        "category": "emerging",
+        "rationale": "Вчера было 34; сигнал Unveil показывает риск производных open-weight моделей, а Qwen4-адаптер указывает на продолжающийся оборот открытых донастроек.",
+        "levels": [
+          6,
+          7
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.47488",
           "https://huggingface.co/blog/qwen4-harness-adapters",
+          "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
           "https://huggingface.co/blog/allenai/molmo3-vllm",
           "https://huggingface.co/blog/tokenizers-v1-release"
         ],
@@ -11106,6 +11123,24 @@
         "quiet_days": 0
       },
       {
+        "id": "ai-market-repricing",
+        "name": "Переоценка AI-активов",
+        "momentum": -31,
+        "category": "decelerating",
+        "rationale": "Вчера тренд был -24; новые сигналы усилили отрицательное движение: Tesla снижается на охлаждении AI-интереса, Micron падает, а хедж-фонды страдают от AI-распродажи.",
+        "levels": [
+          9,
+          5
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://www.bloomberg.com/news/videos/2026-12-31/tesla-heads-for-yearly-decline-micron-falls-again-video",
+          "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1"
+        ],
+        "quiet_days": 0
+      },
+      {
         "id": "closed-api-models",
         "name": "Закрытые API-модели",
         "momentum": 25,
@@ -11125,6 +11160,43 @@
         "quiet_days": 0
       },
       {
+        "id": "classic-saas",
+        "name": "Классический SaaS под давлением AI",
+        "momentum": 20,
+        "category": "emerging",
+        "rationale": "Вчера было 18; инструкция по отключению Gemini в Google Docs и материал о том, как OpenAI повторяет дорожные карты стартапов, показывают давление AI-платформ на SaaS-интерфейсы.",
+        "levels": [
+          5,
+          3
+        ],
+        "is_new": false,
+        "signal_count": 1,
+        "signal_urls": [
+          "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        ],
+        "quiet_days": 0
+      },
+      {
+        "id": "ai-health-science-agents",
+        "name": "AI-агенты в медицине и науке о здоровье",
+        "momentum": 19,
+        "category": "emerging",
+        "rationale": "Вчера было 11; AMLbench и материал Wired об AI-писцах усилили медицинскую линию: AI оценивается и как клинический советник, и как участник приёма.",
+        "levels": [
+          5,
+          6,
+          8
+        ],
+        "is_new": false,
+        "signal_count": 2,
+        "signal_urls": [
+          "https://arxiv.org/abs/2612.47207",
+          "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
+        ],
+        "quiet_days": 0
+      },
+      {
         "id": "ai-audit-trust",
         "name": "Доверие и аудит AI-результатов",
         "momentum": 37,
@@ -11134,22 +11206,6 @@
           6,
           8,
           5
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "ai-market-repricing",
-        "name": "Переоценка AI-активов",
-        "momentum": -24,
-        "category": "decelerating",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было -30.",
-        "levels": [
-          9,
-          4
         ],
         "is_new": false,
         "signal_count": 0,
@@ -11172,39 +11228,6 @@
         "signal_count": 0,
         "signal_urls": [],
         "quiet_days": 2,
-        "carried": true
-      },
-      {
-        "id": "classic-saas",
-        "name": "Классический SaaS под давлением AI",
-        "momentum": 18,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 1); значение плавно снижается, вчера было 23.",
-        "levels": [
-          5,
-          9
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 1,
-        "carried": true
-      },
-      {
-        "id": "ai-health-science-agents",
-        "name": "AI-агенты в медицине и науке о здоровье",
-        "momentum": 11,
-        "category": "emerging",
-        "rationale": "Новых сигналов нет (дней подряд: 3); значение плавно снижается, вчера было 14.",
-        "levels": [
-          6,
-          7,
-          8
-        ],
-        "is_new": false,
-        "signal_count": 0,
-        "signal_urls": [],
-        "quiet_days": 3,
         "carried": true
       }
     ]
