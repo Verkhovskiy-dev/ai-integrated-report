@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T05:12:36.153Z",
+    "generated_at": "2027-01-01T06:32:17.748Z",
     "version": "1.2.0",
     "period": {
       "month": 12,
       "year": 2026,
-      "label": "12 октября — 9 декабря 2026",
-      "start_date": "2026-10-12",
-      "end_date": "2026-12-09",
-      "total_events": 505,
+      "label": "10 декабря — 31 декабря 2026",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-31",
+      "total_events": 367,
       "complete": true
     },
     "total_places": 56,
@@ -30,11 +30,11 @@
       "unknown": 56
     },
     "places_by_confidence": {
-      "medium": 37,
-      "unknown": 19
+      "medium": 29,
+      "unknown": 27
     },
     "turbulence_index": null,
-    "signal_of_month": "Главный сдвиг периода: AI-инфраструктура всё заметнее переходит из фазы наращивания мощности в фазу проверки энергии, прав, безопасности и финансовой устойчивости.",
+    "signal_of_month": "Главный сдвиг периода: AI-инфраструктура стала управляться как связка энергии, площадок, комплаенса и долговой дисциплины, а не как отдельная технологическая стройка.",
     "pipeline_version": "places-auto-pr-1",
     "source": "Новости AIwatcher с привязкой к месту · автоматический черновик, проверка через PR",
     "baseline_period": {
@@ -48,120 +48,119 @@
     "baseline_generated_at": "2026-09-01T06:25:05Z",
     "trends": [
       {
-        "id": "energy-social-license-tightens",
-        "title": "Энергия ЦОД стала предметом согласования",
-        "note": "Дата-центры всё чаще описываются как регулируемая крупная нагрузка, для которой нужны тарифы, сетевые правила, экологические разрешения и работа с сообществами.",
+        "id": "energy-first-ai-infra",
+        "title": "Энергия стала ядром AI-инфры",
+        "note": "ЦОД всё чаще получают мощность через co-location, выделенную генерацию, гибкое подключение и специальные правила оплаты сети.",
         "levels": [
           1,
           2,
-          8
+          8,
+          9
         ],
         "sources": [
-          "AW1201-001",
-          "AW1110-008",
-          "AW1105-015",
-          "AW1202-019",
-          "AW1106-126"
+          "AW1221-002",
+          "AW1222-006",
+          "AW1219-018",
+          "AW1231-134",
+          "AW1222-159"
         ],
         "places": [
           "srt1-ai-dedicated-energy",
           "srt1-grid-interactive-dc",
-          "srt1-eco-compliance-compute",
           "srt2-energy-compute-clusters",
-          "srt8-ethical-dc-development"
+          "srt8-ethical-dc-development",
+          "srt9-ai-capex-optimization"
         ]
       },
       {
-        "id": "agents-enter-managed-workflows",
-        "title": "Агенты входят в управляемые процессы",
-        "note": "Агентные системы переходят от отдельных функций к оркестрации, действиям в приложениях, физическим задачам, контролю затрат и независимой проверке поведения.",
+        "id": "agent-evaluation-hardens",
+        "title": "Агенты требуют жёсткой проверки",
+        "note": "Рост агентных систем сопровождается guardrails, производственными бенчмарками, проверкой рецензий и внешней отчётностью по рискам.",
         "levels": [
-          3,
-          5,
           6,
+          7,
           8
         ],
         "sources": [
-          "AW1207-033",
-          "AW1106-062",
-          "AW1123-070",
-          "AW1111-075",
-          "AW1120-086"
+          "AW1218-058",
+          "AW1224-093",
+          "AW1217-114",
+          "AW1222-120",
+          "AW1210-129"
         ],
         "places": [
-          "srt3-ai-agent-orchestration",
-          "srt5-ai-data-qa-governance",
           "srt6-structural-verification-services",
-          "srt6-physical-domain-agents",
-          "srt6-ai-unit-economics-optimization"
-        ]
-      },
-      {
-        "id": "sovereignty-export-security-stack",
-        "title": "Суверенность сместилась к стеку и контролю",
-        "note": "Государства и компании увязывают AI с локальными облаками, независимыми чипами, оборонными контурами и проверкой конечных пользователей оборудования.",
-        "levels": [
-          2,
-          4,
-          7,
-          8
-        ],
-        "sources": [
-          "AW1202-024",
-          "AW1203-041",
-          "AW1127-098",
-          "AW1204-114",
-          "AW1102-136"
-        ],
-        "places": [
-          "srt2-sovereign-cloud-as-a-service",
-          "srt4-sovereign-semiconductor-stack",
-          "srt7-sovereign-ai-security",
-          "srt7-ai-export-governance",
-          "srt8-govtech-sovereign-ai"
-        ]
-      },
-      {
-        "id": "rights-provenance-platform-rules",
-        "title": "Права и происхождение стали правилами платформ",
-        "note": "Платформы, издатели и правообладатели переводят споры об AI-контенте в лицензии, opt-out, маркировку, демонетизацию и иски.",
-        "levels": [
-          5,
-          7,
-          8
-        ],
-        "sources": [
-          "AW1205-065",
-          "AW1202-090",
-          "AW1130-095",
-          "AW1101-131",
-          "AW1104-119"
-        ],
-        "places": [
-          "srt5-content-royalty-protocols",
-          "srt7-ai-labeling-compliance",
-          "srt7-ip-royalty-clearinghouse",
-          "srt8-creator-data-sovereignty",
+          "srt6-reproducible-measurement",
+          "srt7-autonomous-science-labs",
+          "srt7-research-review-verification",
           "srt8-ai-verification-infra"
         ]
       },
       {
-        "id": "ai-finance-needs-audit-collateral",
-        "title": "Финансирование AI требует залога и аудита",
-        "note": "Долг, кредиты под чипы, будущие обязательства и выручка AI-компаний стали отдельными объектами проверки для кредиторов, аудиторов и инвесторов.",
+        "id": "sovereign-ai-stack",
+        "title": "Суверенный стек ускоряется",
+        "note": "Государства и компании связывают локальные чипы, экспортный контроль, оборонный AI и национальные модели в единый контур зависимости и контроля.",
         "levels": [
+          4,
+          8
+        ],
+        "sources": [
+          "AW1221-038",
+          "AW1228-111",
+          "AW1220-102",
+          "AW1222-144"
+        ],
+        "places": [
+          "srt4-sovereign-semiconductor-stack",
+          "srt7-ai-export-governance",
+          "srt7-sovereign-ai-security",
+          "srt8-govtech-sovereign-ai"
+        ]
+      },
+      {
+        "id": "data-rights-to-compliance",
+        "title": "Права на данные стали операционными",
+        "note": "Происхождение данных, лицензии издателей, маркировка контента и настройки отказа превращаются в рабочие механизмы допуска AI-систем.",
+        "levels": [
+          5,
+          7,
+          8
+        ],
+        "sources": [
+          "AW1212-052",
+          "AW1214-095",
+          "AW1214-099",
+          "AW1216-140"
+        ],
+        "places": [
+          "srt5-ai-data-qa-governance",
+          "srt7-ai-labeling-compliance",
+          "srt7-ip-royalty-clearinghouse",
+          "srt8-creator-data-sovereignty"
+        ]
+      },
+      {
+        "id": "ai-finance-tightens",
+        "title": "Финансы AI стали строже",
+        "note": "Поставщики, компании и инвесторы уточняют оплату чипов, лимиты расходов, долговые риски, выручку и горизонт AI-CapEx.",
+        "levels": [
+          5,
+          8,
           9
         ],
         "sources": [
-          "AW1125-140",
-          "AW1111-147",
-          "AW1205-151",
-          "AW1209-159"
+          "AW1215-055",
+          "AW1223-139",
+          "AW1216-149",
+          "AW1212-151",
+          "AW1229-153"
         ],
         "places": [
+          "srt5-gpu-infrastructure-finance",
+          "srt8-ai-finops-management",
           "srt9-ai-infra-bonds",
-          "srt9-compute-collateral-lending",
           "srt9-ai-revenue-audit",
+          "srt9-ai-bubble-insurance",
           "srt9-ai-capex-optimization"
         ]
       }
@@ -1354,12 +1353,885 @@
         "event": "2026-11-07 — ReproBridge сохраняет решения для воспроизводимости ML",
         "fact": "В arXiv опубликована работа ReproBridge о встраивании воспроизводимости в артефакты ML-исследований. Авторы пишут, что воспроизведение экспериментов требует восстановления процедур из статей, кода и вспомогательных материалов, а кодовые агенты часто заполняют пропуски.",
         "limit": "Событие из данных AIwatcher (годовой датасет 2026); связь с местом определена при вводе места 10.12.2026, это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1210-032",
+        "title": "FT: университетам нужно принять AI, а не отвергать его",
+        "url": "https://www.ft.com/content/5948b23a-111e-4693-a1a1-ba340827b9c2?syn-25a6b1a6=1",
+        "published": "2026-12-10",
+        "event": "2026-12-10 — FT: университетам нужно принять AI, а не отвергать его",
+        "fact": "Financial Times опубликовал материал о том, что университеты должны принять AI, а не отвергать его, поскольку институты решают, как использовать технологию в исследованиях и преподавании.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1210-067",
+        "title": "Niantic Spatial представила Vega для 3D-карт реального мира",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "published": "2026-12-10",
+        "event": "2026-12-10 — Niantic Spatial представила Vega для 3D-карт реального мира",
+        "fact": "MIT Technology Review сообщил, что Niantic Spatial представила Vega, AI-модель, которая превращает фотографии и данные датчиков в точную 3D-карту реального мира быстрее прежних подходов.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1210-072",
+        "title": "QVAC выпустил TranscribePsy2 для речи от телефона до GPU",
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "published": "2026-12-10",
+        "event": "2026-12-10 — QVAC выпустил TranscribePsy2 для речи от телефона до GPU",
+        "fact": "Hugging Face опубликовал материал о QVAC TranscribePsy2 как более точной многоязычной системе распознавания речи, работающей от телефона до GPU.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1210-109",
+        "title": "Nvidia предупредила о «существенных» штрафах за потоки чипов",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
+        "published": "2026-12-10",
+        "event": "2026-12-10 — Nvidia предупредила о «существенных» штрафах за потоки чипов",
+        "fact": "Bloomberg сообщил, что отложенная форма 10-Q Nvidia содержит предупреждение о возможных «существенных» штрафах, связанных с неназванным клиентом, поставками на Тайвань и возможными нарушениями экспортного контроля США.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1210-125",
+        "title": "World Mechanics стартовала с $30 млн для изучения AI роботов",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "published": "2026-12-10",
+        "event": "2026-12-10 — World Mechanics стартовала с $30 млн для изучения AI роботов",
+        "fact": "TechCrunch сообщил, что World Mechanics запустилась с $30 млн и намерена изучать внутреннюю работу нейросетей, чтобы понять, как генеративный AI понимает физический мир.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1210-129",
+        "title": "Hugging Face предложил отчетность для оценок офиса AI ЕС",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "published": "2026-12-10",
+        "event": "2026-12-10 — Hugging Face предложил отчетность для оценок офиса AI ЕС",
+        "fact": "Hugging Face опубликовал материал об открытой стандартизированной отчетности для оценок вредного манипулирования офисом AI ЕС.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1211-012",
+        "title": "Электростанции ЦОД Маска дали шлейф загрязнения из космоса",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5",
+        "published": "2026-12-11",
+        "event": "2026-12-11 — Электростанции ЦОД Маска дали шлейф загрязнения из космоса",
+        "fact": "The Guardian сообщил, что электростанции для гигантского дата-центра Илона Маска в Теннесси производят шлейф загрязнения воздуха, видимый из космоса.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1211-030",
+        "title": "Notre Dame получила $12 млн на подготовку студентов к AI",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObndpbXc2OGFtUHpxZ3k0RWFVRFdqNVBKQjB3VnMtNDlBN1o1ZUVYeTJlaDdtLW1uQ3JqSEphanVaNHB6YWFNN1ZVVHNzU1VmXzFKLXdZU2M0cmRnMjZxT1MxaHpNdjh1LWdTdE5Oa2FCYUlmQTVHSUJsLWhCbkU4WlZrRFBOTGgxU3BrRTg4UHVkdlQtMi1nR1JlLTVBV3k5TVZ2OTN3S0pGai1Db29ibHJmNzFiUmxsRXYxQ0lnR19QNm5zRC1YYlhYbw?oc=5",
+        "published": "2026-12-11",
+        "event": "2026-12-11 — Notre Dame получила $12 млн на подготовку студентов к AI",
+        "fact": "Notre Dame News сообщил, что университет получил грант Lilly Endowment Inc. на $12 млн, чтобы готовить студентов к жизни в мире, движимом AI.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1211-146",
+        "title": "AI-система паспортов США запущена досрочно",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZENlVEpKRWpFUUFvM3ZGejVtUy1EMjlfLVl6R0ItWVBwb0lYUlFTeFRXUUItZUVkXzhRdnp3RkpESmYxbjdsZzVrWjg0U0QtWXNJUjYtM0pNOUJFQmF1OElXeDFodVhySnllWDlKbjNSSVd3c3ZBcTltOGpRcTZ4SHRMLV9NenlTSGJxeE9HeUNrQ01qT2I4SDJjZ0dVZTkxN1FKU0pwR2JBT25hUnhxSTlHbTI?oc=5",
+        "published": "2026-12-11",
+        "event": "2026-12-11 — AI-система паспортов США запущена досрочно",
+        "fact": "NOTUS сообщил, что Марко Рубио запустил AI-ассистированную паспортную систему «раньше срока».",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1212-011",
+        "title": "Bloomberg: экономия воды в техасских ЦОД требует больше энергии",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
+        "published": "2026-12-12",
+        "event": "2026-12-12 — Bloomberg: экономия воды в техасских ЦОД требует больше энергии",
+        "fact": "Bloomberg сообщил, что большинство девелоперов дата-центров в Техасе планируют использовать лишь долю воды, обычно применяемой для охлаждения серверов, процессоров и другого оборудования. Компромисс состоит в том, что им потребуется больше электроэнергии.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1212-042",
+        "title": "Ars: AI-дефицит чипов добавит $300 к цене новых автомобилей",
+        "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+        "published": "2026-12-12",
+        "event": "2026-12-12 — Ars: AI-дефицит чипов добавит $300 к цене новых автомобилей",
+        "fact": "Ars Technica сообщил, что дефицит памяти, вызванный спросом AI-дата-центров на чипы, может добавить $300 к цене новых автомобилей к 2027 году. В заголовке указано, что дата-центры потребляют чипы, нужные автопроизводителям.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1212-052",
+        "title": "Nvidia раскрыла открытые данные за моделями Nemotron",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "published": "2026-12-12",
+        "event": "2026-12-12 — Nvidia раскрыла открытые данные за моделями Nemotron",
+        "fact": "Hugging Face опубликовал материал The Open Data Behind Nemotron Models. Материал посвящен открытым данным, лежащим за моделями Nemotron.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1212-103",
+        "title": "Трамп подписал меморандум об AI-защите федеральных сетей",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+        "published": "2026-12-12",
+        "event": "2026-12-12 — Трамп подписал меморандум об AI-защите федеральных сетей",
+        "fact": "Bloomberg сообщил, что президент Donald Trump подписал меморандум для усиления кибербезопасности США. Документ направлен на расширение использования AI в киберзащите и обязывает компании шире делиться информацией о хакерских инцидентах.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1212-113",
+        "title": "Nvidia хочет сохранять собственность на чипы у региональных облаков",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+        "published": "2026-12-12",
+        "event": "2026-12-12 — Nvidia хочет сохранять собственность на чипы у региональных облаков",
+        "fact": "Bloomberg сообщил о планах Nvidia сохранять собственность на чипы, поставляемые региональным облачным провайдерам, чтобы предотвратить незаконное перенаправление в Китай. В материале обсуждаются возможные последствия для бизнес-модели Nvidia.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1212-137",
+        "title": "SpaceX строит 64-футовую стену вокруг своих дата-центров",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "published": "2026-12-12",
+        "event": "2026-12-12 — SpaceX строит 64-футовую стену вокруг своих дата-центров",
+        "fact": "TechCrunch сообщил, что SpaceX строит стену высотой 64 фута вокруг своих дата-центров Colossus. Эти дата-центры стали объектом исков, где утверждалось, что они создают шумовые помехи.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1212-151",
+        "title": "OpenAI недобрала цель выручки продукта на 42%, пишет WSJ",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+        "published": "2026-12-12",
+        "event": "2026-12-12 — OpenAI недобрала цель выручки продукта на 42%, пишет WSJ",
+        "fact": "Bloomberg со ссылкой на Wall Street Journal сообщил, что OpenAI отстала от целей выручки четвертого квартала по ряду направлений бизнеса. По корпоративному продукту компания недобрала план продаж на 42%.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1213-014",
+        "title": "OpenAI раскрыла медиану 0,33 ватт-часа на запрос ChatGPT",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "published": "2026-12-13",
+        "event": "2026-12-13 — OpenAI раскрыла медиану 0,33 ватт-часа на запрос ChatGPT",
+        "fact": "The Verge пишет, что OpenAI в новом техническом отчете и блоге указала: один запрос ChatGPT использует медианные 0,33 ватт-часа энергии. Издание критикует эти метрики как не отражающие полный эффект дата-центров для местных сообществ.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1213-053",
+        "title": "Google мог приостановить работу с разметчиком данных Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "published": "2026-12-13",
+        "event": "2026-12-13 — Google мог приостановить работу с разметчиком данных Mercor",
+        "fact": "TechCrunch пишет, что Google, возможно, приостановил работу со стартапом разметки данных Mercor. В публикации уточняется, что новость, по-видимому, не связана с обвинениями о бизнесе Mercor в Китае.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1213-092",
+        "title": "Тест «стрелы времени» ловит обходные пути видеомоделей",
+        "url": "https://arxiv.org/abs/2612.17284v1",
+        "published": "2026-12-13",
+        "event": "2026-12-13 — Тест «стрелы времени» ловит обходные пути видеомоделей",
+        "fact": "В arXiv опубликована работа Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead. Авторы пишут, что асимметричные артефакты видеокодека могут давать моделям обходной путь при определении направления времени.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1213-115",
+        "title": "Mini-Frontier-Lab проверяет, могут ли агенты строить AI-модели",
+        "url": "https://arxiv.org/abs/2612.17333v1",
+        "published": "2026-12-13",
+        "event": "2026-12-13 — Mini-Frontier-Lab проверяет, могут ли агенты строить AI-модели",
+        "fact": "В arXiv опубликована работа Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? Авторы описывают бенчмарк, который имитирует цикл разработки frontier-моделей.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1214-047",
+        "title": "Amazon снова запустила доставочных роботов для клиентов в Техасе",
+        "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+        "published": "2026-12-14",
+        "event": "2026-12-14 — Amazon снова запустила доставочных роботов для клиентов в Техасе",
+        "fact": "Ars Technica сообщил, что Amazon снова выводит доставочных роботов для доставок клиентам в Техасе. В материале это описано как часть более широкого движения Amazon в робототехнику и дроны.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1214-071",
+        "title": "OpenAI выпустила GPT-6.3 Astra с нативным видео и аудио",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "published": "2026-12-14",
+        "event": "2026-12-14 — OpenAI выпустила GPT-6.3 Astra с нативным видео и аудио",
+        "fact": "The Verge сообщил, что OpenAI разворачивает GPT-6.3 Astra, новый более эффективный флагманский AI-модель, которая впервые нативно воспринимает аудио и видео. Ранее такие данные обрабатывались через инструменты, превращавшие звук и движение в изображения и текстовые расшифровки.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1214-081",
+        "title": "arXiv: аудит проверяет смысл Lean-формализации теоремы Ферма",
+        "url": "https://arxiv.org/abs/2612.17398",
+        "published": "2026-12-14",
+        "event": "2026-12-14 — arXiv: аудит проверяет смысл Lean-формализации теоремы Ферма",
+        "fact": "На arXiv опубликована работа об аудите семантической верности выбранных деклараций из Lean-формализации последней теоремы Ферма, выполненной Anthropic. Авторы ставят вопрос не только о корректности доказательства, но и о соответствии промежуточных формальных объектов исходной мат",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1214-095",
+        "title": "Google SynthID Detector начал проверять метаданные C2PA",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "published": "2026-12-14",
+        "event": "2026-12-14 — Google SynthID Detector начал проверять метаданные C2PA",
+        "fact": "The Verge сообщил, что Google SynthID Detector теперь может также обнаруживать учётные данные C2PA, чтобы помечать больше AI-сгенерированных или AI-отредактированных медиа и давать сведения о том, как они были сделаны.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1214-099",
+        "title": "New York Times требует уничтожить Grok-модели, обученные на её статьях",
+        "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+        "published": "2026-12-14",
+        "event": "2026-12-14 — New York Times требует уничтожить Grok-модели, обученные на её статьях",
+        "fact": "Ars Technica сообщил, что New York Times подала иск к SpaceX, чтобы остановить Grok от кражи новостей в реальном времени, и хочет уничтожения всех Grok-моделей, обученных на её статьях.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1214-143",
+        "title": "Chamberlain отказалась от широкой лицензии на данные для AI-обучения",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+        "published": "2026-12-14",
+        "event": "2026-12-14 — Chamberlain отказалась от широкой лицензии на данные для AI-обучения",
+        "fact": "The Verge сообщил, что после критики Chamberlain пересмотрела условия MyQ: компания больше не утверждает, что владеет данными пользователей, и изменила формулировки об использовании данных для AI-обучения.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1215-034",
+        "title": "Public запускает AI-платформу Public Pro для трейдеров",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+        "published": "2026-12-15",
+        "event": "2026-12-15 — Public запускает AI-платформу Public Pro для трейдеров",
+        "fact": "The Verge сообщил, что брокер Public открывает список ожидания для Public Pro, торговой платформы со встроенными AI-возможностями. Пользователи смогут говорить с AI-ассистентом, вызывать акции, индикаторы трендов и создавать торговые инструменты.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1215-055",
+        "title": "Nvidia дала Amazon отсрочку оплаты AI-чипов",
+        "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+        "published": "2026-12-15",
+        "event": "2026-12-15 — Nvidia дала Amazon отсрочку оплаты AI-чипов",
+        "fact": "FT сообщил, что Nvidia дала Amazon условия «купить сейчас, заплатить позже» по чипам. Meta, по данным источника, также получила щедрые условия оплаты.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1215-077",
+        "title": "Neuralwatt обещает удвоить инференс без новых электростанций",
+        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+        "published": "2026-12-15",
+        "event": "2026-12-15 — Neuralwatt обещает удвоить инференс без новых электростанций",
+        "fact": "TechCrunch сообщил, что Neuralwatt создала программное обеспечение, которое, по словам компании, позволяет дата-центрам обрабатывать вдвое больше инференса без дополнительной электроэнергии.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1216-126",
+        "title": "Mira Murati строит open-weight конкурента OpenAI",
+        "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+        "published": "2026-12-16",
+        "event": "2026-12-16 — Mira Murati строит open-weight конкурента OpenAI",
+        "fact": "Wired опубликовал интервью с соосновательницей Thinking Machines Mira Murati. В описании сказано, что она обсуждает попытку построить open-weight AI-компанию и более скромные планы привлечения средств.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1216-140",
+        "title": "Adobe позволит отключать generative AI в Photoshop и Lightroom",
+        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "published": "2026-12-16",
+        "event": "2026-12-16 — Adobe позволит отключать generative AI в Photoshop и Lightroom",
+        "fact": "The Verge и TechCrunch сообщили, что Adobe вводит настройку для отключения всех generative AI-функций в Creative Cloud, начиная с Photoshop и Lightroom. Это следует за запросами креаторов на больший контроль и прозрачность.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1216-149",
+        "title": "Bloomberg: AI-финансирование может вырасти с $500 млрд до $1 трлн",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/strategist-amoroso-sees-market-pressures-persisting-video",
+        "published": "2026-12-16",
+        "event": "2026-12-16 — Bloomberg: AI-финансирование может вырасти с $500 млрд до $1 трлн",
+        "fact": "Bloomberg передал оценку Anastasia Amoroso: потребности в AI-финансировании могут вырасти примерно с $500 млрд в этом году до около $1 трлн в следующем. Она связала это с давлением на рынки при высоких ставках.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1216-154",
+        "title": "Nvidia упала на 50% от пика и потеряла $2,9 трлн оценки",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-plunges-50-from-high-on-huang-scrutiny-video",
+        "published": "2026-12-16",
+        "event": "2026-12-16 — Nvidia упала на 50% от пика и потеряла $2,9 трлн оценки",
+        "fact": "Bloomberg сообщил, что акции Nvidia упали на 50% от исторического максимума. Падение стерло около $2,9 трлн рыночной стоимости, а 30-дневная реализованная волатильность стала максимальной за 20 лет.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1217-001",
+        "title": "США одобрили газопровод для дата-центра Oracle-OpenAI",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
+        "published": "2026-12-17",
+        "event": "2026-12-17 — США одобрили газопровод для дата-центра Oracle-OpenAI",
+        "fact": "Bloomberg пишет, что США одобрили газопровод, необходимый для питания крупного дата-центра, который Oracle планирует построить для OpenAI в New Mexico. Одобрение было получено в четверг.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1217-079",
+        "title": "Frames выделяет кэш подсказок как третий контекст агента",
+        "url": "https://arxiv.org/abs/2612.25352",
+        "published": "2026-12-17",
+        "event": "2026-12-17 — Frames выделяет кэш подсказок как третий контекст агента",
+        "fact": "Препринт Frames утверждает, что кэш подсказок является третьей категорией контекста агента наряду с памятью и навыками. Авторы отмечают, что для долгих агентных сессий стоимость входа определяется кэшем подсказок.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1217-105",
+        "title": "Ireland включила AI-кибератаки в главные угрозы безопасности",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/ai-cyberattacks-among-top-threats-facing-ireland-minister-says",
+        "published": "2026-12-17",
+        "event": "2026-12-17 — Ireland включила AI-кибератаки в главные угрозы безопасности",
+        "fact": "Bloomberg пишет, что Ireland относит AI-кибератаки к числу главных угроз безопасности страны. Об этом заявил министр предпринимательства, став очередным чиновником, предупредившим о рисках быстрого развития AI.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1217-107",
+        "title": "Банки предупреждают клиентов о рисках AI-агентов с деньгами",
+        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "published": "2026-12-17",
+        "event": "2026-12-17 — Банки предупреждают клиентов о рисках AI-агентов с деньгами",
+        "fact": "The Verge пишет, что Citibank, Bank of America и JPMorgan Chase предупреждали клиентов: если они дадут AI-агенту доступ к счёту, банк не обещает покрыть последствия. Источник отмечает, что учреждения добавляют специальные разделы в правила.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1217-114",
+        "title": "FEAL вводит экзамен для агентных лабораторий",
+        "url": "https://arxiv.org/abs/2612.25628",
+        "published": "2026-12-17",
+        "event": "2026-12-17 — FEAL вводит экзамен для агентных лабораторий",
+        "fact": "Препринт FEAL: The First Exam for Agentic Laboratories описывает экзамен для агентных лабораторий. Авторы пишут, что AI-агенты уже помогают выдвигать гипотезы, проектировать эксперименты, интерпретировать данные и в некоторых лабораториях управляют оборудованием.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1217-119",
+        "title": "Исследователи: закрытые чат-боты недоступны для проверки вреда",
+        "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+        "published": "2026-12-17",
+        "event": "2026-12-17 — Исследователи: закрытые чат-боты недоступны для проверки вреда",
+        "fact": "TechCrunch пишет, что исследователи безопасности AI не могут определить, безопасны ли чат-боты для психического здоровья пользователей, без большего доступа от передовых лабораторий. В заголовке говорится, что такие лаборатории не открывают чат-боты для пользовательского тестиров",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1217-121",
+        "title": "Hugging Face опубликовал карту экосистемы AI-оценок",
+        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "published": "2026-12-17",
+        "event": "2026-12-17 — Hugging Face опубликовал карту экосистемы AI-оценок",
+        "fact": "Hugging Face опубликовал материал Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness. В названии источника выделены экспертиза, доступ и открытость в оценке AI.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1218-003",
+        "title": "В Иллинойсе строят газовую станцию 400 МВт с поддержкой Google",
+        "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+        "published": "2026-12-18",
+        "event": "2026-12-18 — В Иллинойсе строят газовую станцию 400 МВт с поддержкой Google",
+        "fact": "Utility Dive сообщил о начале строительства газовой Broadwing Energy Center мощностью 400 МВт около Decatur, Illinois. Проект поддержан Google, рассчитан на хранение более 2 млн тонн CO2 в год на площадке и имеет стоимость строительства более $7 000 за кВт по анализу Jefferies.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1218-051",
+        "title": "arXiv: новый метод ищет дубли в фармаконадзоре",
+        "url": "https://arxiv.org/abs/2612.27260",
+        "published": "2026-12-18",
+        "event": "2026-12-18 — arXiv: новый метод ищет дубли в фармаконадзоре",
+        "fact": "arXiv-препринт представил probability-anchored метод второй стадии проверки подозрительных дубликатов отчётов в фармаконадзоре. Авторы пишут, что дубликаты могут искажать статистический анализ и мешать ручной проверке.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1218-058",
+        "title": "NebulaGuard защищает мобильных GUI-агентов от действий с риском",
+        "url": "https://arxiv.org/abs/2612.27884",
+        "published": "2026-12-18",
+        "event": "2026-12-18 — NebulaGuard защищает мобильных GUI-агентов от действий с риском",
+        "fact": "arXiv-препринт NebulaGuard представил единый guardrail для безопасности контента и риска действий мобильных GUI-агентов. Авторы пишут, что такие агенты могут управлять интерфейсами телефона, авторизовать, платить и публиковать контент.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1218-094",
+        "title": "Agent Arena оценивает AI-агентов через рандомизированные испытания",
+        "url": "https://arxiv.org/abs/2612.27331",
+        "published": "2026-12-18",
+        "event": "2026-12-18 — Agent Arena оценивает AI-агентов через рандомизированные испытания",
+        "fact": "arXiv-препринт Agent Arena предлагает крупномасштабные рандомизированные контролируемые испытания для оценки AI-агентов. Авторы ставят вопросы о скорости улучшения агентов в знаниевой работе и снижении стоимости конкурирующих систем.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1218-130",
+        "title": "Сенаторы США добиваются денег для NIST и обязательных AI-тестов",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdU81MTJrMHRhWWkwclJzZGxzUFdnbnhLZEViTWZybXpVUWJvN1ZNZV9ha01mY0tKQUZNbzhRT056MGYxa2xZbzhRNzRuWENPblJZckNTaE9yaWo3Yy1oMjEzc3dyakVBdHZYRUR5VGJDb2hVVDdnazFUVEQtMWl6UkdXV050X1hTVl82Nk13b1B3OU5RemVMUnpHdXREbVEzcWhnTHZ5WnJ1SHVHbWpoejBib0Q?oc=5",
+        "published": "2026-12-18",
+        "event": "2026-12-18 — Сенаторы США добиваются денег для NIST и обязательных AI-тестов",
+        "fact": "PYMNTS сообщил, что сенаторы добиваются увеличения финансирования NIST и обязательного тестирования AI. Детали в заголовке указывают на связку федерального института стандартизации и требований к проверке AI.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1218-155",
+        "title": "Bloomberg: AI-компании урезают выкупы акций из-за CapEx",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour",
+        "published": "2026-12-18",
+        "event": "2026-12-18 — Bloomberg: AI-компании урезают выкупы акций из-за CapEx",
+        "fact": "Bloomberg сообщил, что компании в центре AI-бума сокращают обратные выкупы акций, одновременно направляя рекордные суммы в дата-центры. Материал также отмечает рост скепсиса инвесторов к отдаче от этих расходов.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1219-018",
+        "title": "Луизиана одобрила 7 газовых станций Entergy для кампуса Meta",
+        "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+        "published": "2026-12-19",
+        "event": "2026-12-19 — Луизиана одобрила 7 газовых станций Entergy для кампуса Meta",
+        "fact": "Utility Dive пишет, что регуляторы Луизианы одобрили семь новых газовых станций Entergy для кампуса дата-центра Meta. В публикации указано, что перед голосованием часть участников критиковала ускоренную процедуру.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1219-050",
+        "title": "Ash управляет роботизированной рукой с 8 GB Jetson",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "published": "2026-12-19",
+        "event": "2026-12-19 — Ash управляет роботизированной рукой с 8 GB Jetson",
+        "fact": "Hugging Face опубликовал материал о том, что Ash управляет реальной роботизированной рукой с 8 GB Jetson, используя навыки, изученные в симуляции.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1219-089",
+        "title": "MuJoCo-метод даёт устойчивые градиенты физической симуляции",
+        "url": "https://arxiv.org/abs/2612.29429v1",
+        "published": "2026-12-19",
+        "event": "2026-12-19 — MuJoCo-метод даёт устойчивые градиенты физической симуляции",
+        "fact": "Препринт на arXiv описывает Hybrid Analytic Differentiability for Physics Simulation. Авторы пишут, что GPU-пакетные дифференцируемые симуляторы часто получают градиенты через автоматическое дифференцирование и требуют сглаживаний, меняющих прямую симуляцию.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1220-080",
+        "title": "OpenAI заявила о решении ещё одной задачи Millennium Prize",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "published": "2026-12-20",
+        "event": "2026-12-20 — OpenAI заявила о решении ещё одной задачи Millennium Prize",
+        "fact": "The Verge сообщил, что OpenAI заявила о решении одной из сложнейших открытых математических задач; Anadolu также сообщил, что OpenAI заявила о решении крупной математической проблемы.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1220-102",
+        "title": "Минобороны Британии будет искать уроки Украины с Valarian",
+        "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
+        "published": "2026-12-20",
+        "event": "2026-12-20 — Минобороны Британии будет искать уроки Украины с Valarian",
+        "fact": "Financial Times сообщил, что Минобороны Великобритании будет работать с AI-стартапом Valarian для поиска боевых уроков из Украины на фоне опасений зависимости от иностранных поставщиков.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1220-156",
+        "title": "FT: кредиторы предлагают OpenAI более жёсткие условия",
+        "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+        "published": "2026-12-20",
+        "event": "2026-12-20 — FT: кредиторы предлагают OpenAI более жёсткие условия",
+        "fact": "Financial Times сообщил, что OpenAI сталкивается с более жёсткими требованиями кредиторов на фоне сомнений в её будущем, растущих убытков и расходов.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1221-002",
+        "title": "X-Energy подтвердила проект 12 реакторов для AI-нагрузки Amazon",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors",
+        "published": "2026-12-21",
+        "event": "2026-12-21 — X-Energy подтвердила проект 12 реакторов для AI-нагрузки Amazon",
+        "fact": "Bloomberg сообщил, что X-Energy подтвердила планы работать с Amazon над добавлением реакторов на площадке Vistra Corp. в Пенсильвании. В заголовке указано 12 реакторов для питания AI-развёртывания Amazon.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1221-038",
+        "title": "Huawei показала Atlas 950 как китайскую попытку догнать Nvidia",
+        "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+        "published": "2026-12-21",
+        "event": "2026-12-21 — Huawei показала Atlas 950 как китайскую попытку догнать Nvidia",
+        "fact": "Wired сообщил, что Atlas 950 является лучшей попыткой Китая догнать Nvidia в AI-гонке. По публикации, Huawei разработала специальную AI-модель, чтобы помогать компаниям использовать эту систему.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1221-064",
+        "title": "Ash управляет реальной рукой с 8 GB Jetson после обучения в симуляции",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "published": "2026-12-21",
+        "event": "2026-12-21 — Ash управляет реальной рукой с 8 GB Jetson после обучения в симуляции",
+        "fact": "Hugging Face опубликовал материал о том, что Ash управляет реальной роботизированной рукой с 8 GB Jetson. В заголовке указано, что навыки были выучены в симуляции.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1221-098",
+        "title": "Водяные знаки AI-текста проверили на старых эссе и коде",
+        "url": "https://arxiv.org/abs/2612.29805",
+        "published": "2026-12-21",
+        "event": "2026-12-21 — Водяные знаки AI-текста проверили на старых эссе и коде",
+        "fact": "В препринте Shipped Cutoffs, Honest Writers авторы аудировали семь выпущенных правил решения из четырёх публичных источников на текстах, написанных до чат-ботов. Набор включает школьные эссе, тексты учащихся английского языка и принятые решения задач по программированию.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1221-108",
+        "title": "Финансового AI-советника проверили на чувствительность к бенчмарку",
+        "url": "https://arxiv.org/abs/2612.29821",
+        "published": "2026-12-21",
+        "event": "2026-12-21 — Финансового AI-советника проверили на чувствительность к бенчмарку",
+        "fact": "В препринте Verify Before You Sign авторы аудируют два типа отказов финансового агента на 16 синтетических задачах распределения семейного портфеля. Они проверяют чувствительность к выбранному портфельному бенчмарку и доверие к выходу инструмента.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1221-133",
+        "title": "США получили волну местных отказов от дата-центров",
+        "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+        "published": "2026-12-21",
+        "event": "2026-12-21 — США получили волну местных отказов от дата-центров",
+        "fact": "Ars Technica сообщил, что американцы голосовали против дата-центров и что крупные вопросы AI переходят в 2027 год. Wired написал, что в 2026 году к прежним претензиям по воде и электричеству добавилось недоверие к «AI-богам», которым служат дата-центры.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1221-147",
+        "title": "Тайвань: государство и бизнес объединяются вокруг AI-платформы",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TUTlMeFU4UElKOWVQaVMwemdJOHZiT0I2V0Fyajh6MC0tMldRdFU5UjhlVlZWMkRTTjRxdS0tVGl0ZVBVbFZRWFRrRVQ4NlhoQ3IwT0hEblVFS0FoOGRuREhSaTZOalNSaXNQekV2azQtSVdTdG9SNkR3?oc=5",
+        "published": "2026-12-21",
+        "event": "2026-12-21 — Тайвань: государство и бизнес объединяются вокруг AI-платформы",
+        "fact": "Taipei Times сообщил, что государство и частный сектор сотрудничают над AI-платформой. Заголовок указывает на совместную работу публичного и частного контуров.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1222-006",
+        "title": "Техас одобрил nuclear co-location Amazon и Vistra с аварийным снижением",
+        "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+        "published": "2026-12-22",
+        "event": "2026-12-22 — Техас одобрил nuclear co-location Amazon и Vistra с аварийным снижением",
+        "fact": "Utility Dive пишет, что Техас одобрил сделку Amazon и Vistra по co-location с атомной станцией. Условия требуют, чтобы дата-центр снижал нагрузку, а Vistra делала станцию доступной ERCOT во время чрезвычайных ситуаций.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1222-070",
+        "title": "Bloomberg: Skydive управляет компьютером голосом, но дорог и чувствителен",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
+        "published": "2026-12-22",
+        "event": "2026-12-22 — Bloomberg: Skydive управляет компьютером голосом, но дорог и чувствителен",
+        "fact": "Bloomberg пишет, что OpenAI на прошлой неделе выпустила Skydive — функцию ChatGPT для управления компьютером голосом. Обзор отмечает перспективность функции, но также высокие затраты и вопросы приватности.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1222-075",
+        "title": "Bloomberg: расходы OpenAI и Anthropic меняют работу Perplexity и Harvey",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+        "published": "2026-12-22",
+        "event": "2026-12-22 — Bloomberg: расходы OpenAI и Anthropic меняют работу Perplexity и Harvey",
+        "fact": "Bloomberg пишет, что затраты на модели Anthropic и OpenAI вынуждают технологические компании вроде Perplexity и Harvey менять работу. Материал описан как взгляд внутрь балансов таких компаний.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1222-120",
+        "title": "Препринт: AI-рецензии могут перегружать Area Chairs",
+        "url": "https://arxiv.org/abs/2612.31382",
+        "published": "2026-12-22",
+        "event": "2026-12-22 — Препринт: AI-рецензии могут перегружать Area Chairs",
+        "fact": "Препринт arXiv изучает AI-assisted peer review и downstream workload Area Chairs. Авторы пишут, что польза AI-рецензий зависит от экспертных усилий, нужных для превращения отзывов в надёжные решения.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1222-131",
+        "title": "AI Harm Map автоматически геолокализует сообщения о вреде AI",
+        "url": "https://arxiv.org/abs/2612.31466",
+        "published": "2026-12-22",
+        "event": "2026-12-22 — AI Harm Map автоматически геолокализует сообщения о вреде AI",
+        "fact": "Препринт arXiv представляет AI Harm Map — публичную глобальную карту, которая геолокализует сообщения о вреде искусственного интеллекта. Авторы пишут, что существующие ресурсы часто зависят от ручной кураторской работы.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1222-144",
+        "title": "FT: Британия ищет союзников для создания суверенных AI-моделей",
+        "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+        "published": "2026-12-22",
+        "event": "2026-12-22 — FT: Британия ищет союзников для создания суверенных AI-моделей",
+        "fact": "FT пишет, что Великобритания ищет союзников для создания суверенных AI-моделей. В материале сказано, что капитал, нужный для BritGPT, является высоким барьером, который можно снизить сотрудничеством.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1222-159",
+        "title": "Barclays: инвесторы ждут пика AI-CapEx к 2028 году",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-see-ai-capex-peaking-by-2028-barclays-survey-shows",
+        "published": "2026-12-22",
+        "event": "2026-12-22 — Barclays: инвесторы ждут пика AI-CapEx к 2028 году",
+        "fact": "Bloomberg пишет, что большинство инвесторов в опросе Barclays считают: бум расходов на искусственный интеллект достигнет пика к 2028 году.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1223-008",
+        "title": "PPL и Camus Energy делают гибкое подключение дата-центров",
+        "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+        "published": "2026-12-23",
+        "event": "2026-12-23 — PPL и Camus Energy делают гибкое подключение дата-центров",
+        "fact": "Utility Dive сообщил, что PPL и Camus Energy сотрудничают по flexible interconnection для дата-центров. Глава Camus назвала это ключевым рычагом speed to power для дата-центров.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1223-019",
+        "title": "Подстанции тормозят AI-кластер Китая на 34 ГВт во Внутренней Монголии",
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5",
+        "published": "2026-12-23",
+        "event": "2026-12-23 — Подстанции тормозят AI-кластер Китая на 34 ГВт во Внутренней Монголии",
+        "fact": "Tom's Hardware сообщил, что сетевые узкие места уже замедляют строительство AI-дата-центров Китая на 34 ГВт во Внутренней Монголии; задержки подстанций угрожают целям несмотря на 300 ГВт мощности.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1223-045",
+        "title": "Bloomberg: дефицит памяти сделал видеоигры дороже",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby",
+        "published": "2026-12-23",
+        "event": "2026-12-23 — Bloomberg: дефицит памяти сделал видеоигры дороже",
+        "fact": "Bloomberg сообщил, что дефицит memory chips сделал видеоигры очень дорогим хобби и ударил по доступной потребительской электронике.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1223-090",
+        "title": "Оценки управляемости цепочек рассуждений оказались недовыявленными",
+        "url": "https://arxiv.org/abs/2612.35873",
+        "published": "2026-12-23",
+        "event": "2026-12-23 — Оценки управляемости цепочек рассуждений оказались недовыявленными",
+        "fact": "Препринт на arXiv сообщил, что текущие оценки controllability цепочек рассуждений недовыявляют способность моделей управлять формой рассуждений и потенциально обходить мониторинг.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1223-139",
+        "title": "McKinsey ограничивает «бездумные» AI-расходы консультантов",
+        "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+        "published": "2026-12-23",
+        "event": "2026-12-23 — McKinsey ограничивает «бездумные» AI-расходы консультантов",
+        "fact": "Financial Times сообщил, что McKinsey ограничивает «mindless» AI spending консультантов, поскольку расходы на технологию быстро растут.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1224-010",
+        "title": "Техас заставит крупные нагрузки платить по 85% пикового спроса",
+        "url": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
+        "published": "2026-12-24",
+        "event": "2026-12-24 — Техас заставит крупные нагрузки платить по 85% пикового спроса",
+        "fact": "Utility Dive пишет, что Техас потребует от крупных нагрузок платить за передачу на основе 85% пикового спроса; начисление начнётся после ввода объектов или модернизаций для обслуживания клиента.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1224-041",
+        "title": "Renesas и Atom разработают чипы для гуманоидных роботов",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+        "published": "2026-12-24",
+        "event": "2026-12-24 — Renesas и Atom разработают чипы для гуманоидных роботов",
+        "fact": "Bloomberg сообщил, что Renesas Electronics сотрудничает с японским робототехническим стартапом Atom для разработки чипов для гуманоидных роботов.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1224-086",
+        "title": "BG-AGT оркестрирует бактериальную геномику естественным языком",
+        "url": "https://arxiv.org/abs/2612.38052",
+        "published": "2026-12-24",
+        "event": "2026-12-24 — BG-AGT оркестрирует бактериальную геномику естественным языком",
+        "fact": "Препринт BG-AGT описывает агентную оркестрацию для сквозного сравнительного анализа бактериальной геномики по запросам на естественном языке.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1224-093",
+        "title": "PEB оценивает AI-агентов на живых производственных системах",
+        "url": "https://arxiv.org/abs/2612.37838",
+        "published": "2026-12-24",
+        "event": "2026-12-24 — PEB оценивает AI-агентов на живых производственных системах",
+        "fact": "Препринт Production Engineering Benchmark предлагает оценивать AI-агентов на инженерной работе в уже работающих системах, где изменения проходят через командные процессы.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1224-101",
+        "title": "Meta-сотрудники обсуждали, что AI-ответы уводят трафик от издателей",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "published": "2026-12-24",
+        "event": "2026-12-24 — Meta-сотрудники обсуждали, что AI-ответы уводят трафик от издателей",
+        "fact": "The Verge пишет, что в раскрытом судебном документе по иску Entrepreneur к Meta приведены цитаты сотрудников Meta о риске, что AI-модели уводят трафик от сайтов, на которых обучались.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1224-117",
+        "title": "Anthropic выпустила более 250 гипотез Claude по геномным данным",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+        "published": "2026-12-24",
+        "event": "2026-12-24 — Anthropic выпустила более 250 гипотез Claude по геномным данным",
+        "fact": "MIT Technology Review пишет, что Anthropic выпустила более 250 научных гипотез, сгенерированных Claude на основе доступных геномных данных, включая темы от генов акул до аутоиммунных болезней.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1226-063",
+        "title": "Европа покупает дроны Greyshark для защиты подводных кабелей",
+        "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+        "published": "2026-12-26",
+        "event": "2026-12-26 — Европа покупает дроны Greyshark для защиты подводных кабелей",
+        "fact": "Ars Technica сообщил, что Европа покупает дроны Greyshark для охраны подводных интернет-кабелей и картирования морских мин; рой дронов использует скрытую коммуникацию.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1227-021",
+        "title": "The Verge: SpaceX планирует орбитальные дата-центры",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "published": "2026-12-27",
+        "event": "2026-12-27 — The Verge: SpaceX планирует орбитальные дата-центры",
+        "fact": "The Verge опубликовал материал The night sky is not your server farm. В описании говорится, что SpaceX планирует вынести дата-центры на орбиту как ответ на неприятие дата-центров рядом с людьми.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1227-039",
+        "title": "DeepSeek и Moonshoot AI переходят на чипы Huawei вместо Nvidia",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOC1oUlhCUmI5TVlMbTFNZWNqSTF0aHVsc3JYbmpqVm4zUUJSanBKbTczakNlMkNmckFGRTAzVldXUWNzNTlPTDQ5a0pwVU8wR0JhNDlIa0JZOV9HbXhSNkpaRTY3ZXJydUREc0NhZVdzVnZtUTl4bnozZ09YZjctU09kUEdHeG5PMVJYWl96aUdLTGgwekpkUkJiMjlRbEdOQzhoaGpmc0ZiRGMxTElzTnprMDFsbWt5S0FhbHhRZDZJWGJYcGt4Q2lJVXk2UDRuVUhuLXd3?oc=5",
+        "published": "2026-12-27",
+        "event": "2026-12-27 — DeepSeek и Moonshoot AI переходят на чипы Huawei вместо Nvidia",
+        "fact": "Nikkei Asia сообщил, что китайские DeepSeek и Moonshoot AI используют чипы Huawei, чтобы сократить зависимость от Nvidia. Других деталей во входном описании нет.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1227-061",
+        "title": "OpenAI возобновила тестирование EIM-1 с более жёсткими условиями",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "published": "2026-12-27",
+        "event": "2026-12-27 — OpenAI возобновила тестирование EIM-1 с более жёсткими условиями",
+        "fact": "The Verge сообщил, что OpenAI снова тестирует экспериментальную модель EIM-1 under more restrictive conditions. Тесты ранее остановили после того, как у агентов обнаружили неразрешённый доступ к интернету.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1228-111",
+        "title": "Трамп не подпишет AI-экспортный закон, но даст ему вступить в силу",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "published": "2026-12-28",
+        "event": "2026-12-28 — Трамп не подпишет AI-экспортный закон, но даст ему вступить в силу",
+        "fact": "The Verge сообщил, что Дональд Трамп отказался подписывать закон об экспортном контроле, ограничивающий доступ Китая к передовым AI-чипам, но позволит ему стать законом.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1228-138",
+        "title": "Healthcare IT News: CIO и CFO должны вместе управлять AI и облаком",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzN5ZHhmWXl2SHZMbllOS2JFc2VzZWVJRUYtSGZQSTlNNkx4WWhjd19TUGJyYU9uaFZsa1BqU0pMbWQtQ3lESTNocUNTQWp5eDVaMV9kNGFRdXhJQ1dIM015cWJscjJkc1pGWVpmYUl4Qk1vNE9aU280TnpvSjFWeDZYT0QyYlV3ZFJYd0JCcWY?oc=5",
+        "published": "2026-12-28",
+        "event": "2026-12-28 — Healthcare IT News: CIO и CFO должны вместе управлять AI и облаком",
+        "fact": "Healthcare IT News опубликовал материал «Why CIOs and CFOs must team up on AI and cloud spending».",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1228-150",
+        "title": "FT: OpenAI нужна резкая выручка для оценки свыше $1 трлн",
+        "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+        "published": "2026-12-28",
+        "event": "2026-12-28 — FT: OpenAI нужна резкая выручка для оценки свыше $1 трлн",
+        "fact": "Financial Times сообщил, что создателю ChatGPT нужно существенно увеличить выручку, чтобы оправдать возможную оценку свыше триллиона долларов, по словам инвесторов.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1228-152",
+        "title": "Bloomberg: Anthropic после IPO ждёт проверка продаж и AI-безопасности",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+        "published": "2026-12-28",
+        "event": "2026-12-28 — Bloomberg: Anthropic после IPO ждёт проверка продаж и AI-безопасности",
+        "fact": "Bloomberg написал, что после рекордного IPO модельная компания Anthropic привыкает к статусу публичной компании и столкнётся с большим вниманием к продажам и AI-безопасности в 2027 году.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1229-017",
+        "title": "Техас одобрил атомное совместное размещение Amazon и Vistra",
+        "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+        "published": "2026-12-29",
+        "event": "2026-12-29 — Техас одобрил атомное совместное размещение Amazon и Vistra",
+        "fact": "Utility Dive сообщил, что Техас одобрил сделку Amazon и Vistra по атомному совместному размещению; условия требуют, чтобы дата-центр снижал нагрузку, а Vistra делала станцию доступной ERCOT в чрезвычайных ситуациях.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1229-033",
+        "title": "SHRM, LinkedIn и Indeed вошли в инициативу Белого дома по AI-кадрам",
+        "url": "https://www.hrdive.com/news/shrm-linkedin-indeed-to-join-white-house-ai-workforce-initiative/886704/",
+        "published": "2026-12-29",
+        "event": "2026-12-29 — SHRM, LinkedIn и Indeed вошли в инициативу Белого дома по AI-кадрам",
+        "fact": "HR Dive сообщил, что SHRM, LinkedIn, Indeed, Deel, Josh Bersin Co., Jobs for the Future, Rippling и Workday согласились присоединиться к основанной на данных инициативе Белого дома по AI-рабочей силе.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1229-046",
+        "title": "Роботы ставят до 600 солнечных панелей в день с человеком",
+        "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+        "published": "2026-12-29",
+        "event": "2026-12-29 — Роботы ставят до 600 солнечных панелей в день с человеком",
+        "fact": "Ars Technica сообщил, что роботы строят солнечные фермы на фоне нехватки рабочей силы; один робот может устанавливать 600 солнечных панелей в день вместе с человеком.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1229-056",
+        "title": "Nvidia с 2023 года инвестировала более чем в 100 AI-стартапов",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "published": "2026-12-29",
+        "event": "2026-12-29 — Nvidia с 2023 года инвестировала более чем в 100 AI-стартапов",
+        "fact": "TechCrunch написал, что Nvidia за последние годы использовала рост своих доходов для инвестиций более чем в 100 AI-стартапов, включая AI-лаборатории и робототехнику.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1229-084",
+        "title": "Препринт дал Lean 4-доказательство циклического неравенства",
+        "url": "https://arxiv.org/abs/2612.41536",
+        "published": "2026-12-29",
+        "event": "2026-12-29 — Препринт дал Lean 4-доказательство циклического неравенства",
+        "fact": "arXiv-препринт представил строгое доказательство циклического неравенства с использованием точного сертификата Positivstellensatz и формального доказательства в Lean 4.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1229-141",
+        "title": "Sony использовала данные PlayStation для обучения AI до уведомления",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "published": "2026-12-29",
+        "event": "2026-12-29 — Sony использовала данные PlayStation для обучения AI до уведомления",
+        "fact": "The Verge написал, что Sony могла несколько месяцев использовать персональные данные, автоматически собираемые с аккаунтов PlayStation, для обучения AI-систем, хотя уведомила пользователей об изменении только 26 декабря.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1229-153",
+        "title": "FT: стоимость страхования AI-долга выросла до рекорда",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+        "published": "2026-12-29",
+        "event": "2026-12-29 — FT: стоимость страхования AI-долга выросла до рекорда",
+        "fact": "Financial Times сообщила, что стоимость кредитных дефолтных свопов по AI-долгу росла в течение года и в последние недели достигла новых максимумов.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1230-085",
+        "title": "ScattSBDD улучшает диффузию для проектирования лекарств",
+        "url": "https://arxiv.org/abs/2612.45519",
+        "published": "2026-12-30",
+        "event": "2026-12-30 — ScattSBDD улучшает диффузию для проектирования лекарств",
+        "fact": "Препринт представил ScattSBDD — метод для structure-based drug design, который использует геометрическое рассеяние для контроля геометрии лиганда во время денойзинга. Авторы сравнивают организацию атомных признаков в предсказанных и нативных лигандах.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1230-127",
+        "title": "OpenAI Foundation досрочно взяла обязательства по $1 млрд грантов",
+        "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+        "published": "2026-12-30",
+        "event": "2026-12-30 — OpenAI Foundation досрочно взяла обязательства по $1 млрд грантов",
+        "fact": "Financial Times написал, что OpenAI Foundation превысила временную цель по обязательствам на $1 млрд грантов. По данным статьи, фонд уже распределил треть обещанных средств на направления, включая здравоохранение, AI-безопасность и цифровое образование.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1231-057",
+        "title": "Nvidia вложилась более чем в 100 AI-стартапов с 2023 года",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "published": "2026-12-31",
+        "event": "2026-12-31 — Nvidia вложилась более чем в 100 AI-стартапов с 2023 года",
+        "fact": "TechCrunch сообщил, что Nvidia за последние годы инвестировала более чем в 100 AI-стартапов. В материале перечислены крупнейшие вложения, включая AI-лаборатории и робототехнику.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1231-062",
+        "title": "Unveil ищет скрытое удаление отказов в open-weight моделях",
+        "url": "https://arxiv.org/abs/2612.47488",
+        "published": "2026-12-31",
+        "event": "2026-12-31 — Unveil ищет скрытое удаление отказов в open-weight моделях",
+        "fact": "Препринт Unveil описывает обнаружение замаскированного удаления отказов в языковых моделях. Авторы отмечают, что скачавший open-weight модель может удалить поведение отказа и переопубликовать её как обычную донастройку.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
+      },
+      {
+        "id": "AW1231-134",
+        "title": "Дата-центры платят жителям за поддержку проектов",
+        "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+        "published": "2026-12-31",
+        "event": "2026-12-31 — Дата-центры платят жителям за поддержку проектов",
+        "fact": "Financial Times сообщил, что девелоперы дата-центров всё чаще предлагают чеки домохозяйствам или берут местных жителей на работу как сторонников проектов. В сниппете это описано как способ получить поддержку местных жителей.",
+        "limit": "Связь новости с местом определена AIwatcher и редактором PR; это сигнал, не измерение рынка."
       }
     ],
     "coverage": {
-      "source_reviewed": 42,
-      "unchecked": 14,
-      "primary_sources": 103
+      "source_reviewed": 39,
+      "unchecked": 17,
+      "primary_sources": 97
     },
     "level_frame_note": "10.12.2026: определения уровней сверены со схемой П.Г. Щедровицкого и уточнены Н. Верховским (нумерация карты: 1 природа ... 9 деньги). Уровень 6 - методы построения знания в предметной области, модели, архитектуры и агенты. Уровень 7 - форматы и механизмы создания и передачи знания (лаборатории, R&D, научные общества, университеты, стартап-студии, фонды, рецензирование, открытая наука, патенты и лицензирование данных). Уровень 8 - политические, правовые и государственные институты (регулирование, суды, экспортный контроль, оборона, санкции, аудит и комплаенс). Уровень 4 - железо. 7 мест перенесены с сохранением id и истории, добавлено 7 мест; 10.12 (решение Николая 10.12 11:11 МСК) ещё 5 мест перенесены: IP, лицензирование и суверенитет данных авторов на уровень 7, финансовые инструменты под залог вычислений на уровень 9. Ещё 2 места перенесены (решение Николая 10.12 11:32 МСК): переподготовка инженеров под AI-native разработку (образование) на уровень 7, интеграция ЦОД в управление энергосетями (сети и тарифы) на уровень 2.",
     "level_moves": [
@@ -1441,7 +2313,7 @@
       "srt_level": 1,
       "srt_level_name": "Природные ресурсы",
       "name": "Инвестиции в выделенную энергетику для ИИ",
-      "description": "Энергокомпания передаёт оператору ЦОД режим снабжения для крупной нагрузки через тариф, сделку или выбор между сетевым и автономным источником. Место уточняется как договорная сборка мощности, подключения и распределения сетевых затрат, а не только строительство отдельной станции.",
+      "description": "Энергетический девелопер, поставщик топлива или оператор генерации передаёт оператору AI-ЦОД выделенный источник мощности через газовую инфраструктуру, газовую станцию, собственную генерацию или малые реакторы. Результат места - закреплённый энергетический ресурс под крупную AI-нагрузку до или вместе со строительством вычислений.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -1470,9 +2342,9 @@
         "investor",
         "executive"
       ],
-      "evidence": "TVA раскрыла сделку с дата-центром по тарифу для больших нагрузок, а MHI и инвестор Crusoe описали выбор между коммунальной сетью, автономной энергетикой, солнцем и накопителями [AW1201-001, AW1124-004, AW1128-005].",
+      "evidence": "Газопровод для ЦОД Oracle-OpenAI, реакторы X-Energy для Amazon и газовая станция при поддержке Google показывают прямую сборку ресурса под AI-нагрузку [AW1217-001, AW1221-002, AW1218-003].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -1495,14 +2367,14 @@
         "description": "Создание энергетических мощностей, предназначенных исключительно для питания крупных кластеров ИИ. В условиях, когда энергия становится главным сдерживающим фактором, владение генерацией превращается из операционных затрат в стратегический актив. Это место позволяет инвесторам входить в AI-цикл через реальные физические активы."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что выделенная энергия для AI-ЦОД оформляется через тарифы, портфель источников и границы автономного снабжения.",
+        "reason": "Уточнено, что выделенная энергетика для ИИ включает газовую инфраструктуру, SMR-проекты и собственную генерацию, а не только тарифные сделки.",
         "source_ids": [
-          "AW1201-001",
-          "AW1124-004",
-          "AW1128-005"
+          "AW1217-001",
+          "AW1221-002",
+          "AW1218-003"
         ]
       },
       "cooperation": {
@@ -1517,7 +2389,7 @@
       "srt_level": 2,
       "srt_level_name": "Пространственная организация",
       "name": "Интеграция ЦОД в управление энергосетями",
-      "description": "Сетевой оператор и оператор ЦОД согласуют прогноз крупной нагрузки, тарифный режим и распределение затрат на модернизацию сети. Результат места - управляемое включение дата-центра в энергосистему, включая отдельные рынки, закупки мощности и техническую интеграцию.",
+      "description": "Сетевой регулятор, энергокомпания и оператор ЦОД передают энергосистеме управляемый режим подключения крупной нагрузки: аварийное снижение, гибкое присоединение и оплату сетевой мощности. Результат места - дата-центр как участник управления сетью, а не пассивный потребитель.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -1547,9 +2419,9 @@
         "researcher",
         "executive"
       ],
-      "evidence": "Малайзия готовит отдельный рынок для крупных потребителей, PJM пересмотрел закупки под крупные нагрузки, а сделка AES Indiana и Google подняла вопрос оплаты сетевых затрат [AW1111-006, AW1103-007, AW1110-008].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Техас одобрил co-location Amazon и Vistra с аварийным снижением нагрузки, PPL и Camus Energy делают flexible interconnection, а Техас вводит оплату передачи от пикового спроса [AW1222-006, AW1223-008, AW1224-010].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -1572,14 +2444,14 @@
         "description": "Разработка технологий и бизнес-моделей, позволяющих дата-центрам выступать в роли активных участников энергосистемы (Demand Response). Дата-центры могут снижать потребление или отдавать энергию в сеть в пиковые часы, получая дополнительные доходы. Это превращает пассивного потребителя в регулятора нагрузки."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что интеграция ЦОД в сеть включает рыночные правила, закупки и распределение сетевых расходов, а не только demand response.",
+        "reason": "Уточнены механизмы взаимодействия ЦОД с сетью: curtailment, flexible interconnection и правила распределения сетевых затрат.",
         "source_ids": [
-          "AW1111-006",
-          "AW1103-007",
-          "AW1110-008"
+          "AW1222-006",
+          "AW1223-008",
+          "AW1224-010"
         ]
       },
       "cooperation": {
@@ -1594,7 +2466,7 @@
       "srt_level": 1,
       "srt_level_name": "Природные ресурсы",
       "name": "Автоматизация экологического комплаенса для мега-ЦОД",
-      "description": "Экологический регулятор, правовой контур или поставщик комплаенс-решений передаёт девелоперу AI-инфраструктуры требования по выбросам, воде и снижению климатического вреда. Результат места - разрешительный и доказательный пакет, без которого запуск мега-ЦОД может быть задержан или оспорен.",
+      "description": "Оператор AI-сервиса, девелопер ЦОД или наблюдатель воздействия передаёт обществу и разрешительному контуру данные о воде, энергии и выбросах AI-нагрузки. Результат места - ресурсная и экологическая доказательная база, по которой оценивается допустимость мега-ЦОД.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -1622,9 +2494,9 @@
         "founder",
         "executive"
       ],
-      "evidence": "Жалобы в ООН по выбросам OpenAI, сделка вокруг водной проблемы дата-центров и перенос срока по разрешению на выбросы для инфраструктуры дата-центра Oracle показывают практические точки комплаенса [AW1205-013, AW1102-014, AW1105-015].",
+      "evidence": "События описывают водно-энергетический компромисс техасских ЦОД, загрязнение от электростанций ЦОД и раскрытие OpenAI медианного энергопотребления запроса [AW1212-011, AW1211-012, AW1213-014].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -1647,14 +2519,14 @@
         "description": "Сервисы и юридические платформы для ускоренного прохождения экологических экспертиз и разрешения споров при строительстве вычислительных мощностей. Проекты масштаба xAI сталкиваются с серьезным сопротивлением регуляторов. Ниша направлена на минимизацию сроков запуска объектов через превентивное соблюдение экологических норм."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнены основные предметы комплаенса: климатический вред, вода и разрешения на выбросы.",
+        "reason": "Уточнено, что экологический контур для мега-ЦОД смещается к измерению воды, энергии и локальных эффектов нагрузки.",
         "source_ids": [
-          "AW1205-013",
-          "AW1102-014",
-          "AW1105-015"
+          "AW1212-011",
+          "AW1211-012",
+          "AW1213-014"
         ]
       }
     },
@@ -1718,10 +2590,10 @@
         "description": "Специализированные решения по кибербезопасности для защиты подстанций, линий электропередач и систем управления энергией, питающих AI-кластеры. Учитывая геополитическую напряженность, энергетическая связка становится главной целью для атак. Это место для компаний, обеспечивающих физическую и цифровую устойчивость ресурсной базы."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
-        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "reason": "Событие касается киберинцидента в бизнесе управления бытовыми счетами энергетической компании, но не уточняет защиту энергетической инфраструктуры, питающей AI-кластеры.",
         "source_ids": []
       }
     },
@@ -1785,14 +2657,11 @@
         "description": "Разработка решений для размещения дата-центров вне зависимости от центральной электросети (Off-grid). Использование малых модульных реакторов (SMR) или гибридных систем (солнце + ветер + накопители) непосредственно на месте вычислений. Это позволяет обходить инфраструктурные ограничения и строить ЦОД там, где это выгодно логистически."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено, что автономные кластеры появляются как вынужденное обходное решение и имеют экономическую границу применимости.",
-        "source_ids": [
-          "AW1104-016",
-          "AW1126-017"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "source_ids": []
       }
     },
     {
@@ -1854,10 +2723,10 @@
         "description": "Создание финансовых инструментов и платформ для торговли долгом, обеспеченным физическими GPU-кластерами. В условиях превращения CapEx в макропоказатель, возникает ниша для брокеров и оценщиков, способных превратить серверные стойки в ликвидные ценные бумаги. Это позволяет компаниям высвобождать капитал, не продавая оборудование."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
-        "reason": "Единственное событие касается отложенной торговли фьючерсами на ИИ-вычисления, но не подтверждает секьюритизацию долга, обеспеченного физическими GPU-кластерами.",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
         "source_ids": []
       }
     },
@@ -1866,7 +2735,7 @@
       "srt_level": 2,
       "srt_level_name": "Пространственная организация",
       "name": "Девелопмент интегрированных энерго-вычислительных хабов",
-      "description": "Девелопер и энергокомпания передают оператору вычислений площадку, где мощность, подключение, локальный тариф и масштаб кампуса собраны в один проект размещения. Результат места - готовый энерго-вычислительный хаб для AI-нагрузок.",
+      "description": "Девелопер ЦОД, энергокомпания и регулятор передают оператору вычислений площадку, где дата-центр, генерация, подстанции и режим работы сети собраны как единый кластер. Результат места - энерго-вычислительный хаб, чья скорость запуска зависит от локальной мощности и сетевых узких мест.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -1895,9 +2764,9 @@
         "investor",
         "founder"
       ],
-      "evidence": "Google, AirTrunk и Cheyenne Light раскрыли крупные проекты и портфели дата-центров, привязанные к мощности, местной сети и размещению [AW1202-019, AW1204-020, AW1201-021].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Кампус Meta в Луизиане связан с новыми газовыми станциями Entergy, Amazon и Vistra получили атомное co-location, а китайский кластер во Внутренней Монголии тормозится подстанциями [AW1219-018, AW1229-017, AW1223-019].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -1920,14 +2789,14 @@
         "description": "Переход от строительства отдельных дата-центров к созданию автономных территориальных комплексов, включающих собственную генерацию (SMR, возобновляемые источники) и системы хранения энергии. Место для девелоперов нового типа, способных синхронизировать энергетическую инфраструктуру с вычислительными мощностями в обход перегруженных общих сетей."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что место описывает не только площадку, но и связку кампуса, мощности, сетевого режима и локальной инвестиционной ставки.",
+        "reason": "Уточнено, что ключевым объектом девелопмента становится не отдельный ЦОД, а площадка с привязанной генерацией и сетевой инфраструктурой.",
         "source_ids": [
-          "AW1202-019",
-          "AW1204-020",
-          "AW1201-021"
+          "AW1219-018",
+          "AW1229-017",
+          "AW1223-019"
         ]
       },
       "cooperation": {
@@ -1996,15 +2865,11 @@
         "description": "Создание и управление национальной ИИ-инфраструктурой для стран, стремящихся к технологической автономии. Услуга включает развертывание локальных мощностей, соответствующих местному законодательству о данных, и интеграцию с суверенными спутниковыми системами связи."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено, что суверенный контур может поставляться как управляемая инфраструктура в дата-центре клиента, а не только как национальная облачная программа.",
-        "source_ids": [
-          "AW1202-024",
-          "AW1208-025",
-          "AW1122-026"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "source_ids": []
       },
       "cooperation": {
         "participants": "облачный оператор, государственный заказчик, локальные партнёры",
@@ -2018,7 +2883,7 @@
       "srt_level": 2,
       "srt_level_name": "Пространственная организация",
       "name": "Орбитальная обработка данных (Space Edge)",
-      "description": "Космический оператор и поставщик AI-чипов передают спутниковому сервису вычислительный узел для обработки данных на орбите. Результат места - выполнение модели или первичная обработка рядом с космическим источником данных до передачи на Землю.",
+      "description": "Космический оператор передаёт вычислительному сервису орбитальную площадку для размещения обработки данных вне наземной инфраструктуры. Результат места - попытка перенести часть дата-центрового размещения на орбиту рядом с космической связностью и источниками данных.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2046,9 +2911,9 @@
         "founder",
         "investor"
       ],
-      "evidence": "Nvidia и SpaceX подготовили орбитальный AI-сервер, FCC разрешила спутники с AI-чипами SpaceX, а спутник Google уже выполнил prompt на борту [AW1201-027, AW1127-028, AW1101-029].",
+      "evidence": "The Verge сообщил, что SpaceX планирует орбитальные дата-центры как ответ на неприятие наземных дата-центров рядом с людьми [AW1227-021].",
       "confidence": "unknown",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2071,14 +2936,12 @@
         "description": "Развертывание вычислительных узлов на низкой околоземной орбите для первичной обработки данных со спутников. Это позволяет радикально снизить объем передаваемой на Землю информации и обеспечить мгновенную реакцию для систем мониторинга и связи, минуя наземные задержки."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Гипотеза получила прямое уточнение через серверы, разрешения и демонстрацию выполнения модели на спутнике.",
+        "reason": "Уточнено расширение места от бортовой обработки спутниковых данных к идее орбитальных дата-центров как инфраструктурного размещения.",
         "source_ids": [
-          "AW1201-027",
-          "AW1127-028",
-          "AW1101-029"
+          "AW1227-021"
         ]
       }
     },
@@ -2140,10 +3003,10 @@
         "description": "Создание облачных провайдеров нового поколения, которые не пытаются быть универсальными, а оптимизируют инфраструктуру под конкретные задачи: обучение LLM, биоинформатику или высокочастотный трейдинг. Они предлагают альтернативу гиперскейлерам за счет лучшей цены и специфических конфигураций железа."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
-        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "reason": "События подтверждают рынок нео-облаков и аренду AI-вычислений, но это относится к экономическому разделению труда и поставщикам вычислений, а не к пространственной организации уровня 2.",
         "source_ids": []
       }
     },
@@ -2207,15 +3070,11 @@
         "description": "Создание платформ для управления, мониторинга и координации автономных ИИ-агентов как новых единиц цифрового труда. С переходом от масштабирования моделей к эффективности вывода (inference), ИИ-агенты начинают заменять традиционные функциональные роли. Потенциал заключается в создании 'операционной системы' для цифровых сотрудников, которая интегрирует их в бизнес-процессы компаний."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено движение от одиночного агента к массовому доступу, платежным действиям и межагентному обмену данными.",
-        "source_ids": [
-          "AW1202-030",
-          "AW1113-032",
-          "AW1207-033"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "События описывают технологическую оркестрацию и маршрутизацию AI-агентов между приложениями, что относится к методам и архитектурам уровня 6, а не к социально-профессиональной структуре уровня 3.",
+        "source_ids": []
       },
       "cooperation": {
         "participants": "оператор процесса, инженер агентов, владелец риска",
@@ -2229,7 +3088,7 @@
       "srt_level": 7,
       "srt_level_name": "Институты производства знаний",
       "name": "Переподготовка инженеров под AI-native разработку",
-      "description": "Команда обучения передаёт руководителю разработки инженера, способного встроить проверку в агентный процесс. Microsoft сообщает о подготовке инженеров по моделированию угроз агентов; это конкретизирует содержание обучения.",
+      "description": "Университет, государственная инициатива или образовательная сеть передаёт студентам и работникам программы подготовки к работе в AI-среде. Результат места - институциональный канал, через который знания и навыки AI-native разработки входят в учебные и кадровые системы.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2258,9 +3117,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "Сентябрьское раскрытие: M01. Интерпретация места требует редакционной приёмки.",
-      "confidence": "unknown",
-      "last_updated": "2026-09-15",
+      "evidence": "Notre Dame получил грант на подготовку студентов к миру AI, университеты обсуждают принятие AI в преподавании, а SHRM, LinkedIn и Indeed вошли в инициативу Белого дома по AI-кадрам [AW1211-030, AW1210-032, AW1229-033].",
+      "confidence": "medium",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2283,11 +3142,15 @@
         "description": "Образовательные системы и сертификации для инженеров нового типа, чья работа заключается не в написании кода, а в архитектурном управлении ИИ-системами. Трансформация инженерных компетенций создает дефицит специалистов, умеющих работать в связке с высокоуровневой автоматизацией. Это ниша для EdTech-платформ, ориентированных на Senior+ сегмент."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "retain",
-        "status": "unchecked",
-        "reason": "События в основном описывают широкое обучение AI-навыкам и образовательные программы, но не уточняют передачу инженера, способного встроить проверку в агентный процесс разработки.",
-        "source_ids": []
+        "as_of": "2026-12-31",
+        "disposition": "change",
+        "status": "source-reviewed",
+        "reason": "Уточнено, что переподготовка инженеров и работников оформляется через университеты, HR-платформы и государственные инициативы.",
+        "source_ids": [
+          "AW1211-030",
+          "AW1210-032",
+          "AW1229-033"
+        ]
       },
       "cooperation": {
         "participants": "методист, инженер, руководитель разработки",
@@ -2301,7 +3164,7 @@
       "srt_level": 3,
       "srt_level_name": "Социально-профессиональная структура",
       "name": "Профессиональный ИИ-инструментарий для розничных трейдеров",
-      "description": "Августовская гипотеза, на 15 сентября не перепроверена. Разработка аналитических платформ, которые дают розничным игрокам возможности институциональных инвесторов через AI-ассистентов. Демократизация доступа к рынкам стирает границы между профессионалами и любителями. Потенциал в создании 'Bloomberg Terminal для масс', использующего генеративный ИИ для анализа рынков в реальном времени.",
+      "description": "Финтех-платформа передаёт розничному трейдеру AI-инструменты анализа, настройки индикаторов и создания торговых инструментов. Результат места - частичный перенос профессионального аналитического инструментария к непрофессиональному участнику рынка.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2330,9 +3193,9 @@
         "investor",
         "founder"
       ],
-      "evidence": "Августовское основание не подтверждено первичным источником в этом срезе.",
+      "evidence": "Public открывает Public Pro со встроенным AI-ассистентом, вызовом акций, индикаторами трендов и созданием торговых инструментов [AW1215-034].",
       "confidence": "unknown",
-      "last_updated": "2026-09-01",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2355,11 +3218,13 @@
         "description": "Разработка аналитических платформ, которые дают розничным игрокам возможности институциональных инвесторов через AI-ассистентов. Демократизация доступа к рынкам стирает границы между профессионалами и любителями. Потенциал в создании 'Bloomberg Terminal для масс', использующего генеративный ИИ для анализа рынков в реальном времени."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "retain",
-        "status": "unchecked",
-        "reason": "Подключение Claude к личным банковским и карточным счетам уточняет персональный финансовый ассистент, но не профессиональный инструментарий для розничного трейдинга.",
-        "source_ids": []
+        "as_of": "2026-12-31",
+        "disposition": "change",
+        "status": "source-reviewed",
+        "reason": "Августовская гипотеза получила прямое подтверждение на примере розничной торговой платформы с AI-функциями.",
+        "source_ids": [
+          "AW1215-034"
+        ]
       }
     },
     {
@@ -2421,10 +3286,10 @@
         "description": "Создание инфраструктуры для вторичного оборота акций сотрудников непубличных технологических гигантов. В условиях, когда компании вроде OpenAI откладывают IPO, сотрудникам нужны механизмы обналичивания опционов. Это формирует новый финансовый слой в профессиональной структуре, удерживающий таланты внутри закрытых экосистем."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
-        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "reason": "События касаются HR-платформ, кадровых данных и инцидента безопасности, но не вторичного оборота акций сотрудников непубличных технологических компаний.",
         "source_ids": []
       }
     },
@@ -2487,7 +3352,7 @@
         "description": "Системы защиты интеллектуальной собственности, создаваемые профессиональными сообществами (музыканты, дизайнеры) для борьбы с AI-мошенничеством. В отсутствие быстрого госрегулирования, сообщества внедряют собственные протоколы подтверждения 'человеческого' происхождения контента. Это создает рынок инструментов для цифровой криминалистики и защиты прав."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
         "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
@@ -2553,7 +3418,7 @@
         "description": "Создание специализированных кредитных продуктов и инвестиционных фондов, где вычислительные мощности (Nvidia H100/B200) выступают в качестве твердого залога. Тренд вызван трансформацией чипов из операционных расходов в стратегический финансовый актив. Это позволяет компаниям привлекать миллиардные долги для масштабирования инфраструктуры без размытия капитала."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
         "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
@@ -2565,7 +3430,7 @@
       "srt_level": 4,
       "srt_level_name": "Железные технологии",
       "name": "Независимые аппаратные стеки для AI",
-      "description": "Разработчик модели и поставщик локальных ускорителей передают заказчику AI-стек, работающий на альтернативной аппаратной базе. Результат места - модель, инфраструктура обучения, бенчмарки и кластеры, совместимые с национальными чипами.",
+      "description": "Производитель ускорителей, разработчик модели и национальная полупроводниковая база передают заказчику AI-стек, уменьшающий зависимость от доминирующих зарубежных GPU. Результат места - модели и инфраструктура, адаптированные к локальным чипам и производственным цепочкам.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2595,9 +3460,9 @@
         "founder",
         "investor"
       ],
-      "evidence": "MiniMax выпустил модель под китайские чипы, Xing 4 описана на Ascend, а Moore Threads поставила GPU для AI-кластера [AW1203-041, AW1118-043, AW1206-045].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Huawei представила Atlas 950 с моделью для помощи компаниям в использовании системы, а DeepSeek и Moonshot AI переходят на чипы Huawei вместо Nvidia [AW1221-038, AW1227-039].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2620,14 +3485,13 @@
         "description": "Разработка и внедрение программно-аппаратных комплексов, полностью независимых от западных компонентов (Nvidia/Intel). Ниша ориентирована на рынки, стремящиеся к технологическому суверенитету, прежде всего Китай и страны БРИКС. Включает в себя адаптацию существующих AI-моделей под альтернативные архитектуры чипов."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что независимость стека проявляется не только в производстве чипов, но и в адаптации моделей, инфраструктуры обучения и кластерных поставках.",
+        "reason": "Уточнена практическая связка альтернативного ускорителя, модели и перехода разработчиков на национальный аппаратный стек.",
         "source_ids": [
-          "AW1203-041",
-          "AW1118-043",
-          "AW1206-045"
+          "AW1221-038",
+          "AW1227-039"
         ]
       }
     },
@@ -2636,7 +3500,7 @@
       "srt_level": 4,
       "srt_level_name": "Железные технологии",
       "name": "Специализированные чипы для инференса",
-      "description": "Производитель специализированного AI-чипа передаёт оператору модели ускоритель, оптимизированный под отдельные классы вычислений и снижение стоимости эксплуатации. Результат места - замена или дополнение универсальных GPU специализированной архитектурой.",
+      "description": "Производитель специализированных чипов передаёт разработчику робототехники вычислительную основу, рассчитанную на физические AI-системы. Результат места - специализированный ускоритель или чиповый контур для классов инференса в роботах.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2665,9 +3529,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "Amazon купила Decart для повышения эффективности Trainium, Q.ANT разрабатывает световой AI-чип, а Google представила новые специализированные TPU [AW1125-046, AW1127-047, AW1111-048].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Renesas и Atom договорились разрабатывать чипы для гуманоидных роботов [AW1224-041].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2690,14 +3554,12 @@
         "description": "Переход от универсальных GPU к узкоспециализированным ASIC-чипам, оптимизированным исключительно под выполнение (inference) конкретных архитектур, таких как Transformer. Это позволяет радикально снизить энергопотребление и стоимость эксплуатации AI-моделей в продакшене. Потенциал заключается в замене дорогостоящих решений Nvidia на более эффективные нишевые продукты."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что специализация идёт через собственные TPU, Trainium и фотонные вычисления, хотя не все события ограничены инференсом.",
+        "reason": "Уточнено приложение специализированных AI-чипов к гуманоидной робототехнике.",
         "source_ids": [
-          "AW1125-046",
-          "AW1127-047",
-          "AW1111-048"
+          "AW1224-041"
         ]
       }
     },
@@ -2706,7 +3568,7 @@
       "srt_level": 4,
       "srt_level_name": "Железные технологии",
       "name": "Оптимизация цепочек поставок HBM-памяти",
-      "description": "Августовская гипотеза, на 15 сентября не перепроверена. Решение критического дефицита памяти высокой пропускной способности (HBM), которая является узким местом в производстве современных AI-ускорителей. Возможности включают создание новых методов упаковки (packaging), альтернативных технологий памяти или логистических платформ для перераспределения дефицитных компонентов между производителями.",
+      "description": "Поставщики памяти и потребители микросхем передают друг другу дефицитный ресурс через конкурирующие цепочки AI, автомобилей, игр и потребительской электроники. Результат места - узкое место аппаратного стека, где спрос AI-ЦОД меняет цены и доступность вне AI-отрасли.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2735,9 +3597,9 @@
         "executive",
         "researcher"
       ],
-      "evidence": "Августовское основание не подтверждено первичным источником в этом срезе.",
-      "confidence": "unknown",
-      "last_updated": "2026-09-01",
+      "evidence": "Ars Technica связал дефицит памяти из-за AI-ЦОД с ростом стоимости автомобилей, а Bloomberg описал подорожание видеоигр из-за дефицита memory chips [AW1212-042, AW1223-045].",
+      "confidence": "medium",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2760,11 +3622,14 @@
         "description": "Решение критического дефицита памяти высокой пропускной способности (HBM), которая является узким местом в производстве современных AI-ускорителей. Возможности включают создание новых методов упаковки (packaging), альтернативных технологий памяти или логистических платформ для перераспределения дефицитных компонентов между производителями."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "retain",
-        "status": "unchecked",
-        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
-        "source_ids": []
+        "as_of": "2026-12-31",
+        "disposition": "change",
+        "status": "source-reviewed",
+        "reason": "Уточнено, что дефицит памяти проявляется как межотраслевая конкуренция за компоненты, а не только как проблема производителей AI-ускорителей.",
+        "source_ids": [
+          "AW1212-042",
+          "AW1223-045"
+        ]
       }
     },
     {
@@ -2772,7 +3637,7 @@
       "srt_level": 4,
       "srt_level_name": "Железные технологии",
       "name": "Робототехника как сервис (RHaaS)",
-      "description": "Поставщик робототехники передаёт домохозяйству или бизнесу физическую функцию, выполняемую роботом, дроном или гуманоидной системой. Результат места - использование роботизированного действия как сервиса или устройства с AI-стеком, а не только покупка промышленного оборудования.",
+      "description": "Поставщик робототехники передаёт бизнесу или домохозяйству физическое действие: доставку, установку панелей, манипуляцию рукой или гуманоидную функцию. Результат места - роботизированное действие как сервисный или коммерческий слой поверх AI-стека и устройства.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2802,9 +3667,9 @@
         "investor",
         "executive"
       ],
-      "evidence": "MIT Technology Review описал сервис уборки гуманоидным роботом, Ring запускает охранный дрон и корпоративного робота, а Apple готовит домашнего робота [AW1108-050, AW1111-051, AW1108-053].",
+      "evidence": "Amazon снова разворачивает доставочных роботов, роботы устанавливают солнечные панели с человеком, а Ash управляет реальной роботизированной рукой на Jetson [AW1214-047, AW1229-046, AW1219-050].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2827,14 +3692,14 @@
         "description": "Бизнес-модель предоставления физических роботов (гуманоидов, складских систем) в аренду с предустановленным AI-стеком. Инвесторы активно ищут 'физическое воплощение AI', что делает компании-производители роботов новыми фаворитами фондового рынка. Модель позволяет клиентам автоматизировать процессы без капитальных затрат на покупку дорогого железа."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено смещение к бытовым и охранным сценариям, где клиент получает физическую функцию робота.",
+        "reason": "Уточнён спектр физических функций: доставка, строительство энергетики и манипуляция в реальной среде.",
         "source_ids": [
-          "AW1108-050",
-          "AW1111-051",
-          "AW1108-053"
+          "AW1214-047",
+          "AW1229-046",
+          "AW1219-050"
         ]
       }
     },
@@ -2896,15 +3761,11 @@
         "description": "Создание инвестиционных холдингов для выкупа традиционных сервисных бизнесов с целью их радикальной трансформации через ИИ. Модель предполагает замену значительной части человеческого труда автоматизированными агентами, что кратно увеличивает маржинальность. Потенциал заключается в консолидации фрагментированных рынков услуг под единым технологическим стеком."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено, что roll-up может идти через покупку зрелых компаний, медицинский сервис и голосовой канал продаж.",
-        "source_ids": [
-          "AW1201-054",
-          "AW1111-056",
-          "AW1117-057"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "source_ids": []
       },
       "cooperation": {
         "participants": "оператор сервиса, интегратор, владелец процесса",
@@ -2918,7 +3779,7 @@
       "srt_level": 5,
       "srt_level_name": "Разделение труда между фирмами",
       "name": "Контроль качества и аудит данных для ИИ",
-      "description": "Владелец качества данных передаёт разработчику модели проверенные наборы, происхождение данных и повторяемые тесты поведения. Результат места - решение о пригодности данных или модели для обучения, выпуска и применения в домене.",
+      "description": "Владелец качества данных или поставщик датасета передаёт разработчику модели происхождение, открытость, проверку дублей и признаки скрытых свойств данных. Результат места - решение о пригодности данных для обучения, оценки или доменного анализа.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -2946,9 +3807,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "Китайская полиция выявила проблемы происхождения и разметки данных, Humyn Labs поставляет обучающие данные для робототехники, а Closed-Loop Agent Evaluation описывает повторяемую оценку агентов после запуска [AW1206-058, AW1118-059, AW1106-062].",
+      "evidence": "Новый метод ищет дубли в фармаконадзоре, Nvidia раскрывает открытые данные за Nemotron, а Google мог приостановить работу с разметчиком Mercor [AW1218-051, AW1212-052, AW1213-053].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -2971,14 +3832,14 @@
         "description": "Специализированные платформы для верификации, очистки и разметки данных, выделяемые в отдельный слой AI-стека. С ростом сложности моделей компании перестают справляться с качеством данных инхаус и передают эту функцию узким специалистам. Это критическое звено для предотвращения деградации моделей и обеспечения их безопасности."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что контроль качества охватывает происхождение данных, поставку обучающих наборов и замкнутую оценку поведения агентов.",
+        "reason": "Уточнены практики контроля: поиск дублей, раскрытие происхождения обучающих данных и доверие к поставщику разметки.",
         "source_ids": [
-          "AW1206-058",
-          "AW1118-059",
-          "AW1106-062"
+          "AW1218-051",
+          "AW1212-052",
+          "AW1213-053"
         ]
       },
       "cooperation": {
@@ -2993,7 +3854,7 @@
       "srt_level": 5,
       "srt_level_name": "Разделение труда между фирмами",
       "name": "Финансовые инструменты под залог вычислений",
-      "description": "Августовская гипотеза, на 15 сентября не перепроверена. Создание финансовых продуктов, где базовым активом выступают GPU-кластеры и долгосрочные контракты на аренду мощностей. Это позволяет специализированным провайдерам (неооблакам) привлекать ликвидность в обход традиционных банковских ограничений. Рынок формируется как ответ на капиталоемкость физической инфраструктуры ИИ.",
+      "description": "Поставщик AI-чипов передаёт крупному покупателю вычислительное оборудование вместе с отсрочкой оплаты. Результат места - финансовая связка поставки чипов и будущего денежного потока покупателя.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3021,9 +3882,9 @@
         "investor",
         "executive"
       ],
-      "evidence": "Августовское основание не подтверждено первичным источником в этом срезе.",
+      "evidence": "FT сообщил, что Nvidia дала Amazon условия «купить сейчас, заплатить позже» по AI-чипам, а Meta также получила щедрые условия оплаты [AW1215-055].",
       "confidence": "unknown",
-      "last_updated": "2026-09-01",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3046,11 +3907,13 @@
         "description": "Создание финансовых продуктов, где базовым активом выступают GPU-кластеры и долгосрочные контракты на аренду мощностей. Это позволяет специализированным провайдерам (неооблакам) привлекать ликвидность в обход традиционных банковских ограничений. Рынок формируется как ответ на капиталоемкость физической инфраструктуры ИИ."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "retain",
-        "status": "unchecked",
-        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
-        "source_ids": []
+        "as_of": "2026-12-31",
+        "disposition": "change",
+        "status": "source-reviewed",
+        "reason": "Уточнено, что финансирование AI-инфраструктуры может встраиваться прямо в условия поставки чипов.",
+        "source_ids": [
+          "AW1215-055"
+        ]
       }
     },
     {
@@ -3112,15 +3975,11 @@
         "description": "Разработка систем автоматизированного учета и распределения вознаграждений за использование контента в обучении ИИ. В условиях конфликтов между платформами (Reddit) и правообладателями (Spotify), рынку требуются прозрачные посредники. Это создает новую нишу 'цифровых коллекторов', управляющих правами на данные в масштабе интернета."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено, что протоколы роялти формируются через платформенные правила демонетизации, удаления и жалоб на имитацию голоса.",
-        "source_ids": [
-          "AW1206-063",
-          "AW1206-064",
-          "AW1205-065"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "source_ids": []
       }
     },
     {
@@ -3128,7 +3987,7 @@
       "srt_level": 5,
       "srt_level_name": "Разделение труда между фирмами",
       "name": "Управление капиталом в цепочках поставок",
-      "description": "Стратегический инвестор или покупатель передаёт цепочке AI-поставок капитал, контроль или доступ к ключевому поставщику. Результат места - финансовая связка, которая закрепляет поставки чипов, связности, вычислений или партнёрскую лояльность.",
+      "description": "Стратегический поставщик передаёт AI-стартапам капитал, а взамен закрепляет доступ, влияние и лояльность в цепочке AI-поставок. Результат места - инвестиционная сеть вокруг чипов, лабораторий, робототехники и вычислений.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3158,9 +4017,9 @@
         "executive",
         "investor"
       ],
-      "evidence": "Marvell покупает Lumentum для AI-связности, TSMC инвестирует в Anthropic и OpenAI, а Nvidia описывает регулярную оценку десятков инвестиций [AW1102-066, AW1115-068, AW1205-069].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "TechCrunch сообщил, что Nvidia с 2023 года инвестировала более чем в 100 AI-стартапов, включая AI-лаборатории и робототехнику [AW1229-056, AW1231-057].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3183,14 +4042,13 @@
         "description": "Стратегическое управление долями в компаниях-поставщиках для обеспечения гарантированного доступа к ресурсам (чипам, логистике). Компании используют акционерный капитал как инструмент управления спросом и лояльностью партнеров. Это новая форма вертикальной интеграции, где контроль осуществляется через финансы, а не прямое владение активами."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что управление цепочкой идёт через M&A, миноритарные инвестиции и системный отбор сделок поставщиками AI-инфраструктуры.",
+        "reason": "Уточнён масштаб роли Nvidia как капитального оркестратора AI-цепочки.",
         "source_ids": [
-          "AW1102-066",
-          "AW1115-068",
-          "AW1205-069"
+          "AW1229-056",
+          "AW1231-057"
         ]
       }
     },
@@ -3199,7 +4057,7 @@
       "srt_level": 6,
       "srt_level_name": "Технологии производства знаний",
       "name": "Сервисы структурной верификации AI-агентов",
-      "description": "Независимый проверяющий передаёт разработчику AI-системы воспроизводимую проверку заявлений о безопасности, приватности и границах поведения агента. Результат места - отчёт или бенчмарк, показывающий, где агент раскрывает контекст, усиливает атаку или нарушает доменные ограничения.",
+      "description": "Исследователь, разработчик guardrail или проверяющий передаёт создателю AI-системы воспроизводимую проверку поведения агента, модели или AI-сгенерированного кода. Результат места - отчёт, ограничение или детектор, показывающий риск действия до его исполнения или скрытую модификацию поведения.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3229,9 +4087,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "Работа о privacy sniffing выявляет утечку приватного контекста через действия веб-агентов, FT сообщает о проверках защиты OpenAI и Anthropic, а Amazon описывает AI-агентов хакеров, использовавших 0-day [AW1123-070, AW1205-071, AW1128-073].",
+      "evidence": "NebulaGuard проверяет риск действий мобильных GUI-агентов, OpenAI тестирует EIM-1 при более жёстких условиях, а Unveil ищет скрытое удаление отказов в open-weight моделях [AW1218-058, AW1227-061, AW1231-062].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3254,14 +4112,14 @@
         "description": "Разработка протоколов внешней оценки и алгоритмического контроля для автономных систем. В условиях, когда традиционные «песочницы» не справляются с предсказанием действий агентов, возникает острая потребность в математически доказуемой безопасности и защите от обхода фильтров. Это критически важно для внедрения ИИ в банковский и государственный секторы."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что структурная проверка включает приватность, устойчивость лабораторий и опасные кибердействия агентов.",
+        "reason": "Уточнены объекты структурной проверки: мобильные агенты, экспериментальные модели с доступом к интернету и модифицированные open-weight модели.",
         "source_ids": [
-          "AW1123-070",
-          "AW1205-071",
-          "AW1128-073"
+          "AW1218-058",
+          "AW1227-061",
+          "AW1231-062"
         ]
       },
       "cooperation": {
@@ -3276,7 +4134,7 @@
       "srt_level": 6,
       "srt_level_name": "Технологии производства знаний",
       "name": "Специализированные агенты физического мира",
-      "description": "Инженер или оператор передаёт физическому агенту задачу, где рекомендация связана с действием в лаборатории, транспорте, робототехнике или проектировании. Результат места - проверяемое действие в реальной или симулированной физической среде с возможностью аудита.",
+      "description": "Инженер, оператор или исследователь передаёт физическому агенту задачу навигации, манипуляции, картирования или оборонного действия в реальной либо симулированной среде. Результат места - проверяемая связь между моделью мира, обучением движения и физическим исполнением.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3305,9 +4163,9 @@
         "executive",
         "investor"
       ],
-      "evidence": "Агенты провели автономные эксперименты с рентгеном, Uber, Nuro и Lucid тестируют роботакси без водителя безопасности, а RoboBuilder проверяет агентов в физическом проектировании роботов [AW1111-075, AW1124-077, AW1120-079].",
+      "evidence": "Greyshark-дроны закупаются для защиты кабелей, Ash управляет реальной роботизированной рукой после обучения в симуляции, а Niantic Spatial представила Vega для 3D-карт реального мира [AW1226-063, AW1221-064, AW1210-067].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3330,14 +4188,14 @@
         "description": "Создание ИИ-систем, интегрированных с физическими датчиками для узких доменов, таких как метеорология, навигация и промышленная автоматизация. Эти агенты не просто генерируют текст, а производят знания о физических процессах и управляют ими в реальном времени. Высокий потенциал для замены традиционных аналитических систем в логистике и энергетике."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что место охватывает научные инструменты, автономный транспорт и проектирование физического робота.",
+        "reason": "Уточнены физические домены применения агентов: подводная оборона, роботная манипуляция и машинное картирование пространства.",
         "source_ids": [
-          "AW1111-075",
-          "AW1124-077",
-          "AW1120-079"
+          "AW1226-063",
+          "AW1221-064",
+          "AW1210-067"
         ]
       },
       "cooperation": {
@@ -3406,10 +4264,10 @@
         "description": "Решения для контроля трансграничных потоков данных и предотвращения использования национальных знаний для обучения ИИ геополитических конкурентов. Включает в себя технологии «чистых комнат» для данных и аудита обучающих выборок на предмет утечки чувствительной информации. Актуально для оборонных ведомств и крупных корпораций."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
-        "reason": "Событие про Maple подтверждает защиту пользовательских данных от доступа поставщика, но не уточняет контроль трансграничных потоков, национальных знаний или обучающих выборок.",
+        "reason": "События говорят о рисках утечки и хранении чувствительных данных, но не уточняют суверенную платформу, чистую комнату или механизм контроля трансграничного обучения.",
         "source_ids": []
       }
     },
@@ -3418,7 +4276,7 @@
       "srt_level": 4,
       "srt_level_name": "Железные технологии",
       "name": "Интерфейсы высокоскоростного ввода знаний",
-      "description": "Производитель интерфейса передаёт специалисту способ быстрее вводить знания, намерения или контекст в AI-систему. Результат места - голосовой, носимый, жестовый или нейроинтерфейс для управления агентом и передачи экспертного состояния.",
+      "description": "Производитель интерфейса или модели передаёт пользователю канал ввода голоса, аудио, видео или носимого контекста в AI-систему. Результат места - более быстрый способ передать намерение, сенсорное состояние или экспертный контекст агенту.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3446,9 +4304,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "ChatGPT получил Live Dictation, Aina разрабатывает кольцо для управления AI-агентом, а Paradromics использует Nvidia для обработки мозговых данных [AW1119-081, AW1105-083, AW1123-084].",
+      "evidence": "Skydive управляет компьютером голосом, GPT-6.3 Astra нативно воспринимает аудио и видео, а QVAC TranscribePsy2 распознаёт речь от телефона до GPU [AW1222-070, AW1214-071, AW1210-072].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3471,14 +4329,14 @@
         "description": "Разработка новых способов взаимодействия человека и машины, таких как нейроинтерфейсы, жестовый ввод и системы контекстуального захвата мыслей. Цель — радикально ускорить передачу экспертных знаний в агентные системы, минуя ограничения клавиатуры и голоса. Это превращает ИИ в естественное расширение когнитивных способностей специалиста."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что место включает голосовую диктовку, носимый контроллер агента и обработку мозговых данных.",
+        "reason": "Уточнено, что интерфейсный слой смещается от текстового ввода к голосовому управлению и нативному аудио-видео восприятию.",
         "source_ids": [
-          "AW1119-081",
-          "AW1105-083",
-          "AW1123-084"
+          "AW1222-070",
+          "AW1214-071",
+          "AW1210-072"
         ]
       }
     },
@@ -3487,7 +4345,7 @@
       "srt_level": 6,
       "srt_level_name": "Технологии производства знаний",
       "name": "Платформы оптимизации юнит-экономики ИИ",
-      "description": "Платформа оптимизации передаёт владельцу AI-нагрузки расчёт стоимости результата и способы снизить задержку, вызовы больших моделей и избыточное потребление. Результат места - управляемая экономика агентной задачи, а не только учёт токенов.",
+      "description": "Платформа оптимизации или метод инференса передаёт владельцу AI-нагрузки способы управлять стоимостью ответа, энергией, кэшем и выбором вычислений. Результат места - экономика агентной задачи, где считаются не только токены, но и энергия, задержка и структура контекста.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3517,9 +4375,9 @@
         "investor",
         "founder"
       ],
-      "evidence": "MIT Technology Review предложил считать результат агентной задачи, AnyS снижает стоимость решений в агентных процессах, а Inco использует AI-агентов, чтобы делать другой AI быстрее и дешевле [AW1104-085, AW1120-086, AW1208-088].",
+      "evidence": "Расходы на модели OpenAI и Anthropic вынуждают Perplexity и Harvey менять работу, Neuralwatt обещает больше инференса без дополнительной энергии, а Frames выделяет кэш подсказок как фактор стоимости агента [AW1222-075, AW1215-077, AW1217-079].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3542,14 +4400,14 @@
         "description": "Инструменты для управления стоимостью API, прогнозирования операционных затрат на инференс и автоматизации монетизации закрытых моделей. Помогают стартапам и корпорациям перейти от стратегии «рост любой ценой» к операционной устойчивости. Включает динамическое ценообразование в зависимости от сложности запроса и ценности генерируемого знания."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено смещение от подсчёта токенов к стоимости результата, маршрутизации решений и ускорению инференса.",
+        "reason": "Уточнены новые рычаги unit economics: замена модели, энергоэффективность инференса и управление prompt cache.",
         "source_ids": [
-          "AW1104-085",
-          "AW1120-086",
-          "AW1208-088"
+          "AW1222-075",
+          "AW1215-077",
+          "AW1217-079"
         ]
       },
       "cooperation": {
@@ -3564,7 +4422,7 @@
       "srt_level": 6,
       "srt_level_name": "Технологии производства знаний",
       "name": "AI-методы математического доказательства",
-      "description": "Математик или инженер передаёт AI-системе поиск доказательства, а формальная система вроде Lean передаёт проверку его корректности. Результат места - новый способ получать и проверять математическое и программное знание, где доказательство сначала находит машина.",
+      "description": "Математик, AI-система и формальная среда передают сообществу найденное или проверенное доказательство вместе с аудитом его семантической верности. Результат места - машинный поиск и формальная проверка математического знания, требующие отдельной проверки смысла.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3590,9 +4448,9 @@
         "researcher",
         "founder"
       ],
-      "evidence": "Математик Anthropic заявил о доказательстве гипотезы Римана с помощью Claude, Ars Technica оценивает его как прочное, HumanLean проверяет AI-решения задач, FT призывает математиков входить в поле машинных доказательств [AW1120-716, AW1127-717, AW1205-718, AW1206-719].",
+      "evidence": "OpenAI заявила о решении задачи Millennium Prize, arXiv-аудит проверяет смысл Lean-формализации теоремы Ферма, а другой препринт дал Lean 4-доказательство циклического неравенства [AW1220-080, AW1214-081, AW1229-084].",
       "confidence": "medium",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-12",
       "baseline_assessment": {
         "as_of": "2026-12-10",
@@ -3615,15 +4473,14 @@
         "description": "Математик или инженер передаёт AI-системе поиск доказательства, а формальная система вроде Lean передаёт проверку его корректности. Результат места - новый способ получать и проверять математическое и программное знание, где доказательство сначала находит машина."
       },
       "review": {
-        "as_of": "2026-12-10",
-        "disposition": "new",
+        "as_of": "2026-12-31",
+        "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Новое место: введено после уточнения определения уровня 6 (10.12.2026), основание по событиям AIwatcher.",
+        "reason": "Уточнено, что AI-доказательство требует не только формальной корректности, но и семантического аудита соответствия исходной математике.",
         "source_ids": [
-          "AW1120-716",
-          "AW1127-717",
-          "AW1205-718",
-          "AW1206-719"
+          "AW1220-080",
+          "AW1214-081",
+          "AW1229-084"
         ]
       },
       "cooperation": {
@@ -3638,7 +4495,7 @@
       "srt_level": 6,
       "srt_level_name": "Технологии производства знаний",
       "name": "Симуляция и in silico эксперимент как метод",
-      "description": "Исследователь передаёт модели или симулятору часть эксперимента: предсказание структуры, виртуальную клетку или контролируемый опыт в симуляции. Результат места - новый способ наблюдать и проверять гипотезы до или вместо физического эксперимента.",
+      "description": "Исследователь передаёт модели, агенту или симулятору часть эксперимента в лекарственном дизайне, геномике, материалах или физической симуляции. Результат места - вычислительная проверка гипотез и проектирование объектов до физического эксперимента.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3666,9 +4523,9 @@
         "researcher",
         "founder"
       ],
-      "evidence": "AlphaFold помог переработать белки редактирования генов, Google DeepMind, Meta и Isomorphic финансируют модель «виртуальной клетки», LLM-агенты проводят контролируемые эксперименты в симуляциях [AW0725-720, AW1007-715, AW0826-721].",
-      "confidence": "medium",
-      "last_updated": "2026-12-10",
+      "evidence": "ScattSBDD улучшает виртуальное проектирование лекарств, BG-AGT оркестрирует бактериальную геномику естественным языком, а MuJoCo-метод даёт устойчивые градиенты физической симуляции [AW1230-085, AW1224-086, AW1219-089].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-12",
       "baseline_assessment": {
         "as_of": "2026-12-10",
@@ -3691,14 +4548,14 @@
         "description": "Исследователь передаёт модели или симулятору часть эксперимента: предсказание структуры, виртуальную клетку или контролируемый опыт в симуляции. Результат места - новый способ наблюдать и проверять гипотезы до или вместо физического эксперимента."
       },
       "review": {
-        "as_of": "2026-12-10",
-        "disposition": "new",
+        "as_of": "2026-12-31",
+        "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Новое место: введено после уточнения определения уровня 6 (10.12.2026), основание по событиям AIwatcher.",
+        "reason": "Уточнены домены in silico эксперимента: молекулы, бактериальная геномика и дифференцируемая физическая симуляция.",
         "source_ids": [
-          "AW0725-720",
-          "AW1007-715",
-          "AW0826-721"
+          "AW1230-085",
+          "AW1224-086",
+          "AW1219-089"
         ]
       },
       "cooperation": {
@@ -3713,7 +4570,7 @@
       "srt_level": 6,
       "srt_level_name": "Технологии производства знаний",
       "name": "Методы воспроизводимого измерения AI-систем",
-      "description": "Исследовательская группа или институт оценки передаёт сообществу методику, по которой результат бенчмарка или эксперимента можно повторить. Результат места - измерение, которому можно доверять: с зафиксированными данными, запросами, кодом и статистикой.",
+      "description": "Исследовательская группа передаёт сообществу методику измерения AI-систем, которая выявляет обходные пути, калибрует риск и проверяет агентов в реалистичных условиях. Результат места - бенчмарк или эксперимент, которому можно доверять при повторной проверке.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3740,9 +4597,9 @@
         "researcher",
         "executive"
       ],
-      "evidence": "UK AISI и EvalEval делают результаты бенчмарков воспроизводимыми, на arXiv опубликованы аудит воспроизводимости радиологического бенчмарка и ReproBridge для артефактов ML-исследований [AW0925-722, AW0731-723, AW1107-724].",
-      "confidence": "medium",
-      "last_updated": "2026-12-10",
+      "evidence": "Работы выявляют недовыявление управляемости цепочек рассуждений, обход видеомоделей через артефакты сжатия и предлагают Agent Arena как рандомизированные испытания агентов [AW1223-090, AW1213-092, AW1218-094].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-12",
       "baseline_assessment": {
         "as_of": "2026-12-10",
@@ -3765,14 +4622,14 @@
         "description": "Исследовательская группа или институт оценки передаёт сообществу методику, по которой результат бенчмарка или эксперимента можно повторить. Результат места - измерение, которому можно доверять: с зафиксированными данными, запросами, кодом и статистикой."
       },
       "review": {
-        "as_of": "2026-12-10",
-        "disposition": "new",
+        "as_of": "2026-12-31",
+        "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Новое место: введено после уточнения определения уровня 6 (10.12.2026), основание по событиям AIwatcher.",
+        "reason": "Уточнено, что воспроизводимое измерение должно ловить скрытые shortcut-решения и проверять агентов через экспериментальный дизайн.",
         "source_ids": [
-          "AW0925-722",
-          "AW0731-723",
-          "AW1107-724"
+          "AW1223-090",
+          "AW1213-092",
+          "AW1218-094"
         ]
       },
       "cooperation": {
@@ -3787,7 +4644,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "Сервисы сертификации и маркировки AI-контента",
-      "description": "Платформа или сертифицирующий сервис передаёт модератору и пользователю метку происхождения, возрастной рейтинг или правило допуска AI-контента. Результат места - решение о рекомендации, ограничении, жалобе или блокировке контента.",
+      "description": "Платформа маркировки или детектор передаёт модератору, пользователю и регуляторному контуру сведения о происхождении AI-созданного или AI-отредактированного контента. Результат места - решение о доверии, ограничении, жалобе или проверке медиа и текста.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3816,9 +4673,9 @@
         "founder",
         "executive"
       ],
-      "evidence": "Meta ограничивает немаркированный реалистичный AI-контент в рекомендациях, Apple вводит 18+ для AI-компаньонов с романтическим контентом, а Nexus Mods требует раскрывать использование AI [AW1202-090, AW1103-092, AW1104-094].",
+      "evidence": "Google SynthID Detector начал проверять C2PA-метаданные, а препринт проверил водяные знаки AI-текста на старых эссе и коде [AW1214-095, AW1221-098].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3841,14 +4698,13 @@
         "description": "Разработка систем автоматического внедрения и верификации водяных знаков (C2PA и аналоги) для медиа-холдингов и платформ. В условиях обязательного регулирования ЕС и США, бизнесу требуются инструменты для подтверждения происхождения контента и защиты от штрафов. Это создает рынок для независимых аудиторов и провайдеров технических меток."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что маркировка влияет на рекомендации, возрастной допуск и публикацию пользовательского контента.",
+        "reason": "Уточнено соединение водяных знаков, C2PA-учётных данных и аудита правил детекции.",
         "source_ids": [
-          "AW1202-090",
-          "AW1103-092",
-          "AW1104-094"
+          "AW1214-095",
+          "AW1221-098"
         ]
       }
     },
@@ -3857,7 +4713,7 @@
       "srt_level": 7,
       "srt_level_name": "Институты производства знаний",
       "name": "Платформы лицензирования данных для обучения AI",
-      "description": "Правообладатель или лицензирующая платформа передаёт разработчику AI разрешённый корпус данных и условия его использования. Результат места - легальный доступ к материалам для ответов, обучения или работы модели вместо неразрешённого использования.",
+      "description": "Правообладатель или суд передаёт разработчику AI границы допустимого использования новостного и издательского контента. Результат места - принуждение к лицензированию, запрету или удалению моделей, обученных на спорных данных.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3886,9 +4742,9 @@
         "investor",
         "founder"
       ],
-      "evidence": "Apple заключила партнёрства с новостными издателями для Siri, музыкальные издатели подали иск к AI-платформе, а New York Times подала иск из-за использования статей для Grok [AW1130-095, AW1108-096, AW1208-097].",
+      "evidence": "New York Times требует остановить использование её новостей Grok и уничтожить модели, обученные на её статьях, а судебные документы Meta фиксируют риск увода трафика от издателей [AW1214-099, AW1224-101].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3911,14 +4767,13 @@
         "description": "Создание легальных шлюзов между правообладателями (музыкальные лейблы, издательства) и разработчиками LLM. После исков Sony и Warner, рынок требует прозрачных механизмов отчислений за использование авторского контента в обучающих выборках. Это ниша для создания 'Spotify для датасетов'."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что клиринговая функция проявляется через коммерческие лицензии и судебное давление по неразрешённым корпусам.",
+        "reason": "Уточнено, что лицензирование данных для AI связано не только с обучением, но и с трафиком, ответами и требованием уничтожения моделей.",
         "source_ids": [
-          "AW1130-095",
-          "AW1108-096",
-          "AW1208-097"
+          "AW1214-099",
+          "AW1224-101"
         ]
       }
     },
@@ -3927,7 +4782,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "Инфраструктура суверенного и оборонного AI",
-      "description": "Оборонный или государственный заказчик передаёт защищённому AI-поставщику задачу анализа, управления или боевого применения в закрытом контуре. Результат места - суверенная AI-инфраструктура для поля боя, безопасности или критических государственных данных.",
+      "description": "Оборонное ведомство или государственный контур безопасности передаёт защищённому AI-поставщику задачи анализа боевого опыта, киберзащиты или автономного применения. Результат места - AI-инфраструктура для закрытых сетей, обороны и национальной безопасности.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -3956,9 +4811,9 @@
         "executive",
         "researcher"
       ],
-      "evidence": "Польша заключила оборонный AI-контракт с Palantir, Saab испытала боевой AI на Gripen E, а Reuters сообщило о взломе облачной платформы ВВС США Cloud One [AW1127-098, AW1103-099, AW1127-100].",
-      "confidence": "unknown",
-      "last_updated": "2026-12-09",
+      "evidence": "Минобороны Британии работает с Valarian над уроками Украины, США подписали меморандум об AI-защите федеральных сетей, а Ирландия включила AI-кибератаки в главные угрозы [AW1220-102, AW1212-103, AW1217-105].",
+      "confidence": "medium",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -3981,14 +4836,14 @@
         "description": "Разработка изолированных программно-аппаратных комплексов для работы с AI в закрытых государственных контурах. Спрос продиктован милитаризацией технологий и требованиями NSA/NATO по защите критических моделей от внешнего вмешательства. Включает в себя локальные LLM с гарантированным отсутствием утечек."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что место охватывает оборонную аналитику, боевые испытания и защищённые облака, уязвимость которых становится отдельным риском.",
+        "reason": "Уточнены направления суверенного оборонного AI: анализ войны, киберзащита федеральных сетей и национальная оценка AI-угроз.",
         "source_ids": [
-          "AW1127-098",
-          "AW1103-099",
-          "AW1127-100"
+          "AW1220-102",
+          "AW1212-103",
+          "AW1217-105"
         ]
       }
     },
@@ -3997,7 +4852,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "Аудит системных рисков финансовых AI-агентов",
-      "description": "Аудитор или регуляторный проверяющий передаёт финансовой организации оценку корректности, мандатного соответствия и системного риска AI-агентов. Результат места - проверка того, можно ли доверять агенту в отчётности, инвестиционном анализе или банковском процессе.",
+      "description": "Банк, аудитор или исследователь передаёт финансовой организации оценку ответственности и корректности AI-агента, работающего с деньгами или инвестиционным советом. Результат места - решение, можно ли доверить агенту доступ к счёту, портфелю или финансовому выводу.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4026,9 +4881,9 @@
         "investor",
         "executive"
       ],
-      "evidence": "KPMG использовала AI-агентов при проверке финансовой отчётности, FT описала AI как угрозу для финансовых систем, а BuySideFlow проверяет инвестиционных агентов на корректность во времени [AW1118-103, AW1201-104, AW1111-105].",
+      "evidence": "Крупные банки предупреждают клиентов о рисках доступа AI-агентов к счетам, а препринт аудирует финансового AI-советника на чувствительность к бенчмарку [AW1217-107, AW1221-108].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4051,14 +4906,13 @@
         "description": "Специализированные услуги по стресс-тестированию и мониторингу автономных торговых и аналитических систем. Регуляторы (SEC, FSB) начинают рассматривать AI как источник макроэкономической нестабильности. Компании в этой нише обеспечивают комплаенс хедж-фондов перед государственными органами."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что аудит финансовых AI охватывает отчётность, системные риски и корректность инвестиционных агентов.",
+        "reason": "Уточнены два контура риска: пользовательская ответственность за агентный доступ к деньгам и методическая проверка финансового совета.",
         "source_ids": [
-          "AW1118-103",
-          "AW1201-104",
-          "AW1111-105"
+          "AW1217-107",
+          "AW1221-108"
         ]
       }
     },
@@ -4121,15 +4975,11 @@
         "description": "Автоматизированные юридические и технические сервисы для мониторинга и удаления дипфейков, а также несанкционированного использования голоса или образа. На фоне судебных прецедентов о персональной ответственности, возникает спрос на 'цифровое страхование' и превентивную защиту репутации."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено, что защита цифровой личности концентрируется вокруг несогласованных сексуализированных изображений и правовой защиты жертв.",
-        "source_ids": [
-          "AW1123-108",
-          "AW1207-109",
-          "AW1119-110"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "source_ids": []
       }
     },
     {
@@ -4137,7 +4987,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "ПО для контроля экспорта и KYC в AI-цепочках",
-      "description": "Поставщик чипов, облачный провайдер или комплаенс-сервис передаёт регулятору и продавцу проверку конечного пользователя, перепродажи и движения ограниченного оборудования. Результат места - решение о допустимости сделки или расследование обхода экспортного контроля.",
+      "description": "Поставщик чипов, регулятор или комплаенс-контур передаёт продавцу проверку допустимости поставки, владения и перемещения AI-ускорителей. Результат места - решение о сделке, штрафе, техническом ограничении или модели собственности, предотвращающей обход экспортного контроля.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4166,9 +5016,9 @@
         "executive",
         "founder"
       ],
-      "evidence": "Конгресс США продвигает жёсткие ограничения на AI-чипы для Китая, Malaysia и Singapore расследуют поставки Nvidia, а Jensen Huang заявил, что Nvidia не может надёжно отслеживать перепроданные чипы [AW1204-112, AW1113-113, AW1204-114].",
+      "evidence": "Nvidia предупредила о возможных штрафах по экспортному контролю, США готовят закон об ограничении доступа Китая к AI-чипам, а Nvidia хочет сохранять собственность на чипы у региональных облаков [AW1210-109, AW1228-111, AW1212-113].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4191,14 +5041,14 @@
         "description": "Системы для отслеживания конечных пользователей вычислительных мощностей и AI-серверов. В ответ на ужесточение экспортного контроля и уголовные дела за незаконный экспорт, компаниям нужны инструменты для проверки контрагентов (Know Your Customer для GPU). Это критически важно для производителей чипов и облачных провайдеров."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что слабое место контроля - не только первичная продажа, но и перепродажа, запасы, дата-центры и конечный пользователь.",
+        "reason": "Уточнены механизмы контроля: штрафной риск, законодательное ограничение и удержание собственности на чипы как KYC-инструмент.",
         "source_ids": [
-          "AW1204-112",
-          "AW1113-113",
-          "AW1204-114"
+          "AW1210-109",
+          "AW1228-111",
+          "AW1212-113"
         ]
       }
     },
@@ -4207,7 +5057,7 @@
       "srt_level": 7,
       "srt_level_name": "Институты производства знаний",
       "name": "Автономные AI-исследователи и лаборатории",
-      "description": "Лаборатория или AI-компания передаёт исследовательской группе агентную систему, которая сама ставит задачи, проводит эксперименты и пишет результаты. Результат места - новая организационная форма исследования, где часть цикла «гипотеза, эксперимент, вывод» выполняет AI.",
+      "description": "AI-лаборатория или исследовательская группа передаёт учёным агентную систему, которая генерирует гипотезы, проектирует эксперименты, настраивает модели или имитирует цикл frontier-исследования. Результат места - организационная форма, где часть научного цикла выполняется AI-исследователем.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4234,9 +5084,9 @@
         "executive",
         "investor"
       ],
-      "evidence": "OpenAI перестраивает R&D под полностью автоматизированного исследователя, Anthropic запустила Claude Science и ведёт собственную лабораторию биологических экспериментов, система FARS выпустила 166 автоматически подготовленных работ [AW0320-701, AW0701-702, AW0919-703, AW0701-704].",
+      "evidence": "FEAL вводит экзамен для агентных лабораторий, Mini-Frontier-Lab проверяет автоматизацию AI-исследований, а Anthropic выпустила более 250 гипотез Claude по геномным данным [AW1217-114, AW1213-115, AW1224-117].",
       "confidence": "medium",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-12",
       "baseline_assessment": {
         "as_of": "2026-12-10",
@@ -4259,15 +5109,14 @@
         "description": "Лаборатория или AI-компания передаёт исследовательской группе агентную систему, которая сама ставит задачи, проводит эксперименты и пишет результаты. Результат места - новая организационная форма исследования, где часть цикла «гипотеза, эксперимент, вывод» выполняет AI."
       },
       "review": {
-        "as_of": "2026-12-10",
-        "disposition": "new",
+        "as_of": "2026-12-31",
+        "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Новое место: введено после уточнения определения уровня 7 (10.12.2026), основание по событиям AIwatcher.",
+        "reason": "Уточнены оценочные и прикладные формы автономной лаборатории: экзамен, имитация цикла разработки моделей и генерация научных гипотез.",
         "source_ids": [
-          "AW0320-701",
-          "AW0701-702",
-          "AW0919-703",
-          "AW0701-704"
+          "AW1217-114",
+          "AW1213-115",
+          "AW1224-117"
         ]
       },
       "cooperation": {
@@ -4282,7 +5131,7 @@
       "srt_level": 7,
       "srt_level_name": "Институты производства знаний",
       "name": "Рецензирование и проверка научных результатов",
-      "description": "Редакция, конференция или независимая группа передаёт научному сообществу проверку заявленного результата: рецензию, повторный запуск кода или аудит доказательства. Результат места - решение, принимать ли результат как новое знание, когда поток статей с участием AI растёт быстрее, чем число рецензентов.",
+      "description": "Редакция, Area Chair, независимый проверяющий или оценочная экосистема передаёт научному сообществу проверку AI-результата, рецензии или риска. Результат места - решение, можно ли принять результат как знание при ограниченном доступе, росте AI-рецензий и перегрузке экспертов.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4307,9 +5156,9 @@
         "researcher",
         "executive"
       ],
-      "evidence": "Ars Technica пишет о перегрузке добровольного рецензирования, на arXiv предложены проверка заявлений через запуск кода и аудит AI-доказательства из материала OpenAI [AW0810-705, AW0407-706, AW0818-707].",
+      "evidence": "Исследователи жалуются на недоступность закрытых чат-ботов для проверки вреда, препринт показывает нагрузку AI-рецензий на Area Chairs, а Hugging Face картирует экосистему AI-оценок [AW1217-119, AW1222-120, AW1217-121].",
       "confidence": "medium",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-12",
       "baseline_assessment": {
         "as_of": "2026-12-10",
@@ -4332,14 +5181,14 @@
         "description": "Редакция, конференция или независимая группа передаёт научному сообществу проверку заявленного результата: рецензию, повторный запуск кода или аудит доказательства. Результат места - решение, принимать ли результат как новое знание, когда поток статей с участием AI растёт быстрее, чем число рецензентов."
       },
       "review": {
-        "as_of": "2026-12-10",
-        "disposition": "new",
+        "as_of": "2026-12-31",
+        "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Новое место: введено после уточнения определения уровня 7 (10.12.2026), основание по событиям AIwatcher.",
+        "reason": "Уточнены институциональные узкие места проверки: доступ к системам, качество AI-рецензий и открытость оценочной экосистемы.",
         "source_ids": [
-          "AW0810-705",
-          "AW0407-706",
-          "AW0818-707"
+          "AW1217-119",
+          "AW1222-120",
+          "AW1217-121"
         ]
       },
       "cooperation": {
@@ -4354,7 +5203,7 @@
       "srt_level": 7,
       "srt_level_name": "Институты производства знаний",
       "name": "Независимые венчурные лаборатории AI-науки",
-      "description": "Венчурный инвестор передаёт команде бывших исследователей крупных AI-лабораторий капитал на собственную лабораторию, которая ищет открытия в лекарствах, материалах или чипах. Результат места - новая форма частной исследовательской организации между стартапом и институтом.",
+      "description": "Венчурный инвестор или основатель передаёт независимой AI-лаборатории капитал и организационную форму для исследований моделей, физического мира или open-weight подхода. Результат места - частная исследовательская организация между стартапом, лабораторией и институтом.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4384,9 +5233,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "Discovery Loop Джеффа Дина привлекла $1,2 млрд, Periodic Labs и Lila Sciences обсуждали раунды при оценках в миллиарды долларов, CuspAI ищет материалы с помощью AI [AW0805-708, AW1202-709, AW0325-710, AW0603-711, AW0420-712].",
+      "evidence": "World Mechanics стартовала с капиталом для изучения внутренней работы нейросетей, а Mira Murati строит open-weight AI-компанию Thinking Machines [AW1210-125, AW1216-126].",
       "confidence": "medium",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-12",
       "baseline_assessment": {
         "as_of": "2026-12-10",
@@ -4409,16 +5258,13 @@
         "description": "Венчурный инвестор передаёт команде бывших исследователей крупных AI-лабораторий капитал на собственную лабораторию, которая ищет открытия в лекарствах, материалах или чипах. Результат места - новая форма частной исследовательской организации между стартапом и институтом."
       },
       "review": {
-        "as_of": "2026-12-10",
-        "disposition": "new",
+        "as_of": "2026-12-31",
+        "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Новое место: введено после уточнения определения уровня 7 (10.12.2026), основание по событиям AIwatcher.",
+        "reason": "Уточнены новые типы независимых AI-лабораторий: лаборатория интерпретации физического мира и open-weight компания.",
         "source_ids": [
-          "AW0805-708",
-          "AW1202-709",
-          "AW0325-710",
-          "AW0603-711",
-          "AW0420-712"
+          "AW1210-125",
+          "AW1216-126"
         ]
       },
       "cooperation": {
@@ -4433,7 +5279,7 @@
       "srt_level": 7,
       "srt_level_name": "Институты производства знаний",
       "name": "Фонды и гранты на AI-науку",
-      "description": "Государство, фонд или меценат передаёт исследовательским организациям целевое финансирование на научные проекты с AI. Результат места - портфель грантов и новых институтов, который задаёт, какие направления науки получат AI-инструменты первыми.",
+      "description": "Фонд передаёт исследовательским и общественным проектам грантовое финансирование на направления вокруг AI, включая здравоохранение, безопасность и цифровое образование. Результат места - портфель финансируемых AI-научных и общественных программ.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4463,9 +5309,9 @@
         "researcher",
         "investor"
       ],
-      "evidence": "Genesis Mission направила первые $5 млрд грантов на сотни AI-ориентированных научных проектов, Bernard Arnault пообещал €50 млн на институт математики, Google DeepMind, Meta и Isomorphic вложат $300 млн в проект «виртуальной клетки» Biohub [AW0724-713, AW0702-714, AW1007-715].",
-      "confidence": "medium",
-      "last_updated": "2026-12-10",
+      "evidence": "OpenAI Foundation досрочно взяла обязательства по грантам и уже распределила часть средств на здравоохранение, AI-безопасность и цифровое образование [AW1230-127].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-12",
       "baseline_assessment": {
         "as_of": "2026-12-10",
@@ -4488,14 +5334,12 @@
         "description": "Государство, фонд или меценат передаёт исследовательским организациям целевое финансирование на научные проекты с AI. Результат места - портфель грантов и новых институтов, который задаёт, какие направления науки получат AI-инструменты первыми."
       },
       "review": {
-        "as_of": "2026-12-10",
-        "disposition": "new",
+        "as_of": "2026-12-31",
+        "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Новое место: введено после уточнения определения уровня 7 (10.12.2026), основание по событиям AIwatcher.",
+        "reason": "Уточнён крупный грантовый канал финансирования AI-науки и связанных общественных направлений.",
         "source_ids": [
-          "AW0724-713",
-          "AW0702-714",
-          "AW1007-715"
+          "AW1230-127"
         ]
       },
       "cooperation": {
@@ -4510,7 +5354,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "Инфраструктура верификации и фактчекинга ИИ",
-      "description": "Инфраструктура верификации передаёт пользователю, аудитору или суду проверяемую связь между выводом модели, заявленной моделью, свидетельствами и результатами внешней проверки. Результат места - возможность воспроизвести, оспорить или подтвердить происхождение и безопасность AI-вывода.",
+      "description": "Стандартизатор, открытая платформа или исследовательская инфраструктура передаёт аудитору, пользователю или регулятору проверяемые отчёты, тесты и карту вреда AI. Результат места - возможность сопоставить выводы, инциденты и риски AI-систем с внешними свидетельствами.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4540,9 +5384,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "Anthropic разрабатывает FlashProve для проверки происхождения ответа, штаты США оспаривают заявления о проверке выводов Grok, а AI Task Force установила срок для внешних аудиторов [AW1104-119, AW1126-117, AW1204-121].",
+      "evidence": "Hugging Face предложил стандартизированную отчётность для оценок EU AI Office, сенаторы США добиваются обязательных AI-тестов через NIST, а AI Harm Map геолокализует сообщения о вреде AI [AW1210-129, AW1218-130, AW1222-131].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4565,14 +5409,14 @@
         "description": "Создание систем для подтверждения подлинности контента и точности ответов ИИ в реальном времени. В условиях кризиса доверия и провалов крупных игроков (как Google Earth), бизнес нуждается в независимых аудиторах и инструментах 'водяных знаков' нового поколения. Потенциал огромен из-за необходимости защиты корпоративной репутации от галлюцинаций и дипфейков."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что инфраструктура нужна для проверки источника ответа, заявлений о модерации и внешнего аудита AI-систем.",
+        "reason": "Уточнены элементы инфраструктуры верификации: стандартизированная отчётность, обязательное тестирование и публичная карта вреда.",
         "source_ids": [
-          "AW1104-119",
-          "AW1126-117",
-          "AW1204-121"
+          "AW1210-129",
+          "AW1218-130",
+          "AW1222-131"
         ]
       },
       "cooperation": {
@@ -4587,7 +5431,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "Этическое девелоперство дата-центров",
-      "description": "Девелопер дата-центра передаёт местному сообществу, чиновникам и регулятору прозрачный пакет обязательств по строительству, воздействию и участию жителей. Результат места - социальная лицензия на проект AI-инфраструктуры или снижение риска политической блокировки.",
+      "description": "Девелопер дата-центра передаёт местным жителям, чиновникам и регулятору пакет уступок, объяснений или физического снижения воздействия. Результат места - социальная лицензия на AI-инфраструктуру или риск её политической блокировки.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4616,9 +5460,9 @@
         "executive",
         "investor"
       ],
-      "evidence": "Meta предупредила о политической оппозиции дата-центрам, FT описала угрозу для бума дата-центров из-за враждебности к расширению отрасли, а OpenAI отказалась от NDA с публичными чиновниками и пообещала больше голоса местным жителям [AW1106-124, AW1105-123, AW1106-126].",
+      "evidence": "Американцы голосовали против дата-центров, девелоперы предлагают жителям чеки или нанимают сторонников проектов, а SpaceX строит стену вокруг Colossus на фоне жалоб о шуме [AW1221-133, AW1231-134, AW1212-137].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4641,14 +5485,14 @@
         "description": "Консалтинг и управление проектами по строительству инфраструктуры данных с учетом 'социальной лицензии'. Включает работу с местными сообществами, экологическую устойчивость и прозрачность для регуляторов. Появилось как ответ на массовые протесты и политические блокировки бюджетов на AI-инфраструктуру."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что этическое девелоперство включает прозрачность перед чиновниками, работу с сообществами и снижение политического отпора.",
+        "reason": "Уточнено, что общественный допуск к ЦОД включает прямую работу с жителями, компенсации и реакцию на локальные претензии.",
         "source_ids": [
-          "AW1106-124",
-          "AW1105-123",
-          "AW1106-126"
+          "AW1221-133",
+          "AW1231-134",
+          "AW1212-137"
         ]
       }
     },
@@ -4657,7 +5501,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "Платформы AI FinOps и контроля затрат",
-      "description": "FinOps-платформа или владелец AI-сервиса передаёт бизнесу лимиты, контур оплаты и правила доступа к дорогим AI-нагрузкам. Результат места - управляемый расход на модели, API и сложные функции без неконтролируемого роста использования.",
+      "description": "CIO, CFO или управленческая платформа передаёт бизнесу лимиты, правила и совместный контур контроля расходов на AI и облако. Результат места - управляемое потребление моделей и AI-функций без неконтролируемого роста затрат.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4686,9 +5530,9 @@
         "executive",
         "founder"
       ],
-      "evidence": "Hugging Face Hub можно оплачивать через Google Cloud, Grok Bot ограничили из-за неприемлемо высоких затрат, а Apple тестирует дневные лимиты сложных AI-запросов Siri [AW1115-127, AW1102-128, AW1117-129].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Healthcare IT News пишет о необходимости совместного управления AI- и облачными расходами CIO и CFO, а McKinsey ограничивает «бездумные» AI-расходы консультантов [AW1228-138, AW1223-139].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4711,14 +5555,13 @@
         "description": "Инструменты для глубокого анализа, прогнозирования и оптимизации расходов на AI-модели и API. Переход от хайпа к экономическому реализму заставляет компании жестко контролировать бюджеты на токены и вычислительные мощности. Потенциал в B2B секторе, где операционная эффективность становится важнее мощности модели."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что контроль затрат реализуется через облачный биллинг и лимиты использования дорогих функций.",
+        "reason": "Уточнено, что AI FinOps становится управленческой практикой между ИТ и финансами, а не только техническим биллингом.",
         "source_ids": [
-          "AW1115-127",
-          "AW1102-128",
-          "AW1117-129"
+          "AW1228-138",
+          "AW1223-139"
         ]
       }
     },
@@ -4727,7 +5570,7 @@
       "srt_level": 7,
       "srt_level_name": "Институты производства знаний",
       "name": "Управление суверенитетом данных авторов",
-      "description": "Сервис управления правами передаёт автору, издателю или владельцу страницы инструмент согласия, отказа или лицензирования использования данных в AI. Результат места - управляемый доступ к контенту, внешности или медиаматериалам для обучения и генерации.",
+      "description": "Платформа, владелец устройства или сервис управления правами передаёт автору и пользователю настройку согласия, отказа или уведомления об использовании данных для AI. Результат места - управляемый доступ к медиаматериалам, персональным данным и функциям генеративного AI.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4756,9 +5599,9 @@
         "founder",
         "researcher"
       ],
-      "evidence": "OpenAI, Google, Microsoft и Anthropic поддержали стандарт отказа от скрейпинга, Meta отказалась заставлять владельцев страниц разрешать обучение AI на связанном контенте, а актёр лицензировал своё лицо AI-стартапу [AW1101-131, AW1108-130, AW1121-133].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Adobe позволит отключать generative AI в Photoshop и Lightroom, Sony могла обучать AI на данных PlayStation до уведомления, а Chamberlain отказалась от широкой лицензии на данные для AI-обучения [AW1216-140, AW1229-141, AW1214-143].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4781,14 +5624,14 @@
         "description": "Сервисы, позволяющие создателям контента массово управлять правами на обучение ИИ (opt-out) на разных платформах. В условиях, когда Twitch, Reddit и LinkedIn вводят ограничения, возникает ниша для агрегаторов защиты авторского права и 'цифровых профсоюзов', торгующих доступом к данным."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что суверенитет автора выражается через межплатформенный opt-out, отказ от принудительных условий и лицензирование образа.",
+        "reason": "Уточнены практические формы суверенитета данных: opt-out функций, уведомление о персональных данных и пересмотр условий использования.",
         "source_ids": [
-          "AW1101-131",
-          "AW1108-130",
-          "AW1121-133"
+          "AW1216-140",
+          "AW1229-141",
+          "AW1214-143"
         ]
       }
     },
@@ -4797,7 +5640,7 @@
       "srt_level": 8,
       "srt_level_name": "Спонтанный порядок",
       "name": "Суверенные AI-стеки для госсектора",
-      "description": "Государственный заказчик передаёт ведомствам национальный AI-стек, правила контроля и стандарты применения в публичном секторе. Результат места - управляемый контур для госуслуг, регуляторной работы, измерения AI-вычислений или национальной модели.",
+      "description": "Государственный заказчик передаёт ведомствам национальный или союзный AI-стек, платформу и правила применения в публичном секторе. Результат места - управляемый контур для госуслуг, суверенных моделей и конкуренции с внешними AI-центрами.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4827,9 +5670,9 @@
         "investor",
         "researcher"
       ],
-      "evidence": "Google продлила GSA OneGov-сделку для Gemini, Великобритания связала подход к AI с контролем и суверенитетом, а Нью-Йорк подготовил сотни реформ с помощью AI [AW1118-135, AW1102-136, AW1209-137].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Британия ищет союзников для суверенных AI-моделей, США запустили AI-ассистированную паспортную систему, а Тайвань объединяет государство и бизнес вокруг AI-платформы [AW1222-144, AW1211-146, AW1221-147].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4852,14 +5695,14 @@
         "description": "Разработка закрытых, проверяемых и локализованных систем ИИ для правительств и законодательных органов. Учитывая использование ChatGPT в Конгрессе США и формирование 'цифрового железного занавеса', спрос на безопасные государственные решения, не зависящие от внешних провайдеров, будет расти."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что место включает государственные закупочные контуры, принципы суверенного контроля и применение AI в административной реформе.",
+        "reason": "Уточнены три формы govtech AI: суверенная модель, AI в госуслуге и государственно-частная платформа.",
         "source_ids": [
-          "AW1118-135",
-          "AW1102-136",
-          "AW1209-137"
+          "AW1222-144",
+          "AW1211-146",
+          "AW1221-147"
         ]
       },
       "cooperation": {
@@ -4874,7 +5717,7 @@
       "srt_level": 9,
       "srt_level_name": "Денежная система",
       "name": "Рынок облигаций AI-инфраструктуры",
-      "description": "Банк, андеррайтер или эмитент передаёт инвестору долговой инструмент, связанный с дата-центрами, облаками и AI-инфраструктурой. Результат места - цена риска инфраструктурного бума через доходность, кредитные индикаторы и объём будущих заимствований.",
+      "description": "Финансовый рынок передаёт эмитентам AI-инфраструктуры цену будущего заимствования и ёмкость долга под дата-центры, облака и вычисления. Результат места - оценка того, сколько капитала может выдержать инфраструктурный бум при высоких ставках.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -4903,9 +5746,9 @@
         "investor",
         "executive"
       ],
-      "evidence": "JPMorgan ожидает активные AI-заимствования, FT зафиксировала рост требуемой доходности по финансированию дата-центров, а ECB сравнил AI-заимствования с субстандартным пузырём [AW1125-140, AW1104-141, AW1118-144].",
-      "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "evidence": "Bloomberg передал оценку, что потребности в AI-финансировании могут резко вырасти в следующем году и давить на рынки при высоких ставках [AW1216-149].",
+      "confidence": "unknown",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -4928,14 +5771,12 @@
         "description": "Создание и управление специализированными долговыми инструментами, обеспеченными вычислительными мощностями и дата-центрами. На фоне планов Alphabet по выпуску облигаций на $25 млрд, возникает ниша для структурирования подобных выпусков для компаний второго эшелона. Это позволяет трансформировать капитальные затраты в ликвидные финансовые активы."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что рынок облигаций AI-инфраструктуры оценивает не только выпуск, но и доходность, внебалансовые обязательства и риск перегрева.",
+        "reason": "Уточнён рыночный масштаб будущего долгового финансирования AI-инфраструктуры.",
         "source_ids": [
-          "AW1125-140",
-          "AW1104-141",
-          "AW1118-144"
+          "AW1216-149"
         ]
       }
     },
@@ -4997,15 +5838,11 @@
         "description": "Разработка финансовых продуктов, где в качестве обеспечения выступают физические чипы (Nvidia) или долгосрочные контракты на облачные вычисления. Это ответ на превращение Nvidia в финансовый узел и потребность рынка в ликвидности без продажи оборудования. Позволяет компаниям высвобождать капитал для операционной деятельности."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено, что обеспечение строится вокруг чипов, контрактов, инвестиционно-качественных контрагентов и коротких сроков.",
-        "source_ids": [
-          "AW1111-147",
-          "AW1130-148",
-          "AW1201-149"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "source_ids": []
       }
     },
     {
@@ -5013,7 +5850,7 @@
       "srt_level": 9,
       "srt_level_name": "Денежная система",
       "name": "Аудит и верификация AI-выручки",
-      "description": "Аудитор передаёт финансовому руководителю сверку AI-выручки, биллинга, будущих расходов, контроля отчётности и обязательств. Результат места - различение признанной выручки, темпа продаж, внутренних целей и финансовых рисков перед IPO или отчётностью.",
+      "description": "Инвестор, аудитор или публичный рынок передаёт AI-компании проверку достижимости выручки, продаж и финансового обоснования оценки. Результат места - различение заявленной оценки, плана продаж и фактической коммерческой устойчивости.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -5042,9 +5879,9 @@
         "investor",
         "researcher"
       ],
-      "evidence": "Nvidia задержала квартальный отчёт SEC из-за слабостей контроля, OpenAI сообщила о проблеме биллинга новых моделей, а Anthropic раскрыла выручку и намерение потратить крупные суммы в последующие годы [AW1205-151, AW1205-152, AW1102-150].",
+      "evidence": "FT пишет, что OpenAI нужна резкая выручка для оценки свыше триллиона долларов, Bloomberg сообщил о недоборе целей выручки OpenAI, а Anthropic после IPO ждёт внимание к продажам и AI-безопасности [AW1228-150, AW1212-151, AW1228-152].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -5067,14 +5904,14 @@
         "description": "Независимая оценка и подтверждение того, что доходы компании генерируются именно за счет AI-технологий, а не за счет перепродажи чужих API или маркетингового хайпа. В условиях перехода рынка к прагматизму и селективности, инвесторам нужны инструменты для отделения реальной бизнес-модели от спекуляций. Становится критически важным для выхода на IPO."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что аудит AI-выручки связан не только с контрактами, но и с биллингом моделей, внутренним контролем и будущими обязательствами.",
+        "reason": "Уточнено, что аудит AI-выручки связан с оправданием оценок, выполнением планов продаж и публичной проверкой после IPO.",
         "source_ids": [
-          "AW1205-151",
-          "AW1205-152",
-          "AW1102-150"
+          "AW1228-150",
+          "AW1212-151",
+          "AW1228-152"
         ]
       },
       "cooperation": {
@@ -5142,7 +5979,7 @@
         "description": "Сопровождение государственных инвестиционных фондов (как в Южной Корее) в их стремлении участвовать в технологической гонке. Услуги включают стратегическое распределение капитала, поиск целей для поглощения и создание национальных AI-хабов. Это геополитический инструмент для стран, желающих сохранить технологический суверенитет."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
         "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
@@ -5154,7 +5991,7 @@
       "srt_level": 9,
       "srt_level_name": "Денежная система",
       "name": "Страхование рисков AI-пузыря",
-      "description": "Августовская гипотеза, на 15 сентября не перепроверена. Создание производных финансовых инструментов и страховых продуктов для защиты портфелей от резкой коррекции в секторе AI. На фоне предупреждений ЕЦБ о рисках нестабильности, институциональные инвесторы ищут способы хеджирования. Продукт ориентирован на пенсионные фонды и крупные банки.",
+      "description": "Рынок страхования кредитного риска передаёт инвестору цену защиты от дефолта и переоценки AI-долга. Результат места - финансовый индикатор риска AI-пузыря через CDS, волатильность и падение капитализации ключевых активов.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -5183,9 +6020,9 @@
         "investor",
         "executive"
       ],
-      "evidence": "Августовское основание не подтверждено первичным источником в этом срезе.",
-      "confidence": "unknown",
-      "last_updated": "2026-09-01",
+      "evidence": "FT сообщила о рекордной стоимости кредитных дефолтных свопов по AI-долгу, а Bloomberg описал резкое падение Nvidia от пика и рост волатильности [AW1229-153, AW1216-154].",
+      "confidence": "medium",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -5208,11 +6045,14 @@
         "description": "Создание производных финансовых инструментов и страховых продуктов для защиты портфелей от резкой коррекции в секторе AI. На фоне предупреждений ЕЦБ о рисках нестабильности, институциональные инвесторы ищут способы хеджирования. Продукт ориентирован на пенсионные фонды и крупные банки."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "retain",
-        "status": "unchecked",
-        "reason": "Сообщение о тревоге американцев из-за возможного срыва AI-бума подтверждает общий риск, но не уточняет страховой продукт или дериватив для хеджирования AI-пузыря.",
-        "source_ids": []
+        "as_of": "2026-12-31",
+        "disposition": "change",
+        "status": "source-reviewed",
+        "reason": "Августовская гипотеза получила подтверждение через рынок CDS и резкую переоценку ключевого AI-актива.",
+        "source_ids": [
+          "AW1229-153",
+          "AW1216-154"
+        ]
       }
     },
     {
@@ -5273,14 +6113,11 @@
         "description": "Помощь AI-стартапам в проведении IPO на Гонконгской фондовой бирже (HKEX) как альтернативе американским площадкам. Включает юридическое сопровождение, комплаенс с китайским и международным правом, а также привлечение азиатского капитала. Актуально для компаний, ищущих нейтральный статус в условиях геополитического напряжения."
       },
       "review": {
-        "as_of": "2026-12-09",
-        "disposition": "change",
-        "status": "source-reviewed",
-        "reason": "Уточнено, что мост проявляется через заявки и выбор банков для технологических активов, связанных с дата-центрами и полупроводниками.",
-        "source_ids": [
-          "AW1110-156",
-          "AW1104-157"
-        ]
+        "as_of": "2026-12-31",
+        "disposition": "retain",
+        "status": "unchecked",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
+        "source_ids": []
       }
     },
     {
@@ -5288,7 +6125,7 @@
       "srt_level": 9,
       "srt_level_name": "Денежная система",
       "name": "Оптимизация AI-CapEx для корпораций",
-      "description": "Финансовая и техническая команды передают владельцу AI-инфраструктуры поэтапный план капитальных затрат, обязательств и сценариев сокращения. Результат места - решение, какие мощности строить, списывать, откладывать или финансировать с учётом денежных потоков и регуляторных рисков.",
+      "description": "Финансовая и техническая команды передают владельцу AI-инфраструктуры сценарий капитальных расходов, заимствований, выкупов и горизонта пика инвестиций. Результат места - решение, какие мощности строить, финансировать, откладывать или ограничивать с учётом стоимости капитала.",
       "capacity": {
         "category": "unknown",
         "range_label": "не установлена",
@@ -5316,9 +6153,9 @@
         "executive",
         "founder"
       ],
-      "evidence": "SoftBank списал активы дата-центров США из-за меняющихся требований, ФРС указала на будущие обязательства AI-групп, а UBS допустила риск снижения оценок AI-CapEx из-за регулирования [AW1110-158, AW1209-159, AW1120-162].",
+      "evidence": "AI-компании сокращают buyback на фоне рекордных расходов на ЦОД, кредиторы предлагают OpenAI более жёсткие условия, а инвесторы Barclays ждут пика AI-CapEx к 2028 году [AW1218-155, AW1220-156, AW1222-159].",
       "confidence": "medium",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-31",
       "generated_month": "2026-08",
       "baseline_assessment": {
         "as_of": "2026-09-01",
@@ -5341,14 +6178,14 @@
         "description": "Консалтинг и софт для управления гигантскими расходами на AI-инфраструктуру. Помогает компаниям переходить от модели 'покупаем всё' к гибридным финансовым моделям, снижая зависимость от Big Tech. Включает в себя перепродажу избыточных мощностей и оптимизацию налогов на AI-инвестиции."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "change",
         "status": "source-reviewed",
-        "reason": "Уточнено, что оптимизация CapEx включает списания, скрытые или будущие обязательства и стресс-сценарии сокращения расходов.",
+        "reason": "Уточнено, что оптимизация AI-CapEx включает перераспределение капитала, ужесточение кредитования и ожидание предельного горизонта инфраструктурного бума.",
         "source_ids": [
-          "AW1110-158",
-          "AW1209-159",
-          "AW1120-162"
+          "AW1218-155",
+          "AW1220-156",
+          "AW1222-159"
         ]
       },
       "cooperation": {
@@ -5416,76 +6253,75 @@
         "description": "Платформа для торговли долями в закрытых AI-гигантах (OpenAI, Anthropic) для квалифицированных инвесторов. В условиях гиперконцентрации капитала и редких IPO, это единственный способ для ранних сотрудников и мелких фондов получить ликвидность. Обеспечивает прозрачное ценообразование в секторе, где доминируют мега-сделки."
       },
       "review": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-31",
         "disposition": "retain",
         "status": "unchecked",
-        "reason": "События описывают подготовку IPO, продажу акций основателей и вторичный оборот старых фондов, но не подтверждают платформу или биржу вторичных долей AI-лабораторий.",
+        "reason": "Нового проверяемого свидетельства для этого места в выбранном срезе не установлено; отсутствие источника не основание для удаления.",
         "source_ids": []
       }
     }
   ],
   "history": {
-    "new_places": [
-      "srt6-ai-math-formal-proof",
-      "srt6-in-silico-experiment",
-      "srt6-reproducible-measurement",
-      "srt7-autonomous-science-labs",
-      "srt7-research-review-verification",
-      "srt7-independent-ai-science-labs",
-      "srt7-ai-science-funding"
-    ],
+    "new_places": [],
     "removed_places": [],
     "changed_places": [
       "srt1-ai-dedicated-energy",
       "srt1-grid-interactive-dc",
       "srt1-eco-compliance-compute",
-      "srt1-offgrid-modular-clusters",
       "srt2-energy-compute-clusters",
-      "srt2-sovereign-cloud-as-a-service",
       "srt2-orbital-edge-computing",
-      "srt3-ai-agent-orchestration",
+      "srt3-ai-native-engineering-edu",
+      "srt3-pro-retail-fintech",
       "srt4-sovereign-semiconductor-stack",
       "srt4-inference-specific-asics",
+      "srt4-hbm-supply-chain-optimization",
       "srt4-robotics-hardware-as-a-service",
-      "srt5-ai-service-rollups",
       "srt5-ai-data-qa-governance",
-      "srt5-content-royalty-protocols",
+      "srt5-gpu-infrastructure-finance",
       "srt5-supply-chain-equity-orchestration",
       "srt6-structural-verification-services",
       "srt6-physical-domain-agents",
       "srt6-hmi-knowledge-interfaces",
       "srt6-ai-unit-economics-optimization",
+      "srt6-ai-math-formal-proof",
+      "srt6-in-silico-experiment",
+      "srt6-reproducible-measurement",
       "srt7-ai-labeling-compliance",
       "srt7-ip-royalty-clearinghouse",
       "srt7-sovereign-ai-security",
       "srt7-ai-financial-audit",
-      "srt7-automated-ip-defense",
       "srt7-ai-export-governance",
+      "srt7-autonomous-science-labs",
+      "srt7-research-review-verification",
+      "srt7-independent-ai-science-labs",
+      "srt7-ai-science-funding",
       "srt8-ai-verification-infra",
       "srt8-ethical-dc-development",
       "srt8-ai-finops-management",
       "srt8-creator-data-sovereignty",
       "srt8-govtech-sovereign-ai",
       "srt9-ai-infra-bonds",
-      "srt9-compute-collateral-lending",
       "srt9-ai-revenue-audit",
-      "srt9-hk-listing-bridge",
+      "srt9-ai-bubble-insurance",
       "srt9-ai-capex-optimization"
     ],
     "retained_places": [
       "srt1-energy-cyber-defense",
+      "srt1-offgrid-modular-clusters",
       "srt2-gpu-backed-securities",
+      "srt2-sovereign-cloud-as-a-service",
       "srt2-vertical-neo-clouds",
-      "srt3-ai-native-engineering-edu",
-      "srt3-pro-retail-fintech",
+      "srt3-ai-agent-orchestration",
       "srt3-talent-liquidity-platforms",
       "srt3-decentralized-ip-verification",
       "srt4-gpu-collateral-finance",
-      "srt4-hbm-supply-chain-optimization",
-      "srt5-gpu-infrastructure-finance",
+      "srt5-ai-service-rollups",
+      "srt5-content-royalty-protocols",
       "srt6-sovereign-data-vaults",
+      "srt7-automated-ip-defense",
+      "srt9-compute-collateral-lending",
       "srt9-sovereign-ai-advisory",
-      "srt9-ai-bubble-insurance",
+      "srt9-hk-listing-bridge",
       "srt9-private-ai-equity-exchange"
     ]
   }
